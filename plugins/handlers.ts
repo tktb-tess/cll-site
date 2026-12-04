@@ -5,7 +5,7 @@ import type * as Mdast from 'mdast';
 import type * as Hast from 'hast';
 import type { ContainerDirective, TextDirective } from 'mdast-util-directive';
 
-export const langPositionSchema = v.pipe(
+const LangPosition = v.pipe(
   v.union([
     v.array(v.number()),
     v.array(v.pipe(v.tuple([v.number(), v.number()]), v.readonly())),
@@ -13,7 +13,9 @@ export const langPositionSchema = v.pipe(
   v.readonly(),
 );
 
-export type LangPosition = v.InferOutput<typeof langPositionSchema>;
+type LangPosition = v.InferOutput<typeof LangPosition>;
+
+export { LangPosition };
 
 const emptyText: Hast.Text = {
   type: 'text',
@@ -90,7 +92,7 @@ export const cdHandler: Handler = (_, node: ContainerDirective) => {
       const j = node.attributes?.jbo;
       if (!j) return [0];
       const p = JSON.parse(j);
-      return v.parse(langPositionSchema, p);
+      return v.parse(LangPosition, p);
     })();
 
     const className = node.attributes?.class ?? '';

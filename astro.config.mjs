@@ -7,30 +7,26 @@ import rehypeKatex from 'rehype-katex';
 import remarkDirective from 'remark-directive';
 import * as H from './plugins/handlers';
 
+const processor = unified({
+  remarkPlugins: [remarkMath, remarkDirective],
+  rehypePlugins: [rehypeKatex],
+  remarkRehype: {
+    handlers: {
+      table: H.tableHandler,
+      containerDirective: H.cdHandler,
+      textDirective: H.tdHandler,
+    },
+  },
+  smartypants: false,
+});
+
 export default defineConfig({
   output: 'static',
   vite: {
     plugins: [tailwindcss()],
   },
-  server: {
-    port: 8000,
-  },
+  server: { port: 8000 },
   trailingSlash: 'always',
-  build: {
-    inlineStylesheets: 'never',
-  },
-  markdown: {
-    processor: unified({
-      remarkPlugins: [remarkMath, remarkDirective],
-      rehypePlugins: [rehypeKatex],
-      remarkRehype: {
-        handlers: {
-          table: H.tableHandler,
-          containerDirective: H.cdHandler,
-          textDirective: H.tdHandler,
-        },
-      },
-      smartypants: false,
-    }),
-  },
+  build: { inlineStylesheets: 'never' },
+  markdown: { processor },
 });

@@ -1,10 +1,12 @@
+@layer properties, theme, base, components, utilities;
+@import 'https://api.tktb-tess.dev/fonts/Inter/font-face.css';
+@import 'https://api.tktb-tess.dev/fonts/Charis/font-face.css';
 @import 'tailwindcss';
 
 @theme {
   --font-sans:
-    'Inter-Variable', 'Arial', 'Helvetica Neue', sans-serif, 'Segoe UI',
-    system-ui;
-  --font-serif: 'Charis-Web', 'Times New Roman', serif, 'Segoe UI', system-ui;
+    'inter-variable', 'Arial', 'Helvetica Neue', sans-serif;
+  --font-serif: 'charis-web', 'Times New Roman', serif;
   --font-ipa: var(--font-serif);
 
   --default-font-feature-settings:
