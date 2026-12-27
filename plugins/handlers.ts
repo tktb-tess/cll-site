@@ -6,10 +6,7 @@ import type * as Hast from 'hast';
 import type { ContainerDirective, TextDirective } from 'mdast-util-directive';
 
 const LangPosition = v.pipe(
-  v.union([
-    v.array(v.number()),
-    v.array(v.pipe(v.tuple([v.number(), v.number()]), v.readonly())),
-  ]),
+  v.union([v.array(v.number()), v.array(v.pipe(v.tuple([v.number(), v.number()]), v.readonly()))]),
   v.readonly(),
 );
 
@@ -56,9 +53,7 @@ const phrasingToHast = (mdNode: Mdast.PhrasingContent): Hast.ElementContent => {
 export const tableHandler: Handler = (_, node: Mdast.Table) => {
   const [head, ...body] = node.children;
   if (!head) throw TypeError('unexpected');
-  const ths = head.children.map((th) =>
-    h('th', th.children.map(phrasingToHast)),
-  );
+  const ths = head.children.map((th) => h('th', th.children.map(phrasingToHast)));
 
   const cond = ths.some((th) => th.children.length > 0);
   const thead = cond ? h('thead', h('tr', ths)) : null;
@@ -72,15 +67,9 @@ export const tableHandler: Handler = (_, node: Mdast.Table) => {
 
   const tbody = h('tbody', bodyTrs);
 
-  const cols = bodyTrs
-    .map((tr) => tr.children.length)
-    .reduce((p, c) => Math.max(p, c), 1);
+  const cols = bodyTrs.map((tr) => tr.children.length).reduce((p, c) => Math.max(p, c), 1);
 
-  const table = h(
-    'table',
-    { style: `--cols: ${cols};` },
-    thead ? [thead, tbody] : tbody,
-  );
+  const table = h('table', { style: `--cols: ${cols};` }, thead ? [thead, tbody] : tbody);
 
   return table;
 };
@@ -89,19 +78,17 @@ export const cdHandler: Handler = (_, node: ContainerDirective) => {
   if (node.name === 'jbomupli') {
     const tables = node.children.filter((node) => node.type === 'table');
     const langPosition = (() => {
-      const j = node.attributes?.jbo;
+      const j = node.attributes?.['jbo'];
       if (!j) return [0];
       const p = JSON.parse(j);
       return v.parse(LangPosition, p);
     })();
 
-    const className = node.attributes?.class ?? '';
+    const className = node.attributes?.['class'] ?? '';
 
     return tables.map((table) => {
       const trs = table.children.slice(1);
-      const maxCol = trs
-        .map((tr) => tr.children.length)
-        .reduce((p, c) => Math.max(p, c), 0);
+      const maxCol = trs.map((tr) => tr.children.length).reduce((p, c) => Math.max(p, c), 0);
 
       const jbomupli = h('div', { className: ['jbomupli', className] });
 
@@ -121,9 +108,7 @@ export const cdHandler: Handler = (_, node: ContainerDirective) => {
               }
             }) > -1;
 
-          col.children.push(
-            h('p', { lang: isJbo ? 'jbo' : undefined }, children),
-          );
+          col.children.push(h('p', { lang: isJbo ? 'jbo' : undefined }, children));
         }
         jbomupli.children.push(col);
       }
@@ -161,11 +146,7 @@ export const cdHandler: Handler = (_, node: ContainerDirective) => {
               return false;
             }) > -1;
 
-          return h(
-            'p.jbomupli-for-sr',
-            { lang: isJbo ? 'jbo' : undefined },
-            tr,
-          );
+          return h('p.jbomupli-for-sr', { lang: isJbo ? 'jbo' : undefined }, tr);
         });
 
       return h('div', [jbomupli, ...stTexts]);

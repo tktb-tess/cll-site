@@ -1,39 +1,27 @@
 [
   {
     "word": "a",
-    "contents": [
-      "logical connective: sumti afterthought or."
-    ]
+    "contents": ["logical connective: sumti afterthought or."]
   },
   {
     "word": "abu",
-    "contents": [
-      "letteral for a."
-    ]
+    "contents": ["letteral for a."]
   },
   {
     "word": "a'e",
-    "contents": [
-      "attitudinal: alertness - exhaustion."
-    ]
+    "contents": ["attitudinal: alertness - exhaustion."]
   },
   {
     "word": "a'u",
-    "contents": [
-      "attitudinal: interest - disinterest - repulsion."
-    ]
+    "contents": ["attitudinal: interest - disinterest - repulsion."]
   },
   {
     "word": "ai",
-    "contents": [
-      "attitudinal: intent - indecision - rejection/refusal."
-    ]
+    "contents": ["attitudinal: intent - indecision - rejection/refusal."]
   },
   {
     "word": "au",
-    "contents": [
-      "attitudinal: desire - indifference - reluctance."
-    ]
+    "contents": ["attitudinal: desire - indifference - reluctance."]
   },
   {
     "word": "ba",
@@ -45,28 +33,19 @@
   },
   {
     "word": "ba'a",
-    "contents": [
-      "evidential: I expect - I experience - I remember."
-    ]
+    "contents": ["evidential: I expect - I experience - I remember."]
   },
   {
     "word": "ba'acu'i",
-    "contents": [
-      "evidential: I expect - I experience - I remember."
-    ]
+    "contents": ["evidential: I expect - I experience - I remember."]
   },
   {
     "word": "ba'anai",
-    "contents": [
-      "evidential: I expect - I experience - I remember."
-    ]
+    "contents": ["evidential: I expect - I experience - I remember."]
   },
   {
     "word": "ba'e",
-    "contents": [
-      "forethought emphasis indicator",
-      "indicates next word is especially emphasized."
-    ]
+    "contents": ["forethought emphasis indicator", "indicates next word is especially emphasized."]
   },
   {
     "word": "ba'o",
@@ -78,34 +57,23 @@
   },
   {
     "word": "bai",
-    "contents": [
-      "bapli modal, 1st place (forced by) forcedly",
-      "compelled by force ..."
-    ]
+    "contents": ["bapli modal, 1st place (forced by) forcedly", "compelled by force ..."]
   },
   {
     "word": "bajra",
-    "contents": [
-      "x1 runs on surface x2 using limbs x3 with gait x4."
-    ]
+    "contents": ["x1 runs on surface x2 using limbs x3 with gait x4."]
   },
   {
     "word": "bakrecpa'o",
-    "contents": [
-      "p1=r1 is a steak/beefsteak (flat cut of beef) from cow/cattle/kine/ox p2=r2=b1."
-    ]
+    "contents": ["p1=r1 is a steak/beefsteak (flat cut of beef) from cow/cattle/kine/ox p2=r2=b1."]
   },
   {
     "word": "bakri",
-    "contents": [
-      "x1 is a quantity of/contains/is made of chalk from source x2 in form x3."
-    ]
+    "contents": ["x1 is a quantity of/contains/is made of chalk from source x2 in form x3."]
   },
   {
     "word": "balsoi",
-    "contents": [
-      "s1=b1 is a great soldier of army s2 great in property b2 (ka) by standard b3."
-    ]
+    "contents": ["s1=b1 is a great soldier of army s2 great in property b2 (ka) by standard b3."]
   },
   {
     "word": "balvi",
@@ -123,16 +91,11 @@
   },
   {
     "word": "banli",
-    "contents": [
-      "x1 is great/grand in property x2 (ka) by standard x3."
-    ]
+    "contents": ["x1 is great/grand in property x2 (ka) by standard x3."]
   },
   {
     "word": "bapu",
-    "contents": [
-      "time tense: will have been",
-      "(tense/modal)."
-    ]
+    "contents": ["time tense: will have been", "(tense/modal)."]
   },
   {
     "word": "barda",
@@ -149,182 +112,119 @@
   },
   {
     "word": "basygau",
-    "contents": [
-      "g1 (agent) replaces/substitutes b1 for/instead of b2 in circumstance b3."
-    ]
+    "contents": ["g1 (agent) replaces/substitutes b1 for/instead of b2 in circumstance b3."]
   },
   {
     "word": "batci",
-    "contents": [
-      "x1 bites/pinches x2 on/at specific locus x3 with x4."
-    ]
+    "contents": ["x1 bites/pinches x2 on/at specific locus x3 with x4."]
   },
   {
     "word": "bau",
-    "contents": [
-      "bangu modal, 1st place in language ..."
-    ]
+    "contents": ["bangu modal, 1st place in language ..."]
   },
   {
     "word": "bavla'i",
-    "contents": [
-      "b1=l1 is next after b2=l2 in sequence l3."
-    ]
+    "contents": ["b1=l1 is next after b2=l2 in sequence l3."]
   },
   {
     "word": "bavlamdei",
-    "contents": [
-      "d1=b1=l1 is tomorrow",
-      "d1=b1=l1 is the day following b2=l2, day standard d3."
-    ]
+    "contents": ["d1=b1=l1 is tomorrow", "d1=b1=l1 is the day following b2=l2, day standard d3."]
   },
   {
     "word": "baxso",
-    "contents": [
-      "x1 reflects Malay-Indonesian common language/culture in aspect x2."
-    ]
+    "contents": ["x1 reflects Malay-Indonesian common language/culture in aspect x2."]
   },
   {
     "word": "be",
-    "contents": [
-      "sumti link to attach sumti (default x2) to a selbri",
-      "used in descriptions."
-    ]
+    "contents": ["sumti link to attach sumti (default x2) to a selbri", "used in descriptions."]
   },
   {
     "word": "be'a",
-    "contents": [
-      "location tense relation/direction",
-      "north of."
-    ]
+    "contents": ["location tense relation/direction", "north of."]
   },
   {
     "word": "be'o",
-    "contents": [
-      "elidable terminator: end linked sumti in specified description."
-    ]
+    "contents": ["elidable terminator: end linked sumti in specified description."]
   },
   {
     "word": "be'u",
-    "contents": [
-      "attitudinal modifier: lack/need - presence/satisfaction - satiation."
-    ]
+    "contents": ["attitudinal modifier: lack/need - presence/satisfaction - satiation."]
   },
   {
     "word": "bei",
-    "contents": [
-      "separates multiple linked sumti within a selbri",
-      "used in descriptions."
-    ]
+    "contents": ["separates multiple linked sumti within a selbri", "used in descriptions."]
   },
   {
     "word": "bemro",
-    "contents": [
-      "x1 reflects North American culture/nationality/geography in aspect x2."
-    ]
+    "contents": ["x1 reflects North American culture/nationality/geography in aspect x2."]
   },
   {
     "word": "bengo",
-    "contents": [
-      "x1 reflects Bengali/Bangladesh culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Bengali/Bangladesh culture/nationality/language in aspect x2."]
   },
   {
     "word": "bi'e",
-    "contents": [
-      "prefixed to a mex operator to indicate high priority."
-    ]
+    "contents": ["prefixed to a mex operator to indicate high priority."]
   },
   {
     "word": "bi'i",
-    "contents": [
-      "non-logical interval connective: unordered between ... and ..."
-    ]
+    "contents": ["non-logical interval connective: unordered between ... and ..."]
   },
   {
     "word": "bi'o",
-    "contents": [
-      "non-logical interval connective: ordered from ... to ..."
-    ]
+    "contents": ["non-logical interval connective: ordered from ... to ..."]
   },
   {
     "word": "bi'u",
-    "contents": [
-      "discursive: newly introduced information - previously introduced information."
-    ]
+    "contents": ["discursive: newly introduced information - previously introduced information."]
   },
   {
     "word": "bi'unai",
-    "contents": [
-      "discursive: newly introduced information - previously introduced information."
-    ]
+    "contents": ["discursive: newly introduced information - previously introduced information."]
   },
   {
     "word": "bilma",
-    "contents": [
-      "x1 is ill/sick/diseased with symptoms x2 from disease x3."
-    ]
+    "contents": ["x1 is ill/sick/diseased with symptoms x2 from disease x3."]
   },
   {
     "word": "bindo",
-    "contents": [
-      "x1 reflects Indonesian culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Indonesian culture/nationality/language in aspect x2."]
   },
   {
     "word": "birka",
-    "contents": [
-      "x1 is a/the arm [body-part] of x2",
-      "[metaphor: branch with strength]."
-    ]
+    "contents": ["x1 is a/the arm [body-part] of x2", "[metaphor: branch with strength]."]
   },
   {
     "word": "blabi",
-    "contents": [
-      "x1 is white/very-light colored [color adjective]."
-    ]
+    "contents": ["x1 is white/very-light colored [color adjective]."]
   },
   {
     "word": "blaci",
-    "contents": [
-      "x1 is a quantity of/is made of/contains glass of composition including x2."
-    ]
+    "contents": ["x1 is a quantity of/is made of/contains glass of composition including x2."]
   },
   {
     "word": "blakanla",
-    "contents": [
-      "x1 is an eye of x2 and has a blue iris"
-    ]
+    "contents": ["x1 is an eye of x2 and has a blue iris"]
   },
   {
     "word": "blanu",
-    "contents": [
-      "x1 is blue [color adjective]."
-    ]
+    "contents": ["x1 is blue [color adjective]."]
   },
   {
     "word": "blari'o",
-    "contents": [
-      "c1 is blue-green."
-    ]
+    "contents": ["c1 is blue-green."]
   },
   {
     "word": "blaselkanla",
-    "contents": [
-      "x1 has blue eyes"
-    ]
+    "contents": ["x1 has blue eyes"]
   },
   {
     "word": "blolei",
-    "contents": [
-      "k1 is a ship type/class within ships b1=k2, with features k3."
-    ]
+    "contents": ["k1 is a ship type/class within ships b1=k2, with features k3."]
   },
   {
     "word": "bloti",
-    "contents": [
-      "x1 is a boat/ship/vessel [vehicle] for carrying x2, propelled by x3."
-    ]
+    "contents": ["x1 is a boat/ship/vessel [vehicle] for carrying x2, propelled by x3."]
   },
   {
     "word": "bo",
@@ -335,27 +235,19 @@
   },
   {
     "word": "boi",
-    "contents": [
-      "elidable terminator: terminate numeral or letteral string."
-    ]
+    "contents": ["elidable terminator: terminate numeral or letteral string."]
   },
   {
     "word": "bradi",
-    "contents": [
-      "x1 is an enemy/opponent/adversary/foe of x2 in struggle x3."
-    ]
+    "contents": ["x1 is an enemy/opponent/adversary/foe of x2 in struggle x3."]
   },
   {
     "word": "brazo",
-    "contents": [
-      "x1 reflects Brazilian culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Brazilian culture/nationality/language in aspect x2."]
   },
   {
     "word": "bredi",
-    "contents": [
-      "x1 is ready/prepared for x2 (event)."
-    ]
+    "contents": ["x1 is ready/prepared for x2 (event)."]
   },
   {
     "word": "bridi",
@@ -365,9 +257,7 @@
   },
   {
     "word": "brito",
-    "contents": [
-      "x1 reflects British/United Kingdom culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects British/United Kingdom culture/nationality in aspect x2."]
   },
   {
     "word": "brivla",
@@ -377,81 +267,55 @@
   },
   {
     "word": "broda",
-    "contents": [
-      "1st assignable variable predicate (context determines place structure)."
-    ]
+    "contents": ["1st assignable variable predicate (context determines place structure)."]
   },
   {
     "word": "brode",
-    "contents": [
-      "2nd assignable variable predicate (context determines place structure)."
-    ]
+    "contents": ["2nd assignable variable predicate (context determines place structure)."]
   },
   {
     "word": "brodi",
-    "contents": [
-      "3rd assignable variable predicate (context determines place structure)."
-    ]
+    "contents": ["3rd assignable variable predicate (context determines place structure)."]
   },
   {
     "word": "brodo",
-    "contents": [
-      "4th assignable variable predicate (context determines place structure)."
-    ]
+    "contents": ["4th assignable variable predicate (context determines place structure)."]
   },
   {
     "word": "brodu",
-    "contents": [
-      "5th assignable variable predicate (context determines place structure)."
-    ]
+    "contents": ["5th assignable variable predicate (context determines place structure)."]
   },
   {
     "word": "bu",
-    "contents": [
-      "convert any single word to BY."
-    ]
+    "contents": ["convert any single word to BY."]
   },
   {
     "word": "budjo",
-    "contents": [
-      "x1 pertains to the Buddhist culture/religion/ethos in aspect x2."
-    ]
+    "contents": ["x1 pertains to the Buddhist culture/religion/ethos in aspect x2."]
   },
   {
     "word": "bu'a",
-    "contents": [
-      "logically quantified predicate variable: some selbri 1."
-    ]
+    "contents": ["logically quantified predicate variable: some selbri 1."]
   },
   {
     "word": "bu'e",
-    "contents": [
-      "logically quantified predicate variable: some selbri 2."
-    ]
+    "contents": ["logically quantified predicate variable: some selbri 2."]
   },
   {
     "word": "bu'i",
-    "contents": [
-      "logically quantified predicate variable: some selbri 3."
-    ]
+    "contents": ["logically quantified predicate variable: some selbri 3."]
   },
   {
     "word": "bu'o",
-    "contents": [
-      "attitudinal contour: start emotion - continue emotion - end emotion."
-    ]
+    "contents": ["attitudinal contour: start emotion - continue emotion - end emotion."]
   },
   {
     "word": "bu'ocu'i",
-    "contents": [
-      "attitudinal contour: start emotion - continue emotion - end emotion."
-    ]
+    "contents": ["attitudinal contour: start emotion - continue emotion - end emotion."]
   },
   {
     "word": "bu'onai",
-    "contents": [
-      "attitudinal contour: start emotion - continue emotion - end emotion."
-    ]
+    "contents": ["attitudinal contour: start emotion - continue emotion - end emotion."]
   },
   {
     "word": "bu'u",
@@ -463,9 +327,7 @@
   },
   {
     "word": "by",
-    "contents": [
-      "letteral for b."
-    ]
+    "contents": ["letteral for b."]
   },
   {
     "word": "ca",
@@ -483,58 +345,39 @@
   },
   {
     "word": "cadzu",
-    "contents": [
-      "x1 walks/strides/paces on surface x2 using limbs x3."
-    ]
+    "contents": ["x1 walks/strides/paces on surface x2 using limbs x3."]
   },
   {
     "word": "cafne",
-    "contents": [
-      "x1 (event) often/frequently/commonly/customarily occurs/recurs by standard x2."
-    ]
+    "contents": ["x1 (event) often/frequently/commonly/customarily occurs/recurs by standard x2."]
   },
   {
     "word": "cagyce'u",
-    "contents": [
-      "x1 is a farming community with members x2."
-    ]
+    "contents": ["x1 is a farming community with members x2."]
   },
   {
     "word": "ca'a",
-    "contents": [
-      "modal aspect: actuality/ongoing event."
-    ]
+    "contents": ["modal aspect: actuality/ongoing event."]
   },
   {
     "word": "ca'e",
-    "contents": [
-      "evidential: I define."
-    ]
+    "contents": ["evidential: I define."]
   },
   {
     "word": "ca'o",
-    "contents": [
-      "interval event contour: during ...",
-      "continuative |-----|."
-    ]
+    "contents": ["interval event contour: during ...", "continuative |-----|."]
   },
   {
     "word": "cai",
-    "contents": [
-      "attitudinal: strong intensity attitude modifier."
-    ]
+    "contents": ["attitudinal: strong intensity attitude modifier."]
   },
   {
     "word": "cakcinki",
-    "contents": [
-      "x1 is a beetle of species x2."
-    ]
+    "contents": ["x1 is a beetle of species x2."]
   },
   {
     "word": "calku",
-    "contents": [
-      "x1 is a shell/husk [hard, protective covering] around x2 composed of x3."
-    ]
+    "contents": ["x1 is a shell/husk [hard, protective covering] around x2 composed of x3."]
   },
   {
     "word": "carmi",
@@ -550,10 +393,7 @@
   },
   {
     "word": "ce",
-    "contents": [
-      "non-logical connective: set link, unordered",
-      "\"and also\", but forming a set."
-    ]
+    "contents": ["non-logical connective: set link, unordered", "\"and also\", but forming a set."]
   },
   {
     "word": "ce'a",
@@ -563,15 +403,11 @@
   },
   {
     "word": "ce'e",
-    "contents": [
-      "links terms into an afterthought termset."
-    ]
+    "contents": ["links terms into an afterthought termset."]
   },
   {
     "word": "ce'i",
-    "contents": [
-      "digit/number: % percentage symbol, hundredths."
-    ]
+    "contents": ["digit/number: % percentage symbol, hundredths."]
   },
   {
     "word": "ce'o",
@@ -588,35 +424,23 @@
   },
   {
     "word": "cei",
-    "contents": [
-      "selbri variable assignment",
-      "assigns broda series pro-bridi to a selbri."
-    ]
+    "contents": ["selbri variable assignment", "assigns broda series pro-bridi to a selbri."]
   },
   {
     "word": "centi",
-    "contents": [
-      "x1 is a hundredth [1/100; 10-2] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a hundredth [1/100; 10-2] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "ci",
-    "contents": [
-      "digit/number: 3 (digit) [three]."
-    ]
+    "contents": ["digit/number: 3 (digit) [three]."]
   },
   {
     "word": "cidja",
-    "contents": [
-      "x1 is food/feed/nutriment for x2",
-      "x1 is edible/gives nutrition to x2."
-    ]
+    "contents": ["x1 is food/feed/nutriment for x2", "x1 is edible/gives nutrition to x2."]
   },
   {
     "word": "cidjrspageti",
-    "contents": [
-      "x1 is a quantity of spaghetti (long, thin cylindrical pasta)"
-    ]
+    "contents": ["x1 is a quantity of spaghetti (long, thin cylindrical pasta)"]
   },
   {
     "word": "ci'ajbu",
@@ -626,40 +450,27 @@
   },
   {
     "word": "ci'e",
-    "contents": [
-      "ciste modal, 1st place used in scalar negation in system/context ..."
-    ]
+    "contents": ["ciste modal, 1st place used in scalar negation in system/context ..."]
   },
   {
     "word": "ci'u",
-    "contents": [
-      "ckilu modal, 1st place on the scale ..."
-    ]
+    "contents": ["ckilu modal, 1st place on the scale ..."]
   },
   {
     "word": "cinfo",
-    "contents": [
-      "x1 is a lion/[lioness] of species/breed x2."
-    ]
+    "contents": ["x1 is a lion/[lioness] of species/breed x2."]
   },
   {
     "word": "cinki",
-    "contents": [
-      "x1 is an insect/arthropod of species x2",
-      "[bug/beetle]."
-    ]
+    "contents": ["x1 is an insect/arthropod of species x2", "[bug/beetle]."]
   },
   {
     "word": "cipnrstrigi",
-    "contents": [
-      "x1 is an owl of species x2"
-    ]
+    "contents": ["x1 is an owl of species x2"]
   },
   {
     "word": "cirla",
-    "contents": [
-      "x1 is a quantity of/contains cheese/curd from source x2."
-    ]
+    "contents": ["x1 is a quantity of/contains cheese/curd from source x2."]
   },
   {
     "word": "ciste",
@@ -669,21 +480,15 @@
   },
   {
     "word": "citka",
-    "contents": [
-      "x1 eats/ingests/consumes (transitive verb) x2."
-    ]
+    "contents": ["x1 eats/ingests/consumes (transitive verb) x2."]
   },
   {
     "word": "citmau",
-    "contents": [
-      "z1=c1 is younger than z2 by amount z4."
-    ]
+    "contents": ["z1=c1 is younger than z2 by amount z4."]
   },
   {
     "word": "citno",
-    "contents": [
-      "x1 is young/youthful [relatively short in elapsed duration] by standard x2."
-    ]
+    "contents": ["x1 is young/youthful [relatively short in elapsed duration] by standard x2."]
   },
   {
     "word": "ckule",
@@ -693,9 +498,7 @@
   },
   {
     "word": "cladakfu",
-    "contents": [
-      "x1 is a long knife"
-    ]
+    "contents": ["x1 is a long knife"]
   },
   {
     "word": "cladakyxa'i",
@@ -711,21 +514,15 @@
   },
   {
     "word": "cliva",
-    "contents": [
-      "x1 leaves/goes away/departs/parts/separates from x2 via route x3."
-    ]
+    "contents": ["x1 leaves/goes away/departs/parts/separates from x2 via route x3."]
   },
   {
     "word": "cmaci",
-    "contents": [
-      "x1 is a mathematics of type/describing x2."
-    ]
+    "contents": ["x1 is a mathematics of type/describing x2."]
   },
   {
     "word": "cmalu",
-    "contents": [
-      "x1 is small in property/dimension(s) x2 (ka) as compared with standard/norm x3."
-    ]
+    "contents": ["x1 is small in property/dimension(s) x2 (ka) as compared with standard/norm x3."]
   },
   {
     "word": "cmaro'i",
@@ -763,16 +560,11 @@
   },
   {
     "word": "co'a",
-    "contents": [
-      "interval event contour: at the starting point of ...",
-      "initiative >|< |."
-    ]
+    "contents": ["interval event contour: at the starting point of ...", "initiative >|< |."]
   },
   {
     "word": "co'e",
-    "contents": [
-      "elliptical/unspecified bridi relationship."
-    ]
+    "contents": ["elliptical/unspecified bridi relationship."]
   },
   {
     "word": "co'i",
@@ -784,9 +576,7 @@
   },
   {
     "word": "co'o",
-    "contents": [
-      "vocative: partings/good-bye."
-    ]
+    "contents": ["vocative: partings/good-bye."]
   },
   {
     "word": "co'u",
@@ -797,33 +587,23 @@
   },
   {
     "word": "coi",
-    "contents": [
-      "vocative: greetings/hello."
-    ]
+    "contents": ["vocative: greetings/hello."]
   },
   {
     "word": "coico'o",
-    "contents": [
-      "vocative: greetings in passing."
-    ]
+    "contents": ["vocative: greetings in passing."]
   },
   {
     "word": "cpumi'i",
-    "contents": [
-      "l1=m1 is a tractor pulling l2."
-    ]
+    "contents": ["l1=m1 is a tractor pulling l2."]
   },
   {
     "word": "cribe",
-    "contents": [
-      "x1 is a bear/ursoid of species/breed x2."
-    ]
+    "contents": ["x1 is a bear/ursoid of species/breed x2."]
   },
   {
     "word": "ctigau",
-    "contents": [
-      "g1 feeds c1 with food c2."
-    ]
+    "contents": ["g1 feeds c1 with food c2."]
   },
   {
     "word": "cu",
@@ -833,15 +613,11 @@
   },
   {
     "word": "cu'e",
-    "contents": [
-      "tense/modal question."
-    ]
+    "contents": ["tense/modal question."]
   },
   {
     "word": "cu'i",
-    "contents": [
-      "attitudinal: neutral scalar attitude modifier."
-    ]
+    "contents": ["attitudinal: neutral scalar attitude modifier."]
   },
   {
     "word": "cu'o",
@@ -891,9 +667,7 @@
   },
   {
     "word": "cy",
-    "contents": [
-      "letteral for c."
-    ]
+    "contents": ["letteral for c."]
   },
   {
     "word": "da",
@@ -903,15 +677,11 @@
   },
   {
     "word": "dadgreku",
-    "contents": [
-      "x1 is a rack used to hang x2."
-    ]
+    "contents": ["x1 is a rack used to hang x2."]
   },
   {
     "word": "dadjo",
-    "contents": [
-      "x1 pertains to the Taoist culture/ethos/religion in aspect x2."
-    ]
+    "contents": ["x1 pertains to the Taoist culture/ethos/religion in aspect x2."]
   },
   {
     "word": "dadysli",
@@ -921,11 +691,7 @@
   },
   {
     "word": "da'a",
-    "contents": [
-      "digit/number: all except n",
-      "all but n",
-      "default 1."
-    ]
+    "contents": ["digit/number: all except n", "all but n", "default 1."]
   },
   {
     "word": "da'e",
@@ -936,21 +702,15 @@
   },
   {
     "word": "da'i",
-    "contents": [
-      "discursive: supposing - in fact."
-    ]
+    "contents": ["discursive: supposing - in fact."]
   },
   {
     "word": "da'inai",
-    "contents": [
-      "discursive: supposing - in fact."
-    ]
+    "contents": ["discursive: supposing - in fact."]
   },
   {
     "word": "da'o",
-    "contents": [
-      "discursive: cancel pro-sumti/pro-bridi assignments."
-    ]
+    "contents": ["discursive: cancel pro-sumti/pro-bridi assignments."]
   },
   {
     "word": "da'u",
@@ -968,22 +728,15 @@
   },
   {
     "word": "dakfu",
-    "contents": [
-      "x1 is a knife (tool) for cutting x2, with blade of material x3."
-    ]
+    "contents": ["x1 is a knife (tool) for cutting x2, with blade of material x3."]
   },
   {
     "word": "dalmikce",
-    "contents": [
-      "m1 is a doctor for animal m2=d1 of species d2 for ailment m3 using treatment m4."
-    ]
+    "contents": ["m1 is a doctor for animal m2=d1 of species d2 for ailment m3 using treatment m4."]
   },
   {
     "word": "danlu",
-    "contents": [
-      "x1 is an animal/creature of species x2",
-      "x1 is biologically animate."
-    ]
+    "contents": ["x1 is an animal/creature of species x2", "x1 is biologically animate."]
   },
   {
     "word": "de",
@@ -993,41 +746,27 @@
   },
   {
     "word": "decti",
-    "contents": [
-      "x1 is a tenth [1/10",
-      "10-1] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a tenth [1/10", "10-1] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "de'a",
-    "contents": [
-      "event contour for a temporary halt and ensuing pause in a process."
-    ]
+    "contents": ["event contour for a temporary halt and ensuing pause in a process."]
   },
   {
     "word": "de'e",
-    "contents": [
-      "pro-sumti: a near future utterance."
-    ]
+    "contents": ["pro-sumti: a near future utterance."]
   },
   {
     "word": "de'i",
-    "contents": [
-      "detri modal, 1st place (for letters) dated ...",
-      "attaches date stamp."
-    ]
+    "contents": ["detri modal, 1st place (for letters) dated ...", "attaches date stamp."]
   },
   {
     "word": "de'u",
-    "contents": [
-      "pro-sumti: a recent utterance."
-    ]
+    "contents": ["pro-sumti: a recent utterance."]
   },
   {
     "word": "dei",
-    "contents": [
-      "pro-sumti: this utterance."
-    ]
+    "contents": ["pro-sumti: this utterance."]
   },
   {
     "word": "dejni",
@@ -1038,23 +777,15 @@
   },
   {
     "word": "dekto",
-    "contents": [
-      "x1 is ten [10",
-      "101] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is ten [10", "101] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "delno",
-    "contents": [
-      "x1 is x2 candela [metric unit] in luminosity (default is 1) by standard x3."
-    ]
+    "contents": ["x1 is x2 candela [metric unit] in luminosity (default is 1) by standard x3."]
   },
   {
     "word": "denci",
-    "contents": [
-      "x1 is a/the tooth [body-part] of x2",
-      "(adjective:) x1 is dental."
-    ]
+    "contents": ["x1 is a/the tooth [body-part] of x2", "(adjective:) x1 is dental."]
   },
   {
     "word": "denpa",
@@ -1070,15 +801,11 @@
   },
   {
     "word": "di'a",
-    "contents": [
-      "event contour for resumption of a paused process."
-    ]
+    "contents": ["event contour for resumption of a paused process."]
   },
   {
     "word": "di'e",
-    "contents": [
-      "pro-sumti: the next utterance."
-    ]
+    "contents": ["pro-sumti: the next utterance."]
   },
   {
     "word": "di'i",
@@ -1098,15 +825,11 @@
   },
   {
     "word": "di'u",
-    "contents": [
-      "pro-sumti: the last utterance."
-    ]
+    "contents": ["pro-sumti: the last utterance."]
   },
   {
     "word": "dinju",
-    "contents": [
-      "x1 is a building/edifice for purpose x2."
-    ]
+    "contents": ["x1 is a building/edifice for purpose x2."]
   },
   {
     "word": "djedi",
@@ -1117,9 +840,7 @@
   },
   {
     "word": "djica",
-    "contents": [
-      "x1 desires/wants/wishes x2 (event/state) for purpose x3."
-    ]
+    "contents": ["x1 desires/wants/wishes x2 (event/state) for purpose x3."]
   },
   {
     "word": "djine",
@@ -1129,78 +850,51 @@
   },
   {
     "word": "djuno",
-    "contents": [
-      "x1 knows fact(s) x2 (du'u) about subject x3 by epistemology x4."
-    ]
+    "contents": ["x1 knows fact(s) x2 (du'u) about subject x3 by epistemology x4."]
   },
   {
     "word": "do",
-    "contents": [
-      "pro-sumti: you listener(s)",
-      "identified by vocative."
-    ]
+    "contents": ["pro-sumti: you listener(s)", "identified by vocative."]
   },
   {
     "word": "do'a",
-    "contents": [
-      "discursive: generously - parsimoniously."
-    ]
+    "contents": ["discursive: generously - parsimoniously."]
   },
   {
     "word": "do'anai",
-    "contents": [
-      "discursive: generously - parsimoniously."
-    ]
+    "contents": ["discursive: generously - parsimoniously."]
   },
   {
     "word": "do'e",
-    "contents": [
-      "elliptical/unspecified modal."
-    ]
+    "contents": ["elliptical/unspecified modal."]
   },
   {
     "word": "do'i",
-    "contents": [
-      "pro-sumti: elliptical/unspecified utterance variable."
-    ]
+    "contents": ["pro-sumti: elliptical/unspecified utterance variable."]
   },
   {
     "word": "do'o",
-    "contents": [
-      "pro-sumti: you the listener & others unspecified."
-    ]
+    "contents": ["pro-sumti: you the listener & others unspecified."]
   },
   {
     "word": "do'u",
-    "contents": [
-      "elidable terminator: end vocative (often elidable)."
-    ]
+    "contents": ["elidable terminator: end vocative (often elidable)."]
   },
   {
     "word": "doi",
-    "contents": [
-      "generic vocative marker",
-      "identifies intended listener",
-      "elidable after COI."
-    ]
+    "contents": ["generic vocative marker", "identifies intended listener", "elidable after COI."]
   },
   {
     "word": "donma'o",
-    "contents": [
-      "c1 is a second person pronoun in language c4."
-    ]
+    "contents": ["c1 is a second person pronoun in language c4."]
   },
   {
     "word": "donta'a",
-    "contents": [
-      "x1 talks to you (i.e. whoever x1 is addressing) about x2 in language x3"
-    ]
+    "contents": ["x1 talks to you (i.e. whoever x1 is addressing) about x2 in language x3"]
   },
   {
     "word": "dotco",
-    "contents": [
-      "x1 reflects German/Germanic culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects German/Germanic culture/nationality/language in aspect x2."]
   },
   {
     "word": "du",
@@ -1213,29 +907,19 @@
   },
   {
     "word": "dubjavmau",
-    "contents": [
-      "x1 is greater than or equal to x2."
-    ]
+    "contents": ["x1 is greater than or equal to x2."]
   },
   {
     "word": "dubjavme'a",
-    "contents": [
-      "x1 is less than or equal to x2"
-    ]
+    "contents": ["x1 is less than or equal to x2"]
   },
   {
     "word": "du'e",
-    "contents": [
-      "digit/number: too many",
-      "subjective."
-    ]
+    "contents": ["digit/number: too many", "subjective."]
   },
   {
     "word": "du'i",
-    "contents": [
-      "dunli modal, 1st place (equalled by) equally",
-      "as much as ..."
-    ]
+    "contents": ["dunli modal, 1st place (equalled by) equally", "as much as ..."]
   },
   {
     "word": "du'u",
@@ -1252,21 +936,15 @@
   },
   {
     "word": "dunli",
-    "contents": [
-      "x1 is equal/congruent to/as much as x2 in property/dimension/quantity x3."
-    ]
+    "contents": ["x1 is equal/congruent to/as much as x2 in property/dimension/quantity x3."]
   },
   {
     "word": "dy",
-    "contents": [
-      "letteral for d."
-    ]
+    "contents": ["letteral for d."]
   },
   {
     "word": "dzipo",
-    "contents": [
-      "x1 reflects Antarctican culture/nationality/geography in aspect x2."
-    ]
+    "contents": ["x1 reflects Antarctican culture/nationality/geography in aspect x2."]
   },
   {
     "word": "dzukla",
@@ -1276,45 +954,31 @@
   },
   {
     "word": "e",
-    "contents": [
-      "logical connective: sumti afterthought and."
-    ]
+    "contents": ["logical connective: sumti afterthought and."]
   },
   {
     "word": "ebu",
-    "contents": [
-      "letteral for e."
-    ]
+    "contents": ["letteral for e."]
   },
   {
     "word": "e'e",
-    "contents": [
-      "attitudinal: competence - incompetence/inability."
-    ]
+    "contents": ["attitudinal: competence - incompetence/inability."]
   },
   {
     "word": "e'o",
-    "contents": [
-      "attitudinal: request - negative request."
-    ]
+    "contents": ["attitudinal: request - negative request."]
   },
   {
     "word": "e'u",
-    "contents": [
-      "attitudinal: suggestion - abandon suggest - warning."
-    ]
+    "contents": ["attitudinal: suggestion - abandon suggest - warning."]
   },
   {
     "word": "ei",
-    "contents": [
-      "attitudinal: obligation - freedom."
-    ]
+    "contents": ["attitudinal: obligation - freedom."]
   },
   {
     "word": "fa",
-    "contents": [
-      "sumti place tag: tag 1st sumti place."
-    ]
+    "contents": ["sumti place tag: tag 1st sumti place."]
   },
   {
     "word": "fadni",
@@ -1330,31 +994,19 @@
   },
   {
     "word": "fagyfesti",
-    "contents": [
-      "x1=fe1 is the ashes of x3=fa2, combusted by fire x2=fa1."
-    ]
+    "contents": ["x1=fe1 is the ashes of x3=fa2, combusted by fire x2=fa1."]
   },
   {
     "word": "fa'a",
-    "contents": [
-      "location tense relation/direction",
-      "arriving at/directly towards ..."
-    ]
+    "contents": ["location tense relation/direction", "arriving at/directly towards ..."]
   },
   {
     "word": "fa'o",
-    "contents": [
-      "unconditional end of text",
-      "outside regular grammar",
-      "used for computer input."
-    ]
+    "contents": ["unconditional end of text", "outside regular grammar", "used for computer input."]
   },
   {
     "word": "fa'u",
-    "contents": [
-      "non-logical connective: respectively",
-      "unmixed ordered distributed association."
-    ]
+    "contents": ["non-logical connective: respectively", "unmixed ordered distributed association."]
   },
   {
     "word": "fai",
@@ -1372,22 +1024,15 @@
   },
   {
     "word": "fau",
-    "contents": [
-      "fasnu modal, 1st place (non-causal) in the event of ..."
-    ]
+    "contents": ["fasnu modal, 1st place (non-causal) in the event of ..."]
   },
   {
     "word": "fe",
-    "contents": [
-      "sumti place tag: tag 2nd sumti place."
-    ]
+    "contents": ["sumti place tag: tag 2nd sumti place."]
   },
   {
     "word": "fe'a",
-    "contents": [
-      "binary mathematical operator: nth root of",
-      "inverse power [a to the 1/b power]."
-    ]
+    "contents": ["binary mathematical operator: nth root of", "inverse power [a to the 1/b power]."]
   },
   {
     "word": "fe'e",
@@ -1398,9 +1043,7 @@
   },
   {
     "word": "fe'o",
-    "contents": [
-      "vocative: over and out (end discussion)."
-    ]
+    "contents": ["vocative: over and out (end discussion)."]
   },
   {
     "word": "fe'u",
@@ -1411,46 +1054,31 @@
   },
   {
     "word": "femti",
-    "contents": [
-      "x1 is 10-15 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 10-15 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "festi",
-    "contents": [
-      "x1(s) is/are waste product(s) [left to waste] by x2 (event/activity)."
-    ]
+    "contents": ["x1(s) is/are waste product(s) [left to waste] by x2 (event/activity)."]
   },
   {
     "word": "fi",
-    "contents": [
-      "sumti place tag: tag 3rd sumti place."
-    ]
+    "contents": ["sumti place tag: tag 3rd sumti place."]
   },
   {
     "word": "fi'a",
-    "contents": [
-      "sumti place tag: place structure number/tag question."
-    ]
+    "contents": ["sumti place tag: place structure number/tag question."]
   },
   {
     "word": "fi'e",
-    "contents": [
-      "finti modal, 1st place (creator) created by ..."
-    ]
+    "contents": ["finti modal, 1st place (creator) created by ..."]
   },
   {
     "word": "fi'i",
-    "contents": [
-      "vocative: hospitality - inhospitality",
-      "you are welcome/ make yourself at home."
-    ]
+    "contents": ["vocative: hospitality - inhospitality", "you are welcome/ make yourself at home."]
   },
   {
     "word": "fi'o",
-    "contents": [
-      "convert selbri to nonce modal/sumti tag."
-    ]
+    "contents": ["convert selbri to nonce modal/sumti tag."]
   },
   {
     "word": "fi'u",
@@ -1461,9 +1089,7 @@
   },
   {
     "word": "filso",
-    "contents": [
-      "x1 reflects Palestinian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Palestinian culture/nationality in aspect x2."]
   },
   {
     "word": "finti",
@@ -1473,9 +1099,7 @@
   },
   {
     "word": "firgai",
-    "contents": [
-      "g1 is a mask covering the face of g2=f2."
-    ]
+    "contents": ["g1 is a mask covering the face of g2=f2."]
   },
   {
     "word": "flalu",
@@ -1485,88 +1109,59 @@
   },
   {
     "word": "fo",
-    "contents": [
-      "sumti place tag: tag 4th sumti place."
-    ]
+    "contents": ["sumti place tag: tag 4th sumti place."]
   },
   {
     "word": "fo'a",
-    "contents": [
-      "pro-sumti: he/she/it/they #6 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #6 (specified by goi)."]
   },
   {
     "word": "fo'e",
-    "contents": [
-      "pro-sumti: he/she/it/they #7 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #7 (specified by goi)."]
   },
   {
     "word": "fo'i",
-    "contents": [
-      "pro-sumti: he/she/it/they #8 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #8 (specified by goi)."]
   },
   {
     "word": "fo'o",
-    "contents": [
-      "pro-sumti: he/she/it/they #9 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #9 (specified by goi)."]
   },
   {
     "word": "fo'u",
-    "contents": [
-      "pro-sumti: he/she/it/they #10 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #10 (specified by goi)."]
   },
   {
     "word": "foi",
-    "contents": [
-      "terminator: end composite lerfu",
-      "never elidable."
-    ]
+    "contents": ["terminator: end composite lerfu", "never elidable."]
   },
   {
     "word": "fraso",
-    "contents": [
-      "x1 reflects French/Gallic culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects French/Gallic culture/nationality/language in aspect x2."]
   },
   {
     "word": "friko",
-    "contents": [
-      "x1 reflects African culture/nationality/geography in aspect x2."
-    ]
+    "contents": ["x1 reflects African culture/nationality/geography in aspect x2."]
   },
   {
     "word": "frinu",
-    "contents": [
-      "x1 is a fraction, with numerator x2, denominator x3 (x2/x3)."
-    ]
+    "contents": ["x1 is a fraction, with numerator x2, denominator x3 (x2/x3)."]
   },
   {
     "word": "fu",
-    "contents": [
-      "sumti place tag: tag 5th sumti place."
-    ]
+    "contents": ["sumti place tag: tag 5th sumti place."]
   },
   {
     "word": "fu'a",
-    "contents": [
-      "reverse Polish mathematical expression (mex) operator flag."
-    ]
+    "contents": ["reverse Polish mathematical expression (mex) operator flag."]
   },
   {
     "word": "fu'e",
-    "contents": [
-      "begin indicator long scope."
-    ]
+    "contents": ["begin indicator long scope."]
   },
   {
     "word": "fu'i",
-    "contents": [
-      "attitudinal modifier: easy - difficult."
-    ]
+    "contents": ["attitudinal modifier: easy - difficult."]
   },
   {
     "word": "fu'ivla",
@@ -1576,22 +1171,15 @@
   },
   {
     "word": "fu'o",
-    "contents": [
-      "end indicator long scope",
-      "terminates scope of all active indicators."
-    ]
+    "contents": ["end indicator long scope", "terminates scope of all active indicators."]
   },
   {
     "word": "fy",
-    "contents": [
-      "letteral for f."
-    ]
+    "contents": ["letteral for f."]
   },
   {
     "word": "ga",
-    "contents": [
-      "logical connective: forethought all but tanru-internal or (with gi)."
-    ]
+    "contents": ["logical connective: forethought all but tanru-internal or (with gi)."]
   },
   {
     "word": "gadri",
@@ -1601,9 +1189,7 @@
   },
   {
     "word": "ga'e",
-    "contents": [
-      "upper-case letteral shift."
-    ]
+    "contents": ["upper-case letteral shift."]
   },
   {
     "word": "ga'i",
@@ -1636,9 +1222,7 @@
   },
   {
     "word": "galfi",
-    "contents": [
-      "x1 (event) modifies/alters/changes/transforms/converts x2 into x3."
-    ]
+    "contents": ["x1 (event) modifies/alters/changes/transforms/converts x2 into x3."]
   },
   {
     "word": "galtu",
@@ -1666,22 +1250,15 @@
   },
   {
     "word": "gasnu",
-    "contents": [
-      "x1 [person/agent] is an agentive cause of event x2",
-      "x1 does/brings about x2."
-    ]
+    "contents": ["x1 [person/agent] is an agentive cause of event x2", "x1 does/brings about x2."]
   },
   {
     "word": "gau",
-    "contents": [
-      "gasnu modal, 1st place agent/actor case tag with active agent ..."
-    ]
+    "contents": ["gasnu modal, 1st place agent/actor case tag with active agent ..."]
   },
   {
     "word": "ge",
-    "contents": [
-      "logical connective: forethought all but tanru-internal and (with gi)."
-    ]
+    "contents": ["logical connective: forethought all but tanru-internal and (with gi)."]
   },
   {
     "word": "ge'a",
@@ -1704,9 +1281,7 @@
   },
   {
     "word": "ge'o",
-    "contents": [
-      "shift letterals to Greek alphabet."
-    ]
+    "contents": ["shift letterals to Greek alphabet."]
   },
   {
     "word": "ge'u",
@@ -1724,33 +1299,23 @@
   },
   {
     "word": "gekmau",
-    "contents": [
-      "x1 is happier than x2 about x3 by amount x4"
-    ]
+    "contents": ["x1 is happier than x2 about x3 by amount x4"]
   },
   {
     "word": "gento",
-    "contents": [
-      "x1 reflects Argentinian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Argentinian culture/nationality in aspect x2."]
   },
   {
     "word": "gerku",
-    "contents": [
-      "x1 is a dog/canine/[bitch] of species/breed x2."
-    ]
+    "contents": ["x1 is a dog/canine/[bitch] of species/breed x2."]
   },
   {
     "word": "gerzda",
-    "contents": [
-      "z1 is a doghouse for dog z2=g1."
-    ]
+    "contents": ["z1 is a doghouse for dog z2=g1."]
   },
   {
     "word": "gi",
-    "contents": [
-      "logical connective: all but tanru-internal forethought connective medial marker."
-    ]
+    "contents": ["logical connective: all but tanru-internal forethought connective medial marker."]
   },
   {
     "word": "gigdo",
@@ -1760,33 +1325,23 @@
   },
   {
     "word": "gi'a",
-    "contents": [
-      "logical connective: bridi-tail afterthought or."
-    ]
+    "contents": ["logical connective: bridi-tail afterthought or."]
   },
   {
     "word": "gi'e",
-    "contents": [
-      "logical connective: bridi-tail afterthought and."
-    ]
+    "contents": ["logical connective: bridi-tail afterthought and."]
   },
   {
     "word": "gi'i",
-    "contents": [
-      "logical connective: bridi-tail afterthought conn question."
-    ]
+    "contents": ["logical connective: bridi-tail afterthought conn question."]
   },
   {
     "word": "gi'o",
-    "contents": [
-      "logical connective: bridi-tail afterthought biconditional/iff/if-and-only-if."
-    ]
+    "contents": ["logical connective: bridi-tail afterthought biconditional/iff/if-and-only-if."]
   },
   {
     "word": "gi'u",
-    "contents": [
-      "logical connective: bridi-tail afterthought whether-or-not."
-    ]
+    "contents": ["logical connective: bridi-tail afterthought whether-or-not."]
   },
   {
     "word": "girzu",
@@ -1802,15 +1357,11 @@
   },
   {
     "word": "gleki",
-    "contents": [
-      "x1 is happy/merry/glad/gleeful about x2 (event/state)."
-    ]
+    "contents": ["x1 is happy/merry/glad/gleeful about x2 (event/state)."]
   },
   {
     "word": "glico",
-    "contents": [
-      "x1 is English/pertains to English-speaking culture in aspect x2."
-    ]
+    "contents": ["x1 is English/pertains to English-speaking culture in aspect x2."]
   },
   {
     "word": "go",
@@ -1820,21 +1371,15 @@
   },
   {
     "word": "gocti",
-    "contents": [
-      "x1 is 10-24 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 10-24 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "go'a",
-    "contents": [
-      "pro-bridi: repeats a recent bridi (usually not the last 2)."
-    ]
+    "contents": ["pro-bridi: repeats a recent bridi (usually not the last 2)."]
   },
   {
     "word": "go'e",
-    "contents": [
-      "pro-bridi: repeats the next to last bridi."
-    ]
+    "contents": ["pro-bridi: repeats the next to last bridi."]
   },
   {
     "word": "go'i",
@@ -1845,15 +1390,11 @@
   },
   {
     "word": "go'o",
-    "contents": [
-      "pro-bridi: repeats a future bridi, normally the next one."
-    ]
+    "contents": ["pro-bridi: repeats a future bridi, normally the next one."]
   },
   {
     "word": "go'u",
-    "contents": [
-      "pro-bridi: repeats a remote past bridi."
-    ]
+    "contents": ["pro-bridi: repeats a remote past bridi."]
   },
   {
     "word": "goi",
@@ -1865,33 +1406,23 @@
   },
   {
     "word": "gotro",
-    "contents": [
-      "x1 is 1024 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 1024 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "gu",
-    "contents": [
-      "logical connective: forethought all but tanru-internal whether-or-not (with gi)."
-    ]
+    "contents": ["logical connective: forethought all but tanru-internal whether-or-not (with gi)."]
   },
   {
     "word": "gu'a",
-    "contents": [
-      "logical connective: tanru-internal forethought or (with gi)."
-    ]
+    "contents": ["logical connective: tanru-internal forethought or (with gi)."]
   },
   {
     "word": "gu'e",
-    "contents": [
-      "logical connective: tanru-internal forethought and (with gi)."
-    ]
+    "contents": ["logical connective: tanru-internal forethought and (with gi)."]
   },
   {
     "word": "gu'i",
-    "contents": [
-      "logical connective: tanru-internal forethought question (with gi)."
-    ]
+    "contents": ["logical connective: tanru-internal forethought question (with gi)."]
   },
   {
     "word": "gu'o",
@@ -1901,15 +1432,11 @@
   },
   {
     "word": "gu'u",
-    "contents": [
-      "logical connective: tanru-internal forethought whether-or-not (with gi)."
-    ]
+    "contents": ["logical connective: tanru-internal forethought whether-or-not (with gi)."]
   },
   {
     "word": "gy",
-    "contents": [
-      "letteral for g."
-    ]
+    "contents": ["letteral for g."]
   },
   {
     "word": "i",
@@ -1921,107 +1448,71 @@
   },
   {
     "word": "ia",
-    "contents": [
-      "attitudinal: belief - skepticism - disbelief."
-    ]
+    "contents": ["attitudinal: belief - skepticism - disbelief."]
   },
   {
     "word": "ianai",
-    "contents": [
-      "attitudinal: belief - skepticism - disbelief."
-    ]
+    "contents": ["attitudinal: belief - skepticism - disbelief."]
   },
   {
     "word": "ibu",
-    "contents": [
-      "letteral for i."
-    ]
+    "contents": ["letteral for i."]
   },
   {
     "word": "ie",
-    "contents": [
-      "attitudinal: agreement - disagreement."
-    ]
+    "contents": ["attitudinal: agreement - disagreement."]
   },
   {
     "word": "ienai",
-    "contents": [
-      "attitudinal: agreement - disagreement."
-    ]
+    "contents": ["attitudinal: agreement - disagreement."]
   },
   {
     "word": "i'a",
-    "contents": [
-      "attitudinal: acceptance - blame."
-    ]
+    "contents": ["attitudinal: acceptance - blame."]
   },
   {
     "word": "i'e",
-    "contents": [
-      "attitudinal: approval - non-approval - disapproval."
-    ]
+    "contents": ["attitudinal: approval - non-approval - disapproval."]
   },
   {
     "word": "i'inai",
-    "contents": [
-      "attitudinal: togetherness - privacy."
-    ]
+    "contents": ["attitudinal: togetherness - privacy."]
   },
   {
     "word": "ii",
-    "contents": [
-      "attitudinal: fear - security."
-    ]
+    "contents": ["attitudinal: fear - security."]
   },
   {
     "word": "ija",
-    "contents": [
-      "logical connective: sentence afterthought or."
-    ]
+    "contents": ["logical connective: sentence afterthought or."]
   },
   {
     "word": "ije",
-    "contents": [
-      "logical connective: sentence afterthought and."
-    ]
+    "contents": ["logical connective: sentence afterthought and."]
   },
   {
     "word": "io",
-    "contents": [
-      "attitudinal: respect - disrespect."
-    ]
+    "contents": ["attitudinal: respect - disrespect."]
   },
   {
     "word": "iu",
-    "contents": [
-      "attitudinal: love - no love lost - hatred."
-    ]
+    "contents": ["attitudinal: love - no love lost - hatred."]
   },
   {
     "word": "ja",
-    "contents": [
-      "logical connective: tanru-internal afterthought or."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought or."]
   },
   {
     "word": "ja'a",
-    "contents": [
-      "bridi logical affirmer",
-      "scope is an entire bridi."
-    ]
+    "contents": ["bridi logical affirmer", "scope is an entire bridi."]
   },
   {
     "word": "ja'e",
-    "contents": [
-      "jalge modal, 1st place resultingly",
-      "therefore result ..."
-    ]
+    "contents": ["jalge modal, 1st place resultingly", "therefore result ..."]
   },
   {
     "word": "ja'o",
-    "contents": [
-      "evidential: I conclude."
-    ]
+    "contents": ["evidential: I conclude."]
   },
   {
     "word": "jai",
@@ -2051,9 +1542,7 @@
   },
   {
     "word": "je",
-    "contents": [
-      "logical connective: tanru-internal afterthought and."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought and."]
   },
   {
     "word": "jegvo",
@@ -2063,10 +1552,7 @@
   },
   {
     "word": "je'a",
-    "contents": [
-      "scalar affirmer",
-      "denies scalar negation: Indeed!."
-    ]
+    "contents": ["scalar affirmer", "denies scalar negation: Indeed!."]
   },
   {
     "word": "je'e",
@@ -2077,34 +1563,23 @@
   },
   {
     "word": "je'enai",
-    "contents": [
-      "vocative: roger (ack) - negative acknowledge",
-      "I didn't hear you."
-    ]
+    "contents": ["vocative: roger (ack) - negative acknowledge", "I didn't hear you."]
   },
   {
     "word": "je'i",
-    "contents": [
-      "logical connective: tanru-internal afterthought conn question."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought conn question."]
   },
   {
     "word": "je'o",
-    "contents": [
-      "shift letterals to Hebrew alphabet."
-    ]
+    "contents": ["shift letterals to Hebrew alphabet."]
   },
   {
     "word": "je'u",
-    "contents": [
-      "discursive: truth - falsity."
-    ]
+    "contents": ["discursive: truth - falsity."]
   },
   {
     "word": "je'unai",
-    "contents": [
-      "discursive: truth - falsity."
-    ]
+    "contents": ["discursive: truth - falsity."]
   },
   {
     "word": "jei",
@@ -2115,39 +1590,27 @@
   },
   {
     "word": "jelca",
-    "contents": [
-      "x1 burns/[ignites/is flammable/inflammable] at temperature x2 in atmosphere x3."
-    ]
+    "contents": ["x1 burns/[ignites/is flammable/inflammable] at temperature x2 in atmosphere x3."]
   },
   {
     "word": "jenai",
-    "contents": [
-      "logical connective: tanru-internal afterthought x but not y."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought x but not y."]
   },
   {
     "word": "jerxo",
-    "contents": [
-      "x1 reflects Algerian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Algerian culture/nationality in aspect x2."]
   },
   {
     "word": "ji",
-    "contents": [
-      "logical connective: sumti afterthought connective question."
-    ]
+    "contents": ["logical connective: sumti afterthought connective question."]
   },
   {
     "word": "jibni",
-    "contents": [
-      "x1 is near/close to/approximates x2 in property/quantity x3 (ka/ni)."
-    ]
+    "contents": ["x1 is near/close to/approximates x2 in property/quantity x3 (ka/ni)."]
   },
   {
     "word": "ji'a",
-    "contents": [
-      "discursive: additionally."
-    ]
+    "contents": ["discursive: additionally."]
   },
   {
     "word": "ji'i",
@@ -2157,11 +1620,7 @@
   },
   {
     "word": "ji'u",
-    "contents": [
-      "jicmu modal, 1st place (assumptions)",
-      "given that ...",
-      "based on ..."
-    ]
+    "contents": ["jicmu modal, 1st place (assumptions)", "given that ...", "based on ..."]
   },
   {
     "word": "jinvi",
@@ -2183,34 +1642,23 @@
   },
   {
     "word": "jo'a",
-    "contents": [
-      "discursive: metalinguistic affirmer."
-    ]
+    "contents": ["discursive: metalinguistic affirmer."]
   },
   {
     "word": "jo'e",
-    "contents": [
-      "non-logical connective: union of sets."
-    ]
+    "contents": ["non-logical connective: union of sets."]
   },
   {
     "word": "jo'i",
-    "contents": [
-      "join mathematical expression (mex) operands into an array."
-    ]
+    "contents": ["join mathematical expression (mex) operands into an array."]
   },
   {
     "word": "jo'o",
-    "contents": [
-      "shift letterals to Arabic alphabet."
-    ]
+    "contents": ["shift letterals to Arabic alphabet."]
   },
   {
     "word": "jo'u",
-    "contents": [
-      "non-logical connective: in common with",
-      "along with (unmixed)."
-    ]
+    "contents": ["non-logical connective: in common with", "along with (unmixed)."]
   },
   {
     "word": "joi",
@@ -2221,40 +1669,27 @@
   },
   {
     "word": "jordo",
-    "contents": [
-      "x1 reflects Jordanian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Jordanian culture/nationality in aspect x2."]
   },
   {
     "word": "ju",
-    "contents": [
-      "logical connective: tanru-internal afterthought whether-or-not."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought whether-or-not."]
   },
   {
     "word": "ju'a",
-    "contents": [
-      "evidential: I state - (default) elliptical/non-specific basis."
-    ]
+    "contents": ["evidential: I state - (default) elliptical/non-specific basis."]
   },
   {
     "word": "ju'o",
-    "contents": [
-      "attitudinal modifier: certainty - uncertainty - impossibility."
-    ]
+    "contents": ["attitudinal modifier: certainty - uncertainty - impossibility."]
   },
   {
     "word": "ju'u",
-    "contents": [
-      "binary mathematical operator: number base",
-      "[a interpreted in the base b]."
-    ]
+    "contents": ["binary mathematical operator: number base", "[a interpreted in the base b]."]
   },
   {
     "word": "jundi",
-    "contents": [
-      "x1 is attentive towards/attends/tends/pays attention to object/affair x2."
-    ]
+    "contents": ["x1 is attentive towards/attends/tends/pays attention to object/affair x2."]
   },
   {
     "word": "jungo",
@@ -2264,9 +1699,7 @@
   },
   {
     "word": "jy",
-    "contents": [
-      "letteral for j."
-    ]
+    "contents": ["letteral for j."]
   },
   {
     "word": "ka",
@@ -2277,41 +1710,27 @@
   },
   {
     "word": "kadno",
-    "contents": [
-      "x1 reflects Canadian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Canadian culture/nationality in aspect x2."]
   },
   {
     "word": "ka'a",
-    "contents": [
-      "klama modal, 1st place gone to by ..."
-    ]
+    "contents": ["klama modal, 1st place gone to by ..."]
   },
   {
     "word": "ka'e",
-    "contents": [
-      "modal aspect: innate capability",
-      "possibly unrealized."
-    ]
+    "contents": ["modal aspect: innate capability", "possibly unrealized."]
   },
   {
     "word": "ka'o",
-    "contents": [
-      "digit/number: imaginary i",
-      "square root of -1."
-    ]
+    "contents": ["digit/number: imaginary i", "square root of -1."]
   },
   {
     "word": "ka'u",
-    "contents": [
-      "evidential: I know by cultural means (myth or custom)."
-    ]
+    "contents": ["evidential: I know by cultural means (myth or custom)."]
   },
   {
     "word": "kai",
-    "contents": [
-      "ckaji modal, 1st place characterizing ..."
-    ]
+    "contents": ["ckaji modal, 1st place characterizing ..."]
   },
   {
     "word": "kalri",
@@ -2321,21 +1740,15 @@
   },
   {
     "word": "kalselvi'i",
-    "contents": [
-      "x1=v2 is a tear/tear fluid of x2=v1."
-    ]
+    "contents": ["x1=v2 is a tear/tear fluid of x2=v1."]
   },
   {
     "word": "kambla",
-    "contents": [
-      "x1 is blueness"
-    ]
+    "contents": ["x1 is blueness"]
   },
   {
     "word": "kanji",
-    "contents": [
-      "x1 calculates/reckons/computes x2 [value (ni)/state] from data x3 by process x4."
-    ]
+    "contents": ["x1 calculates/reckons/computes x2 [value (ni)/state] from data x3 by process x4."]
   },
   {
     "word": "kanla",
@@ -2347,9 +1760,7 @@
   },
   {
     "word": "kanro",
-    "contents": [
-      "x1 is healthy/fit/well/in good health by standard x2."
-    ]
+    "contents": ["x1 is healthy/fit/well/in good health by standard x2."]
   },
   {
     "word": "karce",
@@ -2359,9 +1770,7 @@
   },
   {
     "word": "karcykla",
-    "contents": [
-      "x1 comes/goes to x2 from x3 via route x4 using car x5"
-    ]
+    "contents": ["x1 comes/goes to x2 from x3 via route x4 using car x5"]
   },
   {
     "word": "kau",
@@ -2379,15 +1788,11 @@
   },
   {
     "word": "ke'a",
-    "contents": [
-      "pro-sumti: relativized sumti (object of relative clause)."
-    ]
+    "contents": ["pro-sumti: relativized sumti (object of relative clause)."]
   },
   {
     "word": "ke'e",
-    "contents": [
-      "elidable terminator: end of tanru left grouping override (usually elidable)."
-    ]
+    "contents": ["elidable terminator: end of tanru left grouping override (usually elidable)."]
   },
   {
     "word": "ke'i",
@@ -2399,27 +1804,19 @@
   },
   {
     "word": "ke'o",
-    "contents": [
-      "vocative: please repeat."
-    ]
+    "contents": ["vocative: please repeat."]
   },
   {
     "word": "ke'u",
-    "contents": [
-      "discursive: repeating - continuing."
-    ]
+    "contents": ["discursive: repeating - continuing."]
   },
   {
     "word": "ke'unai",
-    "contents": [
-      "discursive: repeating - continuing."
-    ]
+    "contents": ["discursive: repeating - continuing."]
   },
   {
     "word": "kei",
-    "contents": [
-      "elidable terminator: end abstraction bridi (often elidable)."
-    ]
+    "contents": ["elidable terminator: end abstraction bridi (often elidable)."]
   },
   {
     "word": "kelvo",
@@ -2429,9 +1826,7 @@
   },
   {
     "word": "ketco",
-    "contents": [
-      "x1 reflects South American culture/nationality/geography in aspect x2."
-    ]
+    "contents": ["x1 reflects South American culture/nationality/geography in aspect x2."]
   },
   {
     "word": "ki",
@@ -2442,36 +1837,23 @@
   },
   {
     "word": "ki'a",
-    "contents": [
-      "attitudinal question: confusion about something said."
-    ]
+    "contents": ["attitudinal question: confusion about something said."]
   },
   {
     "word": "ki'o",
-    "contents": [
-      "digit/number: number comma",
-      "thousands."
-    ]
+    "contents": ["digit/number: number comma", "thousands."]
   },
   {
     "word": "ki'u",
-    "contents": [
-      "krinu modal, 1st place (justified by) justifiably",
-      "because of reason ..."
-    ]
+    "contents": ["krinu modal, 1st place (justified by) justifiably", "because of reason ..."]
   },
   {
     "word": "kilto",
-    "contents": [
-      "x1 is a thousand [1000",
-      "103] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a thousand [1000", "103] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "kisto",
-    "contents": [
-      "x1 reflects Pakistani/Pashto culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Pakistani/Pashto culture/nationality/language in aspect x2."]
   },
   {
     "word": "klama",
@@ -2487,52 +1869,35 @@
   },
   {
     "word": "ko",
-    "contents": [
-      "pro-sumti: you (imperative)",
-      "make it true for you, the listener."
-    ]
+    "contents": ["pro-sumti: you (imperative)", "make it true for you, the listener."]
   },
   {
     "word": "ko'a",
-    "contents": [
-      "pro-sumti: he/she/it/they #1 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #1 (specified by goi)."]
   },
   {
     "word": "ko'e",
-    "contents": [
-      "pro-sumti: he/she/it/they #2 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #2 (specified by goi)."]
   },
   {
     "word": "ko'i",
-    "contents": [
-      "pro-sumti: he/she/it/they #3 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #3 (specified by goi)."]
   },
   {
     "word": "ko'o",
-    "contents": [
-      "pro-sumti: he/she/it/they #4 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #4 (specified by goi)."]
   },
   {
     "word": "ko'u",
-    "contents": [
-      "pro-sumti: he/she/it/they #5 (specified by goi)."
-    ]
+    "contents": ["pro-sumti: he/she/it/they #5 (specified by goi)."]
   },
   {
     "word": "krasi",
-    "contents": [
-      "x1 (site/event) is a source/start/beginning/origin of x2 (object/event/process)."
-    ]
+    "contents": ["x1 (site/event) is a source/start/beginning/origin of x2 (object/event/process)."]
   },
   {
     "word": "krecau",
-    "contents": [
-      "x1 (body or body part) is hairless"
-    ]
+    "contents": ["x1 (body or body part) is hairless"]
   },
   {
     "word": "krici",
@@ -2548,22 +1913,15 @@
   },
   {
     "word": "ku",
-    "contents": [
-      "elidable terminator: end description, modal, or negator sumti",
-      "often elidable."
-    ]
+    "contents": ["elidable terminator: end description, modal, or negator sumti", "often elidable."]
   },
   {
     "word": "kuarka",
-    "contents": [
-      "x1 is a quark with flavor x2."
-    ]
+    "contents": ["x1 is a quark with flavor x2."]
   },
   {
     "word": "ku'a",
-    "contents": [
-      "non-logical connective: intersection of sets."
-    ]
+    "contents": ["non-logical connective: intersection of sets."]
   },
   {
     "word": "ku'e",
@@ -2574,9 +1932,7 @@
   },
   {
     "word": "ku'i",
-    "contents": [
-      "discursive: however/but/in contrast."
-    ]
+    "contents": ["discursive: however/but/in contrast."]
   },
   {
     "word": "ku'o",
@@ -2587,9 +1943,7 @@
   },
   {
     "word": "kuldi'u",
-    "contents": [
-      "d1 is a building housing school c1 teaching subject c3 to audience c4."
-    ]
+    "contents": ["d1 is a building housing school c1 teaching subject c3 to audience c4."]
   },
   {
     "word": "kurji",
@@ -2599,16 +1953,11 @@
   },
   {
     "word": "ky",
-    "contents": [
-      "letteral for k."
-    ]
+    "contents": ["letteral for k."]
   },
   {
     "word": "la",
-    "contents": [
-      "name descriptor: the one(s) called ...",
-      "takes name or selbri description."
-    ]
+    "contents": ["name descriptor: the one(s) called ...", "takes name or selbri description."]
   },
   {
     "word": "ladru",
@@ -2633,24 +1982,15 @@
   },
   {
     "word": "la'i",
-    "contents": [
-      "name descriptor: the set of those named ...",
-      "takes name or selbri description."
-    ]
+    "contents": ["name descriptor: the set of those named ...", "takes name or selbri description."]
   },
   {
     "word": "la'o",
-    "contents": [
-      "delimited non-Lojban name",
-      "the resulting quote sumti is treated as a name."
-    ]
+    "contents": ["delimited non-Lojban name", "the resulting quote sumti is treated as a name."]
   },
   {
     "word": "la'u",
-    "contents": [
-      "klani modal, 1st place (amount) quantifying ...",
-      "being a quantity of ..."
-    ]
+    "contents": ["klani modal, 1st place (amount) quantifying ...", "being a quantity of ..."]
   },
   {
     "word": "lai",
@@ -2661,33 +2001,23 @@
   },
   {
     "word": "lanme",
-    "contents": [
-      "x1 is a sheep/[lamb/ewe/ram] of species/breed x2 of flock x3."
-    ]
+    "contents": ["x1 is a sheep/[lamb/ewe/ram] of species/breed x2 of flock x3."]
   },
   {
     "word": "lantro",
-    "contents": [
-      "x1 shepherds flock x2 composed of sheep x3"
-    ]
+    "contents": ["x1 shepherds flock x2 composed of sheep x3"]
   },
   {
     "word": "latmo",
-    "contents": [
-      "x1 reflects Latin/Roman/Romance culture/empire/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Latin/Roman/Romance culture/empire/language in aspect x2."]
   },
   {
     "word": "lau",
-    "contents": [
-      "2-word letteral/shift: punctuation mark or special symbol follows."
-    ]
+    "contents": ["2-word letteral/shift: punctuation mark or special symbol follows."]
   },
   {
     "word": "le",
-    "contents": [
-      "non-veridical descriptor: the one(s) described as ..."
-    ]
+    "contents": ["non-veridical descriptor: the one(s) described as ..."]
   },
   {
     "word": "lebna",
@@ -2697,40 +2027,27 @@
   },
   {
     "word": "le'a",
-    "contents": [
-      "klesi modal, 1st place (scalar set) in/of category ..."
-    ]
+    "contents": ["klesi modal, 1st place (scalar set) in/of category ..."]
   },
   {
     "word": "le'e",
-    "contents": [
-      "non-veridical descriptor: the stereotype of those described as ..."
-    ]
+    "contents": ["non-veridical descriptor: the stereotype of those described as ..."]
   },
   {
     "word": "le'i",
-    "contents": [
-      "non-veridical descriptor: the set of those described as ..., treated as a set."
-    ]
+    "contents": ["non-veridical descriptor: the set of those described as ..., treated as a set."]
   },
   {
     "word": "le'o",
-    "contents": [
-      "attitudinal modifier: aggressive - passive - defensive."
-    ]
+    "contents": ["attitudinal modifier: aggressive - passive - defensive."]
   },
   {
     "word": "le'u",
-    "contents": [
-      "end quote of questionable or out-of-context text",
-      "not elidable."
-    ]
+    "contents": ["end quote of questionable or out-of-context text", "not elidable."]
   },
   {
     "word": "lei",
-    "contents": [
-      "non-veridical descriptor: the mass of individual(s) described as ..."
-    ]
+    "contents": ["non-veridical descriptor: the mass of individual(s) described as ..."]
   },
   {
     "word": "lerfu",
@@ -2740,9 +2057,7 @@
   },
   {
     "word": "lervla",
-    "contents": [
-      "v1 is a word which stands for the letter/digit/symbol v2=l1 in language v3."
-    ]
+    "contents": ["v1 is a word which stands for the letter/digit/symbol v2=l1 in language v3."]
   },
   {
     "word": "li",
@@ -2753,9 +2068,7 @@
   },
   {
     "word": "libjo",
-    "contents": [
-      "x1 reflects Libyan culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Libyan culture/nationality in aspect x2."]
   },
   {
     "word": "li'i",
@@ -2766,9 +2079,7 @@
   },
   {
     "word": "li'o",
-    "contents": [
-      "discursive: omitted text (quoted material)."
-    ]
+    "contents": ["discursive: omitted text (quoted material)."]
   },
   {
     "word": "li'u",
@@ -2797,9 +2108,7 @@
   },
   {
     "word": "litki",
-    "contents": [
-      "x1 is liquid/fluid, of composition/material including x2, under conditions x3."
-    ]
+    "contents": ["x1 is liquid/fluid, of composition/material including x2, under conditions x3."]
   },
   {
     "word": "litru",
@@ -2810,9 +2119,7 @@
   },
   {
     "word": "lo",
-    "contents": [
-      "descriptor: the one, which (is / does) ... / those, which (are / do) ..."
-    ]
+    "contents": ["descriptor: the one, which (is / does) ... / those, which (are / do) ..."]
   },
   {
     "word": "logji",
@@ -2822,21 +2129,15 @@
   },
   {
     "word": "lo'a",
-    "contents": [
-      "shift letterals to Lojban (Roman) alphabet."
-    ]
+    "contents": ["shift letterals to Lojban (Roman) alphabet."]
   },
   {
     "word": "lo'e",
-    "contents": [
-      "veridical descriptor: the typical one(s) who really is(are) ..."
-    ]
+    "contents": ["veridical descriptor: the typical one(s) who really is(are) ..."]
   },
   {
     "word": "lo'i",
-    "contents": [
-      "veridical descriptor: the set of those that really are ..., treated as a set."
-    ]
+    "contents": ["veridical descriptor: the set of those that really are ..., treated as a set."]
   },
   {
     "word": "lo'o",
@@ -2855,27 +2156,19 @@
   },
   {
     "word": "loi",
-    "contents": [
-      "veridical descriptor: the mass of individual(s) that is(are) ..."
-    ]
+    "contents": ["veridical descriptor: the mass of individual(s) that is(are) ..."]
   },
   {
     "word": "lojban",
-    "contents": [
-      "Lojban."
-    ]
+    "contents": ["Lojban."]
   },
   {
     "word": "lojbangirz",
-    "contents": [
-      "Logical Language Group (LLG)"
-    ]
+    "contents": ["Logical Language Group (LLG)"]
   },
   {
     "word": "lojbaugri",
-    "contents": [
-      "x1 is the Logical Language Group (LLG)."
-    ]
+    "contents": ["x1 is the Logical Language Group (LLG)."]
   },
   {
     "word": "lojbo",
@@ -2885,16 +2178,11 @@
   },
   {
     "word": "lu",
-    "contents": [
-      "start grammatical quotation",
-      "quoted text should be grammatical on its own."
-    ]
+    "contents": ["start grammatical quotation", "quoted text should be grammatical on its own."]
   },
   {
     "word": "lubno",
-    "contents": [
-      "x1 reflects Lebanese culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Lebanese culture/nationality in aspect x2."]
   },
   {
     "word": "lu'a",
@@ -2939,9 +2227,7 @@
   },
   {
     "word": "ly",
-    "contents": [
-      "letteral for l."
-    ]
+    "contents": ["letteral for l."]
   },
   {
     "word": "ma",
@@ -2965,9 +2251,7 @@
   },
   {
     "word": "ma'i",
-    "contents": [
-      "manri modal, 1st place (by standard 2) in reference frame ..."
-    ]
+    "contents": ["manri modal, 1st place (by standard 2) in reference frame ..."]
   },
   {
     "word": "ma'o",
@@ -2977,11 +2261,7 @@
   },
   {
     "word": "ma'u",
-    "contents": [
-      "digit/number: plus sign",
-      "positive number",
-      "default any positive."
-    ]
+    "contents": ["digit/number: plus sign", "positive number", "default any positive."]
   },
   {
     "word": "mai",
@@ -3000,42 +2280,27 @@
   },
   {
     "word": "matne",
-    "contents": [
-      "x1 is a quantity of/contains butter/oleo/margarine/shortening from source x2."
-    ]
+    "contents": ["x1 is a quantity of/contains butter/oleo/margarine/shortening from source x2."]
   },
   {
     "word": "mau",
-    "contents": [
-      "zmadu modal, 1st place (a greater) exceeded by ...",
-      "usually a sumti modifier."
-    ]
+    "contents": ["zmadu modal, 1st place (a greater) exceeded by ...", "usually a sumti modifier."]
   },
   {
     "word": "me",
-    "contents": [
-      "convert sumti to selbri/tanru element",
-      "x1 is specific to [sumti] in aspect x2."
-    ]
+    "contents": ["convert sumti to selbri/tanru element", "x1 is specific to [sumti] in aspect x2."]
   },
   {
     "word": "megdo",
-    "contents": [
-      "x1 is a million [106] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a million [106] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "me'a",
-    "contents": [
-      "mleca modal, 1st place (a lesser) undercut by ...",
-      "usually a sumti modifier."
-    ]
+    "contents": ["mleca modal, 1st place (a lesser) undercut by ...", "usually a sumti modifier."]
   },
   {
     "word": "me'i",
-    "contents": [
-      "digit/number: less than."
-    ]
+    "contents": ["digit/number: less than."]
   },
   {
     "word": "me'o",
@@ -3046,10 +2311,7 @@
   },
   {
     "word": "me'u",
-    "contents": [
-      "elidable terminator: end sumti that was converted to selbri",
-      "usually elidable."
-    ]
+    "contents": ["elidable terminator: end sumti that was converted to selbri", "usually elidable."]
   },
   {
     "word": "mei",
@@ -3066,34 +2328,23 @@
   },
   {
     "word": "melbi",
-    "contents": [
-      "x1 is beautiful/pleasant to x2 in aspect x3 (ka) by aesthetic standard x4."
-    ]
+    "contents": ["x1 is beautiful/pleasant to x2 in aspect x3 (ka) by aesthetic standard x4."]
   },
   {
     "word": "meljo",
-    "contents": [
-      "x1 reflects Malaysian/Malay culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Malaysian/Malay culture/nationality/language in aspect x2."]
   },
   {
     "word": "merko",
-    "contents": [
-      "x1 pertains to USA/American culture/nationality/dialect in aspect x2."
-    ]
+    "contents": ["x1 pertains to USA/American culture/nationality/dialect in aspect x2."]
   },
   {
     "word": "mexno",
-    "contents": [
-      "x1 reflects Mexican culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Mexican culture/nationality in aspect x2."]
   },
   {
     "word": "mi",
-    "contents": [
-      "pro-sumti: me/we the speaker(s)/author(s)",
-      "identified by self-vocative."
-    ]
+    "contents": ["pro-sumti: me/we the speaker(s)/author(s)", "identified by self-vocative."]
   },
   {
     "word": "midju",
@@ -3110,10 +2361,7 @@
   },
   {
     "word": "mi'e",
-    "contents": [
-      "self vocative: self-introduction - denial of identity",
-      "identifies speaker."
-    ]
+    "contents": ["self vocative: self-introduction - denial of identity", "identifies speaker."]
   },
   {
     "word": "mi'i",
@@ -3123,15 +2371,11 @@
   },
   {
     "word": "mi'o",
-    "contents": [
-      "pro-sumti: me/we the speaker(s)/author(s) & you the listener(s)."
-    ]
+    "contents": ["pro-sumti: me/we the speaker(s)/author(s) & you the listener(s)."]
   },
   {
     "word": "mi'u",
-    "contents": [
-      "discursive: ditto."
-    ]
+    "contents": ["discursive: ditto."]
   },
   {
     "word": "mikce",
@@ -3141,9 +2385,7 @@
   },
   {
     "word": "mikri",
-    "contents": [
-      "x1 is a millionth [10-6] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a millionth [10-6] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "milti",
@@ -3161,9 +2403,7 @@
   },
   {
     "word": "misro",
-    "contents": [
-      "x1 reflects Egyptian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Egyptian culture/nationality in aspect x2."]
   },
   {
     "word": "mlatu",
@@ -3174,22 +2414,15 @@
   },
   {
     "word": "mleca",
-    "contents": [
-      "x1 is less than x2 in property/quantity x3 (ka/ni) by amount x4."
-    ]
+    "contents": ["x1 is less than x2 in property/quantity x3 (ka/ni) by amount x4."]
   },
   {
     "word": "mo",
-    "contents": [
-      "pro-bridi: bridi/selbri/brivla question."
-    ]
+    "contents": ["pro-bridi: bridi/selbri/brivla question."]
   },
   {
     "word": "mo'a",
-    "contents": [
-      "digit/number: too few",
-      "subjective."
-    ]
+    "contents": ["digit/number: too few", "subjective."]
   },
   {
     "word": "mo'e",
@@ -3200,9 +2433,7 @@
   },
   {
     "word": "mo'i",
-    "contents": [
-      "mark motions in space-time."
-    ]
+    "contents": ["mark motions in space-time."]
   },
   {
     "word": "mo'o",
@@ -3213,10 +2444,7 @@
   },
   {
     "word": "mo'u",
-    "contents": [
-      "interval event contour: at the natural ending point of ...",
-      "completive | >|<."
-    ]
+    "contents": ["interval event contour: at the natural ending point of ...", "completive | >|<."]
   },
   {
     "word": "moi",
@@ -3227,39 +2455,27 @@
   },
   {
     "word": "mojysu'a",
-    "contents": [
-      "s1 is a structure of parts s2 as a monument/memorial to m3."
-    ]
+    "contents": ["s1 is a structure of parts s2 as a monument/memorial to m3."]
   },
   {
     "word": "mokca",
-    "contents": [
-      "x1 is a point/instant/moment [0-dimensional shape/form] in/on/at time/place x2."
-    ]
+    "contents": ["x1 is a point/instant/moment [0-dimensional shape/form] in/on/at time/place x2."]
   },
   {
     "word": "molro",
-    "contents": [
-      "x1 is x2 mole(s) [metric unit] in substance (default is 1) by standard x3."
-    ]
+    "contents": ["x1 is x2 mole(s) [metric unit] in substance (default is 1) by standard x3."]
   },
   {
     "word": "morko",
-    "contents": [
-      "x1 reflects Moroccan culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Moroccan culture/nationality in aspect x2."]
   },
   {
     "word": "mrostu",
-    "contents": [
-      "s1 is the grave/tomb of m1=s2."
-    ]
+    "contents": ["s1 is the grave/tomb of m1=s2."]
   },
   {
     "word": "mu",
-    "contents": [
-      "digit/number: 5 (digit) [five]."
-    ]
+    "contents": ["digit/number: 5 (digit) [five]."]
   },
   {
     "word": "mu'e",
@@ -3270,15 +2486,11 @@
   },
   {
     "word": "mu'i",
-    "contents": [
-      "mukti modal, 1st place because of motive ..."
-    ]
+    "contents": ["mukti modal, 1st place because of motive ..."]
   },
   {
     "word": "mu'onai",
-    "contents": [
-      "vocative: over (response OK) - more to come."
-    ]
+    "contents": ["vocative: over (response OK) - more to come."]
   },
   {
     "word": "mukti",
@@ -3300,9 +2512,7 @@
   },
   {
     "word": "my",
-    "contents": [
-      "letteral for m."
-    ]
+    "contents": ["letteral for m."]
   },
   {
     "word": "na",
@@ -3314,23 +2524,15 @@
   },
   {
     "word": "na'a",
-    "contents": [
-      "cancel all letteral shifts."
-    ]
+    "contents": ["cancel all letteral shifts."]
   },
   {
     "word": "na'e",
-    "contents": [
-      "contrary scalar negator: other than ...",
-      "not ...",
-      "a scale or set is implied."
-    ]
+    "contents": ["contrary scalar negator: other than ...", "not ...", "a scale or set is implied."]
   },
   {
     "word": "na'i",
-    "contents": [
-      "discursive: metalinguistic negator."
-    ]
+    "contents": ["discursive: metalinguistic negator."]
   },
   {
     "word": "na'o",
@@ -3349,28 +2551,19 @@
   },
   {
     "word": "na'ujbi",
-    "contents": [
-      "x1 is approximately equal to x2."
-    ]
+    "contents": ["x1 is approximately equal to x2."]
   },
   {
     "word": "nai",
-    "contents": [
-      "attached to cmavo to negate them",
-      "various negation-related meanings."
-    ]
+    "contents": ["attached to cmavo to negate them", "various negation-related meanings."]
   },
   {
     "word": "naja",
-    "contents": [
-      "logical connective: tanru-internal afterthought conditional/only if."
-    ]
+    "contents": ["logical connective: tanru-internal afterthought conditional/only if."]
   },
   {
     "word": "nakykemcinctu",
-    "contents": [
-      "x1 is a male teacher of sexuality to audience x2."
-    ]
+    "contents": ["x1 is a male teacher of sexuality to audience x2."]
   },
   {
     "word": "namcu",
@@ -3381,10 +2574,7 @@
   },
   {
     "word": "nanmu",
-    "contents": [
-      "x1 is a man/men",
-      "x1 is a male humanoid person [not necessarily adult]."
-    ]
+    "contents": ["x1 is a man/men", "x1 is a male humanoid person [not necessarily adult]."]
   },
   {
     "word": "nanvi",
@@ -3394,9 +2584,7 @@
   },
   {
     "word": "nau",
-    "contents": [
-      "tense: refers to current space/time reference absolutely."
-    ]
+    "contents": ["tense: refers to current space/time reference absolutely."]
   },
   {
     "word": "ne",
@@ -3406,9 +2594,7 @@
   },
   {
     "word": "nei",
-    "contents": [
-      "pro-bridi: repeats the current bridi."
-    ]
+    "contents": ["pro-bridi: repeats the current bridi."]
   },
   {
     "word": "ni",
@@ -3433,38 +2619,23 @@
   },
   {
     "word": "ni'i",
-    "contents": [
-      "nibli modal, 1st place logically",
-      "logically because ..."
-    ]
+    "contents": ["nibli modal, 1st place logically", "logically because ..."]
   },
   {
     "word": "ni'o",
-    "contents": [
-      "discursive: paragraph break",
-      "introduce new topic."
-    ]
+    "contents": ["discursive: paragraph break", "introduce new topic."]
   },
   {
     "word": "ni'u",
-    "contents": [
-      "digit/number: minus sign",
-      "negative number)",
-      "default any negative."
-    ]
+    "contents": ["digit/number: minus sign", "negative number)", "default any negative."]
   },
   {
     "word": "nimre",
-    "contents": [
-      "x1 is a quantity of citrus [fruit/tree, etc.] of species/strain x2."
-    ]
+    "contents": ["x1 is a quantity of citrus [fruit/tree, etc.] of species/strain x2."]
   },
   {
     "word": "ninmu",
-    "contents": [
-      "x1 is a woman/women",
-      "x1 is a female humanoid person [not necessarily adult]."
-    ]
+    "contents": ["x1 is a woman/women", "x1 is a female humanoid person [not necessarily adult]."]
   },
   {
     "word": "nitcu",
@@ -3474,15 +2645,11 @@
   },
   {
     "word": "nixli",
-    "contents": [
-      "x1 is a girl [young female person] of age x2 immature by standard x3."
-    ]
+    "contents": ["x1 is a girl [young female person] of age x2 immature by standard x3."]
   },
   {
     "word": "no",
-    "contents": [
-      "digit/number: 0 (digit) [zero]."
-    ]
+    "contents": ["digit/number: 0 (digit) [zero]."]
   },
   {
     "word": "nobli",
@@ -3492,35 +2659,23 @@
   },
   {
     "word": "noda",
-    "contents": [
-      "logically quantified sumti: nothing at all (unless restricted)."
-    ]
+    "contents": ["logically quantified sumti: nothing at all (unless restricted)."]
   },
   {
     "word": "no'a",
-    "contents": [
-      "pro-bridi: repeats the bridi in which this one is embedded."
-    ]
+    "contents": ["pro-bridi: repeats the bridi in which this one is embedded."]
   },
   {
     "word": "no'e",
-    "contents": [
-      "midpoint scalar negator: neutral point between je'a and to'e",
-      "\"not really\"."
-    ]
+    "contents": ["midpoint scalar negator: neutral point between je'a and to'e", "\"not really\"."]
   },
   {
     "word": "no'i",
-    "contents": [
-      "discursive: paragraph break",
-      "resume previous topic."
-    ]
+    "contents": ["discursive: paragraph break", "resume previous topic."]
   },
   {
     "word": "no'o",
-    "contents": [
-      "digit/number: typical/average value."
-    ]
+    "contents": ["digit/number: typical/average value."]
   },
   {
     "word": "no'u",
@@ -3537,9 +2692,7 @@
   },
   {
     "word": "nolraitru",
-    "contents": [
-      "t1=n1 is a regent/monarch of t2 by standard n2."
-    ]
+    "contents": ["t1=n1 is a regent/monarch of t2 by standard n2."]
   },
   {
     "word": "nu",
@@ -3550,15 +2703,11 @@
   },
   {
     "word": "nu'a",
-    "contents": [
-      "convert mathematical expression (mex) operator to a selbri/tanru component."
-    ]
+    "contents": ["convert mathematical expression (mex) operator to a selbri/tanru component."]
   },
   {
     "word": "nu'e",
-    "contents": [
-      "vocative: promise - promise release - un-promise."
-    ]
+    "contents": ["vocative: promise - promise release - un-promise."]
   },
   {
     "word": "nu'i",
@@ -3569,10 +2718,7 @@
   },
   {
     "word": "nu'o",
-    "contents": [
-      "modal aspect: can but has not",
-      "unrealized potential."
-    ]
+    "contents": ["modal aspect: can but has not", "unrealized potential."]
   },
   {
     "word": "nu'u",
@@ -3583,9 +2729,7 @@
   },
   {
     "word": "nuncti",
-    "contents": [
-      "n1 is an event at which c1 eat(s) c2."
-    ]
+    "contents": ["n1 is an event at which c1 eat(s) c2."]
   },
   {
     "word": "nunctu",
@@ -3602,58 +2746,39 @@
   },
   {
     "word": "ny",
-    "contents": [
-      "letteral for n."
-    ]
+    "contents": ["letteral for n."]
   },
   {
     "word": "o",
-    "contents": [
-      "logical connective: sumti afterthought biconditional/iff/if-and-only-if."
-    ]
+    "contents": ["logical connective: sumti afterthought biconditional/iff/if-and-only-if."]
   },
   {
     "word": "obu",
-    "contents": [
-      "letteral for o."
-    ]
+    "contents": ["letteral for o."]
   },
   {
     "word": "o'u",
-    "contents": [
-      "attitudinal: relaxation - composure - stress."
-    ]
+    "contents": ["attitudinal: relaxation - composure - stress."]
   },
   {
     "word": "oi",
-    "contents": [
-      "attitudinal: complaint - pleasure."
-    ]
+    "contents": ["attitudinal: complaint - pleasure."]
   },
   {
     "word": "oinai",
-    "contents": [
-      "attitudinal: complaint - pleasure."
-    ]
+    "contents": ["attitudinal: complaint - pleasure."]
   },
   {
     "word": "onai",
-    "contents": [
-      "logical connective: sumti afterthought exclusive or",
-      "Latin 'aut'."
-    ]
+    "contents": ["logical connective: sumti afterthought exclusive or", "Latin 'aut'."]
   },
   {
     "word": "pa",
-    "contents": [
-      "digit/number: 1 (digit) [one]."
-    ]
+    "contents": ["digit/number: 1 (digit) [one]."]
   },
   {
     "word": "pacru'i",
-    "contents": [
-      "x1 is an evil spirit / demon"
-    ]
+    "contents": ["x1 is an evil spirit / demon"]
   },
   {
     "word": "pagbu",
@@ -3664,15 +2789,11 @@
   },
   {
     "word": "pa'e",
-    "contents": [
-      "discursive: justice - prejudice."
-    ]
+    "contents": ["discursive: justice - prejudice."]
   },
   {
     "word": "pa'enai",
-    "contents": [
-      "discursive: justice - prejudice."
-    ]
+    "contents": ["discursive: justice - prejudice."]
   },
   {
     "word": "pai",
@@ -3690,27 +2811,19 @@
   },
   {
     "word": "paso",
-    "contents": [
-      "number/quantity: 19 [nineteen]."
-    ]
+    "contents": ["number/quantity: 19 [nineteen]."]
   },
   {
     "word": "patyta'a",
-    "contents": [
-      "p1=t1 complains verbally to p3=t2 about p2=t3 in language t4"
-    ]
+    "contents": ["p1=t1 complains verbally to p3=t2 about p2=t3 in language t4"]
   },
   {
     "word": "pau",
-    "contents": [
-      "discursive: optional question premarker."
-    ]
+    "contents": ["discursive: optional question premarker."]
   },
   {
     "word": "paunai",
-    "contents": [
-      "discursive: unreal/rhetorical question follows."
-    ]
+    "contents": ["discursive: unreal/rhetorical question follows."]
   },
   {
     "word": "pe",
@@ -3721,21 +2834,15 @@
   },
   {
     "word": "pe'a",
-    "contents": [
-      "marks a construct as figurative (non-literal/metaphorical) speech/text."
-    ]
+    "contents": ["marks a construct as figurative (non-literal/metaphorical) speech/text."]
   },
   {
     "word": "pe'e",
-    "contents": [
-      "marks the following connective as joining termsets."
-    ]
+    "contents": ["marks the following connective as joining termsets."]
   },
   {
     "word": "pe'i",
-    "contents": [
-      "evidential: I opine (subjective claim)."
-    ]
+    "contents": ["evidential: I opine (subjective claim)."]
   },
   {
     "word": "pe'o",
@@ -3752,40 +2859,27 @@
   },
   {
     "word": "pelnimre",
-    "contents": [
-      "x1 is a lemon of variety x2."
-    ]
+    "contents": ["x1 is a lemon of variety x2."]
   },
   {
     "word": "pelxu",
-    "contents": [
-      "x1 is yellow/golden [color adjective]."
-    ]
+    "contents": ["x1 is yellow/golden [color adjective]."]
   },
   {
     "word": "petso",
-    "contents": [
-      "x1 is 1015 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 1015 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "pi",
-    "contents": [
-      "digit/number: radix (number base) point",
-      "default decimal."
-    ]
+    "contents": ["digit/number: radix (number base) point", "default decimal."]
   },
   {
     "word": "picti",
-    "contents": [
-      "x1 is a trillionth [10-12] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a trillionth [10-12] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "pi'a",
-    "contents": [
-      "n-ary mathematical operator: operands are vectors to be treated as matrix rows."
-    ]
+    "contents": ["n-ary mathematical operator: operands are vectors to be treated as matrix rows."]
   },
   {
     "word": "pi'e",
@@ -3803,16 +2897,11 @@
   },
   {
     "word": "pi'o",
-    "contents": [
-      "pilno modal, 1st place used by ..."
-    ]
+    "contents": ["pilno modal, 1st place used by ..."]
   },
   {
     "word": "pi'u",
-    "contents": [
-      "non-logical connective: cross product",
-      "Cartesian product of sets."
-    ]
+    "contents": ["non-logical connective: cross product", "Cartesian product of sets."]
   },
   {
     "word": "pilno",
@@ -3822,33 +2911,23 @@
   },
   {
     "word": "piro",
-    "contents": [
-      "number: all of."
-    ]
+    "contents": ["number: all of."]
   },
   {
     "word": "piso'a",
-    "contents": [
-      "number: almost all of."
-    ]
+    "contents": ["number: almost all of."]
   },
   {
     "word": "piso'u",
-    "contents": [
-      "number: a little of."
-    ]
+    "contents": ["number: a little of."]
   },
   {
     "word": "pisu'o",
-    "contents": [
-      "number: at least some of."
-    ]
+    "contents": ["number: at least some of."]
   },
   {
     "word": "pluka",
-    "contents": [
-      "x1 (event/state) seems pleasant to/pleases x2 under conditions x3."
-    ]
+    "contents": ["x1 (event/state) seems pleasant to/pleases x2 under conditions x3."]
   },
   {
     "word": "po",
@@ -3866,15 +2945,11 @@
   },
   {
     "word": "po'o",
-    "contents": [
-      "discursive: uniquely, only, solely: the only relevant case."
-    ]
+    "contents": ["discursive: uniquely, only, solely: the only relevant case."]
   },
   {
     "word": "po'u",
-    "contents": [
-      "restrictive appositive phrase marker: which is the same thing as."
-    ]
+    "contents": ["restrictive appositive phrase marker: which is the same thing as."]
   },
   {
     "word": "poi",
@@ -3891,9 +2966,7 @@
   },
   {
     "word": "ponjo",
-    "contents": [
-      "x1 reflects Japanese culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Japanese culture/nationality/language in aspect x2."]
   },
   {
     "word": "ponse",
@@ -3904,9 +2977,7 @@
   },
   {
     "word": "porto",
-    "contents": [
-      "x1 reflects Portuguese culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Portuguese culture/nationality/language in aspect x2."]
   },
   {
     "word": "prenu",
@@ -3917,9 +2988,7 @@
   },
   {
     "word": "pritu",
-    "contents": [
-      "x1 is to the right/right-hand side of x2 which faces/in-frame-of-reference x3."
-    ]
+    "contents": ["x1 is to the right/right-hand side of x2 which faces/in-frame-of-reference x3."]
   },
   {
     "word": "pu",
@@ -3931,17 +3000,11 @@
   },
   {
     "word": "puba",
-    "contents": [
-      "time tense: was going to",
-      "(tense/modal)."
-    ]
+    "contents": ["time tense: was going to", "(tense/modal)."]
   },
   {
     "word": "pu'i",
-    "contents": [
-      "modal aspect: can and has",
-      "demonstrated potential."
-    ]
+    "contents": ["modal aspect: can and has", "demonstrated potential."]
   },
   {
     "word": "pu'o",
@@ -3968,9 +3031,7 @@
   },
   {
     "word": "py",
-    "contents": [
-      "letteral for p."
-    ]
+    "contents": ["letteral for p."]
   },
   {
     "word": "ra",
@@ -3992,21 +3053,15 @@
   },
   {
     "word": "ra'a",
-    "contents": [
-      "srana modal, 1st place pertained to by ... (generally more specific)."
-    ]
+    "contents": ["srana modal, 1st place pertained to by ... (generally more specific)."]
   },
   {
     "word": "ra'e",
-    "contents": [
-      "digit/number: repeating digits (of a decimal) follow."
-    ]
+    "contents": ["digit/number: repeating digits (of a decimal) follow."]
   },
   {
     "word": "ra'i",
-    "contents": [
-      "krasi modal, 1st place from source/origin/starting point ..."
-    ]
+    "contents": ["krasi modal, 1st place from source/origin/starting point ..."]
   },
   {
     "word": "ra'o",
@@ -4016,27 +3071,19 @@
   },
   {
     "word": "ra'u",
-    "contents": [
-      "discursive: chiefly - equally - incidentally."
-    ]
+    "contents": ["discursive: chiefly - equally - incidentally."]
   },
   {
     "word": "ra'ucu'i",
-    "contents": [
-      "discursive: chiefly - equally - incidentally."
-    ]
+    "contents": ["discursive: chiefly - equally - incidentally."]
   },
   {
     "word": "ra'unai",
-    "contents": [
-      "discursive: chiefly - equally - incidentally."
-    ]
+    "contents": ["discursive: chiefly - equally - incidentally."]
   },
   {
     "word": "rakso",
-    "contents": [
-      "x1 reflects Iraqi culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Iraqi culture/nationality in aspect x2."]
   },
   {
     "word": "ralju",
@@ -4046,28 +3093,19 @@
   },
   {
     "word": "rau",
-    "contents": [
-      "digit/number: enough",
-      "subjective."
-    ]
+    "contents": ["digit/number: enough", "subjective."]
   },
   {
     "word": "re",
-    "contents": [
-      "digit/number: 2 (digit) [two]."
-    ]
+    "contents": ["digit/number: 2 (digit) [two]."]
   },
   {
     "word": "re'i",
-    "contents": [
-      "vocative: ready to receive - not ready to receive."
-    ]
+    "contents": ["vocative: ready to receive - not ready to receive."]
   },
   {
     "word": "re'inai",
-    "contents": [
-      "vocative: ready to receive - not ready to receive."
-    ]
+    "contents": ["vocative: ready to receive - not ready to receive."]
   },
   {
     "word": "re'u",
@@ -4086,27 +3124,19 @@
   },
   {
     "word": "ri",
-    "contents": [
-      "pro-sumti: the last sumti, as determined by back-counting rules."
-    ]
+    "contents": ["pro-sumti: the last sumti, as determined by back-counting rules."]
   },
   {
     "word": "ricfu",
-    "contents": [
-      "x1 is rich/wealthy in goods/possessions/property/aspect x2."
-    ]
+    "contents": ["x1 is rich/wealthy in goods/possessions/property/aspect x2."]
   },
   {
     "word": "ri'a",
-    "contents": [
-      "rinka modal, 1st place (phys./mental) causal because ..."
-    ]
+    "contents": ["rinka modal, 1st place (phys./mental) causal because ..."]
   },
   {
     "word": "ri'e",
-    "contents": [
-      "attitudinal modifier: release of emotion - emotion restraint."
-    ]
+    "contents": ["attitudinal modifier: release of emotion - emotion restraint."]
   },
   {
     "word": "rinka",
@@ -4123,33 +3153,23 @@
   },
   {
     "word": "ro",
-    "contents": [
-      "digit/number: each, all."
-    ]
+    "contents": ["digit/number: each, all."]
   },
   {
     "word": "ro'anai",
-    "contents": [
-      "emotion category/modifier: social - antisocial."
-    ]
+    "contents": ["emotion category/modifier: social - antisocial."]
   },
   {
     "word": "ro'e",
-    "contents": [
-      "emotion category/modifier: mental - mindless."
-    ]
+    "contents": ["emotion category/modifier: mental - mindless."]
   },
   {
     "word": "ro'o",
-    "contents": [
-      "emotion category/modifier: physical - denying physical."
-    ]
+    "contents": ["emotion category/modifier: physical - denying physical."]
   },
   {
     "word": "ro'u",
-    "contents": [
-      "emotion category/modifier: sexual - sexual abstinence."
-    ]
+    "contents": ["emotion category/modifier: sexual - sexual abstinence."]
   },
   {
     "word": "roi",
@@ -4160,10 +3180,7 @@
   },
   {
     "word": "romai",
-    "contents": [
-      "discursive utterance ordinal: finally",
-      "last utterance ordinal."
-    ]
+    "contents": ["discursive utterance ordinal: finally", "last utterance ordinal."]
   },
   {
     "word": "ropno",
@@ -4173,27 +3190,19 @@
   },
   {
     "word": "ru",
-    "contents": [
-      "pro-sumti: a remote past sumti, before all other in-use backcounting sumti."
-    ]
+    "contents": ["pro-sumti: a remote past sumti, before all other in-use backcounting sumti."]
   },
   {
     "word": "ruble",
-    "contents": [
-      "x1 is weak/feeble/frail in property/quality/aspect x2 (ka) by standard x3."
-    ]
+    "contents": ["x1 is weak/feeble/frail in property/quality/aspect x2 (ka) by standard x3."]
   },
   {
     "word": "ru'a",
-    "contents": [
-      "evidential: I postulate."
-    ]
+    "contents": ["evidential: I postulate."]
   },
   {
     "word": "ru'e",
-    "contents": [
-      "attitudinal: weak intensity attitude modifier."
-    ]
+    "contents": ["attitudinal: weak intensity attitude modifier."]
   },
   {
     "word": "ru'i",
@@ -4212,46 +3221,31 @@
   },
   {
     "word": "ru'o",
-    "contents": [
-      "shift letterals to Cyrillic alphabet."
-    ]
+    "contents": ["shift letterals to Cyrillic alphabet."]
   },
   {
     "word": "rusko",
-    "contents": [
-      "x1 reflects Russian culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Russian culture/nationality/language in aspect x2."]
   },
   {
     "word": "ry",
-    "contents": [
-      "letteral for r."
-    ]
+    "contents": ["letteral for r."]
   },
   {
     "word": "sa",
-    "contents": [
-      "erase complete or partial utterance",
-      "next word shows how much erasing to do."
-    ]
+    "contents": ["erase complete or partial utterance", "next word shows how much erasing to do."]
   },
   {
     "word": "sadjo",
-    "contents": [
-      "x1 reflects Saudi Arabian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Saudi Arabian culture/nationality in aspect x2."]
   },
   {
     "word": "sa'a",
-    "contents": [
-      "discursive: material inserted by editor/narrator (bracketed text)."
-    ]
+    "contents": ["discursive: material inserted by editor/narrator (bracketed text)."]
   },
   {
     "word": "sa'enai",
-    "contents": [
-      "discursive: precisely speaking - loosely speaking."
-    ]
+    "contents": ["discursive: precisely speaking - loosely speaking."]
   },
   {
     "word": "sa'i",
@@ -4261,27 +3255,19 @@
   },
   {
     "word": "sa'unai",
-    "contents": [
-      "discursive: simply - elaborating."
-    ]
+    "contents": ["discursive: simply - elaborating."]
   },
   {
     "word": "sai",
-    "contents": [
-      "attitudinal: moderate intensity attitude modifier."
-    ]
+    "contents": ["attitudinal: moderate intensity attitude modifier."]
   },
   {
     "word": "sakli",
-    "contents": [
-      "x1 slides/slips/glides on x2."
-    ]
+    "contents": ["x1 slides/slips/glides on x2."]
   },
   {
     "word": "salci",
-    "contents": [
-      "x1 celebrates/recognizes/honors x2 (event/abstract) with activity/[party] x3."
-    ]
+    "contents": ["x1 celebrates/recognizes/honors x2 (event/abstract) with activity/[party] x3."]
   },
   {
     "word": "sanli",
@@ -4297,34 +3283,23 @@
   },
   {
     "word": "se",
-    "contents": [
-      "2nd conversion",
-      "switch 1st/2nd places."
-    ]
+    "contents": ["2nd conversion", "switch 1st/2nd places."]
   },
   {
     "word": "seba'i",
-    "contents": [
-      "basti modal, 2nd place instead of ..."
-    ]
+    "contents": ["basti modal, 2nd place instead of ..."]
   },
   {
     "word": "se'a",
-    "contents": [
-      "attitudinal modifier: self-sufficiency - dependency."
-    ]
+    "contents": ["attitudinal modifier: self-sufficiency - dependency."]
   },
   {
     "word": "se'e",
-    "contents": [
-      "following digits code a character (in ASCII, Unicode, etc.)."
-    ]
+    "contents": ["following digits code a character (in ASCII, Unicode, etc.)."]
   },
   {
     "word": "se'i",
-    "contents": [
-      "attitudinal modifier: self-oriented - other-oriented."
-    ]
+    "contents": ["attitudinal modifier: self-oriented - other-oriented."]
   },
   {
     "word": "se'o",
@@ -4341,21 +3316,15 @@
   },
   {
     "word": "sei",
-    "contents": [
-      "start discursive (metalinguistic) bridi."
-    ]
+    "contents": ["start discursive (metalinguistic) bridi."]
   },
   {
     "word": "seja'e",
-    "contents": [
-      "jalge modal, 2nd place (event causal) results because of ..."
-    ]
+    "contents": ["jalge modal, 2nd place (event causal) results because of ..."]
   },
   {
     "word": "seka'a",
-    "contents": [
-      "klama modal, 2nd place with destination ..."
-    ]
+    "contents": ["klama modal, 2nd place with destination ..."]
   },
   {
     "word": "selbri",
@@ -4365,9 +3334,7 @@
   },
   {
     "word": "selkla",
-    "contents": [
-      "T destination x1, goes x2 from x3 via route x4 by means x5."
-    ]
+    "contents": ["T destination x1, goes x2 from x3 via route x4 by means x5."]
   },
   {
     "word": "selma'o",
@@ -4377,9 +3344,7 @@
   },
   {
     "word": "selsku",
-    "contents": [
-      "c2 is said by c1 to audience c3 via expressive medium c4."
-    ]
+    "contents": ["c2 is said by c1 to audience c3 via expressive medium c4."]
   },
   {
     "word": "seltau",
@@ -4389,9 +3354,7 @@
   },
   {
     "word": "selti'i",
-    "contents": [
-      "x1 is a suggestion made by x2 to audience x3"
-    ]
+    "contents": ["x1 is a suggestion made by x2 to audience x3"]
   },
   {
     "word": "selti'ifla",
@@ -4401,17 +3364,11 @@
   },
   {
     "word": "semau",
-    "contents": [
-      "zmadu modal, 2nd place (relative!) more than ...",
-      "usually a sumti modifier."
-    ]
+    "contents": ["zmadu modal, 2nd place (relative!) more than ...", "usually a sumti modifier."]
   },
   {
     "word": "seme'a",
-    "contents": [
-      "mleca modal, 2nd place (relative!) less than ...",
-      "usually a sumti modifier."
-    ]
+    "contents": ["mleca modal, 2nd place (relative!) less than ...", "usually a sumti modifier."]
   },
   {
     "word": "semto",
@@ -4428,27 +3385,19 @@
   },
   {
     "word": "seri'a",
-    "contents": [
-      "rinka modal, 2nd place (phys./mental) causal therefore ..."
-    ]
+    "contents": ["rinka modal, 2nd place (phys./mental) causal therefore ..."]
   },
   {
     "word": "sfofa",
-    "contents": [
-      "x1 is a sofa/couch (noun)."
-    ]
+    "contents": ["x1 is a sofa/couch (noun)."]
   },
   {
     "word": "si",
-    "contents": [
-      "erase the last Lojban word, treating non-Lojban text as a single word."
-    ]
+    "contents": ["erase the last Lojban word, treating non-Lojban text as a single word."]
   },
   {
     "word": "si'a",
-    "contents": [
-      "discursive: similarly."
-    ]
+    "contents": ["discursive: similarly."]
   },
   {
     "word": "si'e",
@@ -4460,22 +3409,15 @@
   },
   {
     "word": "si'o",
-    "contents": [
-      "abstractor: idea/concept abstractor",
-      "x1 is x2's concept of [bridi]."
-    ]
+    "contents": ["abstractor: idea/concept abstractor", "x1 is x2's concept of [bridi]."]
   },
   {
     "word": "since",
-    "contents": [
-      "x1 is a snake/serpent of species/breed x2."
-    ]
+    "contents": ["x1 is a snake/serpent of species/breed x2."]
   },
   {
     "word": "sinso",
-    "contents": [
-      "x1 is the trigonometric sine of angle/arcsine x2."
-    ]
+    "contents": ["x1 is the trigonometric sine of angle/arcsine x2."]
   },
   {
     "word": "sinxa",
@@ -4485,9 +3427,7 @@
   },
   {
     "word": "sirxo",
-    "contents": [
-      "x1 reflects Syrian culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Syrian culture/nationality in aspect x2."]
   },
   {
     "word": "sisti",
@@ -4497,27 +3437,19 @@
   },
   {
     "word": "skari",
-    "contents": [
-      "x1 is/appears to be of color/hue x2 as perceived/seen by x3 under conditions x4."
-    ]
+    "contents": ["x1 is/appears to be of color/hue x2 as perceived/seen by x3 under conditions x4."]
   },
   {
     "word": "skoto",
-    "contents": [
-      "x1 reflects Gaelic/Scottish culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Gaelic/Scottish culture/nationality/language in aspect x2."]
   },
   {
     "word": "slaka",
-    "contents": [
-      "x1 is a syllable in language x2."
-    ]
+    "contents": ["x1 is a syllable in language x2."]
   },
   {
     "word": "slovo",
-    "contents": [
-      "x1 reflects Slavic language/culture/ethos in aspect x2."
-    ]
+    "contents": ["x1 reflects Slavic language/culture/ethos in aspect x2."]
   },
   {
     "word": "softo",
@@ -4527,21 +3459,15 @@
   },
   {
     "word": "so'a",
-    "contents": [
-      "digit/number: almost all (digit/number)."
-    ]
+    "contents": ["digit/number: almost all (digit/number)."]
   },
   {
     "word": "so'e",
-    "contents": [
-      "digit/number: most."
-    ]
+    "contents": ["digit/number: most."]
   },
   {
     "word": "so'i",
-    "contents": [
-      "digit/number: many."
-    ]
+    "contents": ["digit/number: many."]
   },
   {
     "word": "so'imei",
@@ -4552,15 +3478,11 @@
   },
   {
     "word": "so'o",
-    "contents": [
-      "digit/number: several."
-    ]
+    "contents": ["digit/number: several."]
   },
   {
     "word": "so'u",
-    "contents": [
-      "digit/number: few."
-    ]
+    "contents": ["digit/number: few."]
   },
   {
     "word": "soi",
@@ -4578,33 +3500,23 @@
   },
   {
     "word": "solxrula",
-    "contents": [
-      "x1 is a sunflower of species/variety x2."
-    ]
+    "contents": ["x1 is a sunflower of species/variety x2."]
   },
   {
     "word": "sonci",
-    "contents": [
-      "x1 is a soldier/warrior/fighter of army x2."
-    ]
+    "contents": ["x1 is a soldier/warrior/fighter of army x2."]
   },
   {
     "word": "spageti",
-    "contents": [
-      "x1 - is spaghetti made out of/containing x2."
-    ]
+    "contents": ["x1 - is spaghetti made out of/containing x2."]
   },
   {
     "word": "spano",
-    "contents": [
-      "x1 reflects Spanish-speaking culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Spanish-speaking culture/nationality/language in aspect x2."]
   },
   {
     "word": "sralo",
-    "contents": [
-      "x1 reflects Australian culture/nationality/geography/dialect in aspect x2."
-    ]
+    "contents": ["x1 reflects Australian culture/nationality/geography/dialect in aspect x2."]
   },
   {
     "word": "srana",
@@ -4614,15 +3526,11 @@
   },
   {
     "word": "srito",
-    "contents": [
-      "x1 reflects Sanskrit language/Sanskritic/Vedic culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Sanskrit language/Sanskritic/Vedic culture/nationality in aspect x2."]
   },
   {
     "word": "stali",
-    "contents": [
-      "x1 remains/stays at/abides/lasts with x2."
-    ]
+    "contents": ["x1 remains/stays at/abides/lasts with x2."]
   },
   {
     "word": "steci",
@@ -4645,22 +3553,15 @@
   },
   {
     "word": "stura",
-    "contents": [
-      "x1 is a structure/arrangement/organization of x2 [set/system/complexity]."
-    ]
+    "contents": ["x1 is a structure/arrangement/organization of x2 [set/system/complexity]."]
   },
   {
     "word": "su",
-    "contents": [
-      "erase to start of discourse or text",
-      "drop subject or start over."
-    ]
+    "contents": ["erase to start of discourse or text", "drop subject or start over."]
   },
   {
     "word": "sudysrasu",
-    "contents": [
-      "x1 is hay of species x2"
-    ]
+    "contents": ["x1 is hay of species x2"]
   },
   {
     "word": "su'a",
@@ -4678,10 +3579,7 @@
   },
   {
     "word": "su'e",
-    "contents": [
-      "digit/number: at most (all)",
-      "no more than."
-    ]
+    "contents": ["digit/number: at most (all)", "no more than."]
   },
   {
     "word": "su'i",
@@ -4693,10 +3591,7 @@
   },
   {
     "word": "su'o",
-    "contents": [
-      "digit/number: at least (some)",
-      "no less than."
-    ]
+    "contents": ["digit/number: at least (some)", "no less than."]
   },
   {
     "word": "su'u",
@@ -4707,9 +3602,7 @@
   },
   {
     "word": "sumti",
-    "contents": [
-      "x1 is a/the argument of predicate/function x2 filling place x3 (kind/number)."
-    ]
+    "contents": ["x1 is a/the argument of predicate/function x2 filling place x3 (kind/number)."]
   },
   {
     "word": "sutra",
@@ -4719,9 +3612,7 @@
   },
   {
     "word": "sy",
-    "contents": [
-      "letteral for s."
-    ]
+    "contents": ["letteral for s."]
   },
   {
     "word": "ta",
@@ -4741,21 +3632,15 @@
   },
   {
     "word": "ta'onai",
-    "contents": [
-      "discursive: by the way - returning to main point."
-    ]
+    "contents": ["discursive: by the way - returning to main point."]
   },
   {
     "word": "ta'u",
-    "contents": [
-      "discursive: expanding the tanru - making a tanru."
-    ]
+    "contents": ["discursive: expanding the tanru - making a tanru."]
   },
   {
     "word": "ta'unai",
-    "contents": [
-      "discursive: making a tanru - expanding the tanru."
-    ]
+    "contents": ["discursive: making a tanru - expanding the tanru."]
   },
   {
     "word": "tai",
@@ -4766,21 +3651,15 @@
   },
   {
     "word": "tamdu'i",
-    "contents": [
-      "d1 is/are geometrically similar/has the same shape as d2."
-    ]
+    "contents": ["d1 is/are geometrically similar/has the same shape as d2."]
   },
   {
     "word": "tamsmi",
-    "contents": [
-      "x1 has form x2, similar in form to x3 in property/quality x4."
-    ]
+    "contents": ["x1 has form x2, similar in form to x3 in property/quality x4."]
   },
   {
     "word": "tanjo",
-    "contents": [
-      "x1 is the trigonometric tangent of angle/arctangent x2."
-    ]
+    "contents": ["x1 is the trigonometric tangent of angle/arctangent x2."]
   },
   {
     "word": "tanru",
@@ -4796,80 +3675,51 @@
   },
   {
     "word": "tau",
-    "contents": [
-      "2-word letteral/shift: change case for next letteral only."
-    ]
+    "contents": ["2-word letteral/shift: change case for next letteral only."]
   },
   {
     "word": "tavla",
-    "contents": [
-      "x1 talks/speaks to x2 about subject x3 in language x4."
-    ]
+    "contents": ["x1 talks/speaks to x2 about subject x3 in language x4."]
   },
   {
     "word": "te",
-    "contents": [
-      "3rd conversion",
-      "switch 1st/3rd places."
-    ]
+    "contents": ["3rd conversion", "switch 1st/3rd places."]
   },
   {
     "word": "teci'e",
-    "contents": [
-      "ciste modal, 3rd place of system components ..."
-    ]
+    "contents": ["ciste modal, 3rd place of system components ..."]
   },
   {
     "word": "te'a",
-    "contents": [
-      "binary mathematical operator: to the power",
-      "exponential",
-      "[a to the b power]."
-    ]
+    "contents": ["binary mathematical operator: to the power", "exponential", "[a to the b power]."]
   },
   {
     "word": "te'o",
-    "contents": [
-      "digit/number: exponential e (approx 2.71828...)."
-    ]
+    "contents": ["digit/number: exponential e (approx 2.71828...)."]
   },
   {
     "word": "te'u",
-    "contents": [
-      "elidable terminator: end conversion between non-mex and mex",
-      "usually elidable."
-    ]
+    "contents": ["elidable terminator: end conversion between non-mex and mex", "usually elidable."]
   },
   {
     "word": "tei",
-    "contents": [
-      "composite letteral follows",
-      "used for multi-character letterals."
-    ]
+    "contents": ["composite letteral follows", "used for multi-character letterals."]
   },
   {
     "word": "teka'a",
-    "contents": [
-      "klama modal, 3rd place with origin ..."
-    ]
+    "contents": ["klama modal, 3rd place with origin ..."]
   },
   {
     "word": "terbi'a",
-    "contents": [
-      "x3=b1 is ill/sick/diseased with symptoms x2=b2 from disease x1=b3."
-    ]
+    "contents": ["x3=b1 is ill/sick/diseased with symptoms x2=b2 from disease x1=b3."]
   },
   {
     "word": "tergu'i",
-    "contents": [
-      "x1 is a light source with lit x2 with light x3."
-    ]
+    "contents": ["x1 is a light source with lit x2 with light x3."]
   },
   {
     "word": "terkavbu",
-    "contents": [
-      "x1 is a trap/restraint with x2 being captured/restrained by x3 (object/event)."
-    ]
+    "contents": ["x1 is a trap/restraint with x2 being captured/restrained by x3 (object/event)."]
   },
   {
     "word": "tertau",
@@ -4879,16 +3729,11 @@
   },
   {
     "word": "terto",
-    "contents": [
-      "x1 is a trillion [1012] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a trillion [1012] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "tezu'e",
-    "contents": [
-      "zukte modal, 3rd place purposefully",
-      "(as an action) with goal ..."
-    ]
+    "contents": ["zukte modal, 3rd place purposefully", "(as an action) with goal ..."]
   },
   {
     "word": "ti",
@@ -4900,27 +3745,19 @@
   },
   {
     "word": "ti'e",
-    "contents": [
-      "evidential: I hear (hearsay)."
-    ]
+    "contents": ["evidential: I hear (hearsay)."]
   },
   {
     "word": "ti'o",
-    "contents": [
-      "mathematical expression (mex) operator precedence (discursive)."
-    ]
+    "contents": ["mathematical expression (mex) operator precedence (discursive)."]
   },
   {
     "word": "ti'otci",
-    "contents": [
-      "t1=c2 is a shade/blind for blocking light coming from/through c3"
-    ]
+    "contents": ["t1=c2 is a shade/blind for blocking light coming from/through c3"]
   },
   {
     "word": "tinju'i",
-    "contents": [
-      "t1=j1 listens to/pays attention to sound t2=j2 with ambient background t3."
-    ]
+    "contents": ["t1=j1 listens to/pays attention to sound t2=j2 with ambient background t3."]
   },
   {
     "word": "tirna",
@@ -4939,15 +3776,11 @@
   },
   {
     "word": "to'a",
-    "contents": [
-      "lower-case letteral shift."
-    ]
+    "contents": ["lower-case letteral shift."]
   },
   {
     "word": "to'e",
-    "contents": [
-      "polar opposite scalar negator."
-    ]
+    "contents": ["polar opposite scalar negator."]
   },
   {
     "word": "to'i",
@@ -4959,16 +3792,11 @@
   },
   {
     "word": "to'o",
-    "contents": [
-      "location tense relation/direction",
-      "departing from/directly away from ..."
-    ]
+    "contents": ["location tense relation/direction", "departing from/directly away from ..."]
   },
   {
     "word": "to'u",
-    "contents": [
-      "discursive: in brief - in detail."
-    ]
+    "contents": ["discursive: in brief - in detail."]
   },
   {
     "word": "toi",
@@ -4979,15 +3807,11 @@
   },
   {
     "word": "tolmle",
-    "contents": [
-      "x1 is ugly to x2 in aspect x3 (ka) by aesthetic standard x4."
-    ]
+    "contents": ["x1 is ugly to x2 in aspect x3 (ka) by aesthetic standard x4."]
   },
   {
     "word": "tolvri",
-    "contents": [
-      "x1 is a coward in activity x2 (event) by standard x3."
-    ]
+    "contents": ["x1 is a coward in activity x2 (event) by standard x3."]
   },
   {
     "word": "traji",
@@ -4998,9 +3822,7 @@
   },
   {
     "word": "tricu",
-    "contents": [
-      "x1 is a tree of species/cultivar x2."
-    ]
+    "contents": ["x1 is a tree of species/cultivar x2."]
   },
   {
     "word": "troci",
@@ -5010,9 +3832,7 @@
   },
   {
     "word": "tsali",
-    "contents": [
-      "x1 is strong/powerful/[tough] in property/quality x2 (ka) by standard x3."
-    ]
+    "contents": ["x1 is strong/powerful/[tough] in property/quality x2 (ka) by standard x3."]
   },
   {
     "word": "tu",
@@ -5038,94 +3858,63 @@
   },
   {
     "word": "tu'o",
-    "contents": [
-      "null operand (used in unary mekso operations)."
-    ]
+    "contents": ["null operand (used in unary mekso operations)."]
   },
   {
     "word": "tu'u",
-    "contents": [
-      "elidable terminator: end multiple utterance scope",
-      "seldom elidable."
-    ]
+    "contents": ["elidable terminator: end multiple utterance scope", "seldom elidable."]
   },
   {
     "word": "ty",
-    "contents": [
-      "letteral for t."
-    ]
+    "contents": ["letteral for t."]
   },
   {
     "word": "u",
-    "contents": [
-      "logical connective: sumti afterthought whether-or-not."
-    ]
+    "contents": ["logical connective: sumti afterthought whether-or-not."]
   },
   {
     "word": "ua",
-    "contents": [
-      "attitudinal: discovery - confusion/searching."
-    ]
+    "contents": ["attitudinal: discovery - confusion/searching."]
   },
   {
     "word": "uanai",
-    "contents": [
-      "attitudinal: discovery - confusion/searching."
-    ]
+    "contents": ["attitudinal: discovery - confusion/searching."]
   },
   {
     "word": "ubu",
-    "contents": [
-      "letteral for u."
-    ]
+    "contents": ["letteral for u."]
   },
   {
     "word": "ue",
-    "contents": [
-      "attitudinal: surprise - not really surprised - expectation."
-    ]
+    "contents": ["attitudinal: surprise - not really surprised - expectation."]
   },
   {
     "word": "u'e",
-    "contents": [
-      "attitudinal: wonder - commonplace."
-    ]
+    "contents": ["attitudinal: wonder - commonplace."]
   },
   {
     "word": "u'u",
-    "contents": [
-      "attitudinal: repentance - lack of regret - innocence."
-    ]
+    "contents": ["attitudinal: repentance - lack of regret - innocence."]
   },
   {
     "word": "u'unai",
-    "contents": [
-      "attitudinal: repentance - lack of regret - innocence."
-    ]
+    "contents": ["attitudinal: repentance - lack of regret - innocence."]
   },
   {
     "word": "ui",
-    "contents": [
-      "attitudinal: happiness - unhappiness."
-    ]
+    "contents": ["attitudinal: happiness - unhappiness."]
   },
   {
     "word": "uinai",
-    "contents": [
-      "attitudinal: happiness - unhappiness."
-    ]
+    "contents": ["attitudinal: happiness - unhappiness."]
   },
   {
     "word": "uo",
-    "contents": [
-      "attitudinal: completion - incompleteness."
-    ]
+    "contents": ["attitudinal: completion - incompleteness."]
   },
   {
     "word": "uu",
-    "contents": [
-      "attitudinal: pity - cruelty."
-    ]
+    "contents": ["attitudinal: pity - cruelty."]
   },
   {
     "word": "va",
@@ -5137,29 +3926,19 @@
   },
   {
     "word": "va'a",
-    "contents": [
-      "unary mathematical operator: additive inverse",
-      "[- a]."
-    ]
+    "contents": ["unary mathematical operator: additive inverse", "[- a]."]
   },
   {
     "word": "va'e",
-    "contents": [
-      "convert number to scalar selbri",
-      "x1 is at (n)th position on scale x2."
-    ]
+    "contents": ["convert number to scalar selbri", "x1 is at (n)th position on scale x2."]
   },
   {
     "word": "va'i",
-    "contents": [
-      "discursive: in other words - in the same words."
-    ]
+    "contents": ["discursive: in other words - in the same words."]
   },
   {
     "word": "va'inai",
-    "contents": [
-      "discursive: in other words - in the same words."
-    ]
+    "contents": ["discursive: in other words - in the same words."]
   },
   {
     "word": "vau",
@@ -5170,10 +3949,7 @@
   },
   {
     "word": "ve",
-    "contents": [
-      "4th conversion",
-      "switch 1st/4th places."
-    ]
+    "contents": ["4th conversion", "switch 1st/4th places."]
   },
   {
     "word": "vecnu",
@@ -5183,27 +3959,19 @@
   },
   {
     "word": "ve'e",
-    "contents": [
-      "location tense interval: the whole of space."
-    ]
+    "contents": ["location tense interval: the whole of space."]
   },
   {
     "word": "ve'o",
-    "contents": [
-      "right mathematical bracket."
-    ]
+    "contents": ["right mathematical bracket."]
   },
   {
     "word": "vei",
-    "contents": [
-      "left mathematical bracket."
-    ]
+    "contents": ["left mathematical bracket."]
   },
   {
     "word": "veka'a",
-    "contents": [
-      "klama modal, 4th place via route ..."
-    ]
+    "contents": ["klama modal, 4th place via route ..."]
   },
   {
     "word": "veljvo",
@@ -5214,15 +3982,11 @@
   },
   {
     "word": "vemau",
-    "contents": [
-      "zmadu modal, 4th place (relative!) more than/exceeding by amount ..."
-    ]
+    "contents": ["zmadu modal, 4th place (relative!) more than/exceeding by amount ..."]
   },
   {
     "word": "veme'a",
-    "contents": [
-      "mleca modal, 4th place (relative!) less than by amount ..."
-    ]
+    "contents": ["mleca modal, 4th place (relative!) less than by amount ..."]
   },
   {
     "word": "vi",
@@ -5233,10 +3997,7 @@
   },
   {
     "word": "vi'a",
-    "contents": [
-      "dimensionality of space interval tense: 2-space interval",
-      "throughout an area."
-    ]
+    "contents": ["dimensionality of space interval tense: 2-space interval", "throughout an area."]
   },
   {
     "word": "vi'e",
@@ -5247,52 +4008,35 @@
   },
   {
     "word": "vi'u",
-    "contents": [
-      "dimensionality of space interval tense: 3-space interval",
-      "throughout a space."
-    ]
+    "contents": ["dimensionality of space interval tense: 3-space interval", "throughout a space."]
   },
   {
     "word": "viska",
-    "contents": [
-      "x1 sees/views/perceives visually x2 under conditions x3."
-    ]
+    "contents": ["x1 sees/views/perceives visually x2 under conditions x3."]
   },
   {
     "word": "vo",
-    "contents": [
-      "digit/number: 4 (digit) [four]."
-    ]
+    "contents": ["digit/number: 4 (digit) [four]."]
   },
   {
     "word": "vo'a",
-    "contents": [
-      "pro-sumti: repeats 1st place of main bridi of this sentence."
-    ]
+    "contents": ["pro-sumti: repeats 1st place of main bridi of this sentence."]
   },
   {
     "word": "vo'e",
-    "contents": [
-      "pro-sumti: repeats 2nd place of main bridi of this sentence."
-    ]
+    "contents": ["pro-sumti: repeats 2nd place of main bridi of this sentence."]
   },
   {
     "word": "vo'i",
-    "contents": [
-      "pro-sumti: repeats 3rd place of main bridi of this sentence."
-    ]
+    "contents": ["pro-sumti: repeats 3rd place of main bridi of this sentence."]
   },
   {
     "word": "vo'o",
-    "contents": [
-      "pro-sumti: repeats 4th place of main bridi of this sentence."
-    ]
+    "contents": ["pro-sumti: repeats 4th place of main bridi of this sentence."]
   },
   {
     "word": "vo'u",
-    "contents": [
-      "pro-sumti: repeats 5th place of main bridi of this sentence."
-    ]
+    "contents": ["pro-sumti: repeats 5th place of main bridi of this sentence."]
   },
   {
     "word": "voi",
@@ -5302,9 +4046,7 @@
   },
   {
     "word": "vorme",
-    "contents": [
-      "x1 is a doorway/gateway/access way between x2 and x3 of structure x4."
-    ]
+    "contents": ["x1 is a doorway/gateway/access way between x2 and x3 of structure x4."]
   },
   {
     "word": "vu",
@@ -5316,9 +4058,7 @@
   },
   {
     "word": "vu'e",
-    "contents": [
-      "attitudinal modifier: virtue - sin."
-    ]
+    "contents": ["attitudinal modifier: virtue - sin."]
   },
   {
     "word": "vu'i",
@@ -5343,108 +4083,71 @@
   },
   {
     "word": "vukro",
-    "contents": [
-      "x1 reflects Ukrainian language/culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Ukrainian language/culture/nationality in aspect x2."]
   },
   {
     "word": "vy",
-    "contents": [
-      "letteral for v."
-    ]
+    "contents": ["letteral for v."]
   },
   {
     "word": "xagmau",
-    "contents": [
-      "xa1=z1 is better than z2 for xa2 by standard xa3, by amount z4."
-    ]
+    "contents": ["xa1=z1 is better than z2 for xa2 by standard xa3, by amount z4."]
   },
   {
     "word": "xagrai",
-    "contents": [
-      "t1=x1 is the best among set/range t4 for x2 by standard x3."
-    ]
+    "contents": ["t1=x1 is the best among set/range t4 for x2 by standard x3."]
   },
   {
     "word": "xamgu",
-    "contents": [
-      "x1 (object/event) is good/beneficial/nice/[acceptable] for x2 by standard x3."
-    ]
+    "contents": ["x1 (object/event) is good/beneficial/nice/[acceptable] for x2 by standard x3."]
   },
   {
     "word": "xampo",
-    "contents": [
-      "x1 is x2 ampere(s) [metric unit] in current (default is 1) by standard x3."
-    ]
+    "contents": ["x1 is x2 ampere(s) [metric unit] in current (default is 1) by standard x3."]
   },
   {
     "word": "xance",
-    "contents": [
-      "x1 is a/the hand [body-part] of x2",
-      "[metaphor: manipulating tool, waldo]."
-    ]
+    "contents": ["x1 is a/the hand [body-part] of x2", "[metaphor: manipulating tool, waldo]."]
   },
   {
     "word": "xarci",
-    "contents": [
-      "x1 is a weapon/arms for use against x2 by x3."
-    ]
+    "contents": ["x1 is a weapon/arms for use against x2 by x3."]
   },
   {
     "word": "xatsi",
-    "contents": [
-      "x1 is 10-18 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 10-18 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "xazdo",
-    "contents": [
-      "x1 reflects Asiatic culture/nationality/geography in aspect x2."
-    ]
+    "contents": ["x1 reflects Asiatic culture/nationality/geography in aspect x2."]
   },
   {
     "word": "xe",
-    "contents": [
-      "5th conversion",
-      "switch 1st/5th places."
-    ]
+    "contents": ["5th conversion", "switch 1st/5th places."]
   },
   {
     "word": "xebro",
-    "contents": [
-      "x1 reflects Hebrew/Jewish/Israeli culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Hebrew/Jewish/Israeli culture/nationality/language in aspect x2."]
   },
   {
     "word": "xecto",
-    "contents": [
-      "x1 is a hundred [100",
-      "102] of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is a hundred [100", "102] of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "xeka'a",
-    "contents": [
-      "klama modal, 5th place by transport mode ..."
-    ]
+    "contents": ["klama modal, 5th place by transport mode ..."]
   },
   {
     "word": "xekri",
-    "contents": [
-      "x1 is black/extremely dark-colored [color adjective]."
-    ]
+    "contents": ["x1 is black/extremely dark-colored [color adjective]."]
   },
   {
     "word": "xelso",
-    "contents": [
-      "x1 reflects Greek/Hellenic culture/nationality/language in aspect x2."
-    ]
+    "contents": ["x1 reflects Greek/Hellenic culture/nationality/language in aspect x2."]
   },
   {
     "word": "xexso",
-    "contents": [
-      "x1 is 1018 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 1018 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "xi",
@@ -5455,76 +4158,51 @@
   },
   {
     "word": "xindo",
-    "contents": [
-      "x1 reflects Hindi language/culture/religion in aspect x2."
-    ]
+    "contents": ["x1 reflects Hindi language/culture/religion in aspect x2."]
   },
   {
     "word": "xispo",
-    "contents": [
-      "x1 reflects Hispano-American culture/nationalities in aspect x2."
-    ]
+    "contents": ["x1 reflects Hispano-American culture/nationalities in aspect x2."]
   },
   {
     "word": "xo",
-    "contents": [
-      "digit/number: number/digit/lerfu question."
-    ]
+    "contents": ["digit/number: number/digit/lerfu question."]
   },
   {
     "word": "xrabo",
-    "contents": [
-      "x1 reflects Arabic-speaking culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Arabic-speaking culture/nationality in aspect x2."]
   },
   {
     "word": "xriso",
-    "contents": [
-      "x1 pertains to the Christian religion/culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 pertains to the Christian religion/culture/nationality in aspect x2."]
   },
   {
     "word": "xu",
-    "contents": [
-      "discursive: true-false question."
-    ]
+    "contents": ["discursive: true-false question."]
   },
   {
     "word": "xunre",
-    "contents": [
-      "x1 is red/crimson/ruddy [color adjective]."
-    ]
+    "contents": ["x1 is red/crimson/ruddy [color adjective]."]
   },
   {
     "word": "xurdo",
-    "contents": [
-      "x1 reflects Urdu language/culture/nationality in aspect x2."
-    ]
+    "contents": ["x1 reflects Urdu language/culture/nationality in aspect x2."]
   },
   {
     "word": "xy",
-    "contents": [
-      "letteral for x."
-    ]
+    "contents": ["letteral for x."]
   },
   {
     "word": "y",
-    "contents": [
-      "hesitation noise",
-      "maintains the floor while speaker decides what to say next."
-    ]
+    "contents": ["hesitation noise", "maintains the floor while speaker decides what to say next."]
   },
   {
     "word": "ybu",
-    "contents": [
-      "letteral for y."
-    ]
+    "contents": ["letteral for y."]
   },
   {
     "word": "y'y",
-    "contents": [
-      "letteral for '."
-    ]
+    "contents": ["letteral for '."]
   },
   {
     "word": "zabna",
@@ -5535,9 +4213,7 @@
   },
   {
     "word": "za'a",
-    "contents": [
-      "evidential: I observe."
-    ]
+    "contents": ["evidential: I observe."]
   },
   {
     "word": "za'e",
@@ -5562,15 +4238,11 @@
   },
   {
     "word": "za'u",
-    "contents": [
-      "digit/number: greater than."
-    ]
+    "contents": ["digit/number: greater than."]
   },
   {
     "word": "zai",
-    "contents": [
-      "2-word letteral/shift: alternate alphabet selector follows."
-    ]
+    "contents": ["2-word letteral/shift: alternate alphabet selector follows."]
   },
   {
     "word": "zarci",
@@ -5586,34 +4258,23 @@
   },
   {
     "word": "zdani",
-    "contents": [
-      "x1 is a nest/house/lair/den/[home] of/for x2."
-    ]
+    "contents": ["x1 is a nest/house/lair/den/[home] of/for x2."]
   },
   {
     "word": "ze'e",
-    "contents": [
-      "time tense interval: the whole of time."
-    ]
+    "contents": ["time tense interval: the whole of time."]
   },
   {
     "word": "ze'i",
-    "contents": [
-      "time tense interval: an instantaneous/tiny/short amount of time."
-    ]
+    "contents": ["time tense interval: an instantaneous/tiny/short amount of time."]
   },
   {
     "word": "ze'o",
-    "contents": [
-      "location tense relation/direction",
-      "beyond/outward/receding from ..."
-    ]
+    "contents": ["location tense relation/direction", "beyond/outward/receding from ..."]
   },
   {
     "word": "zei",
-    "contents": [
-      "joins preceding and following words into a lujvo."
-    ]
+    "contents": ["joins preceding and following words into a lujvo."]
   },
   {
     "word": "zenba",
@@ -5623,39 +4284,27 @@
   },
   {
     "word": "zepti",
-    "contents": [
-      "x1 is 10-21 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 10-21 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "zerle'a",
-    "contents": [
-      "l1 steals l2 from l3, which is a crime according to z2."
-    ]
+    "contents": ["l1 steals l2 from l3, which is a crime according to z2."]
   },
   {
     "word": "zernerkla",
-    "contents": [
-      "x1 trespasses (illegally enters) into x2, which is a crime according to x3"
-    ]
+    "contents": ["x1 trespasses (illegally enters) into x2, which is a crime according to x3"]
   },
   {
     "word": "zetro",
-    "contents": [
-      "x1 is 1021 of x2 in dimension/aspect x3 (default is units)."
-    ]
+    "contents": ["x1 is 1021 of x2 in dimension/aspect x3 (default is units)."]
   },
   {
     "word": "zi",
-    "contents": [
-      "time tense distance: instantaneous-to-short distance in time."
-    ]
+    "contents": ["time tense distance: instantaneous-to-short distance in time."]
   },
   {
     "word": "zi'e",
-    "contents": [
-      "joins relative clauses which apply to the same sumti."
-    ]
+    "contents": ["joins relative clauses which apply to the same sumti."]
   },
   {
     "word": "zi'o",
@@ -5666,9 +4315,7 @@
   },
   {
     "word": "zmadu",
-    "contents": [
-      "x1 exceeds/is more than x2 in property/quantity x3 (ka/ni) by amount/excess x4."
-    ]
+    "contents": ["x1 exceeds/is more than x2 in property/quantity x3 (ka/ni) by amount/excess x4."]
   },
   {
     "word": "zo",
@@ -5686,16 +4333,11 @@
   },
   {
     "word": "zo'i",
-    "contents": [
-      "location tense relation/direction",
-      "nearer than .../inward/approaching from ..."
-    ]
+    "contents": ["location tense relation/direction", "nearer than .../inward/approaching from ..."]
   },
   {
     "word": "zo'o",
-    "contents": [
-      "attitudinal modifier: humorously - dully - seriously."
-    ]
+    "contents": ["attitudinal modifier: humorously - dully - seriously."]
   },
   {
     "word": "zo'u",
@@ -5705,17 +4347,11 @@
   },
   {
     "word": "zoi",
-    "contents": [
-      "delimited non-Lojban quotation",
-      "the result treated as a block of text."
-    ]
+    "contents": ["delimited non-Lojban quotation", "the result treated as a block of text."]
   },
   {
     "word": "zu'a",
-    "contents": [
-      "location tense relation/direction",
-      "leftwards/to the left of ..."
-    ]
+    "contents": ["location tense relation/direction", "leftwards/to the left of ..."]
   },
   {
     "word": "zu'i",
@@ -5739,20 +4375,14 @@
   },
   {
     "word": "zuljma",
-    "contents": [
-      "j1=z1 is/are the left foot/feet of j2=z2."
-    ]
+    "contents": ["j1=z1 is/are the left foot/feet of j2=z2."]
   },
   {
     "word": "zunle",
-    "contents": [
-      "x1 is to the left/left-hand side of x2 which faces/in-frame-of-reference x3."
-    ]
+    "contents": ["x1 is to the left/left-hand side of x2 which faces/in-frame-of-reference x3."]
   },
   {
     "word": "zy",
-    "contents": [
-      "letteral for z."
-    ]
+    "contents": ["letteral for z."]
   }
 ]

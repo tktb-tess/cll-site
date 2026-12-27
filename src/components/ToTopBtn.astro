@@ -2,8 +2,8 @@
 interface Props {}
 ---
 
-<button id='to-top-btn' type='button' title='Scroll to top'>
-  <div class='__arrow'></div>
+<button id="to-top-btn" type="button" title="Scroll to top">
+  <div class="__arrow"></div>
 </button>
 
 <script>
@@ -19,13 +19,10 @@ interface Props {}
   });
 
   window.addEventListener('scroll', () => {
-    const vis = window.scrollY > 600 ? '' : undefined;
-    if (toTopBtn.dataset.visible !== vis) {
-      if (vis === '') {
-        toTopBtn.dataset.visible = '';
-      } else {
-        delete toTopBtn.dataset.visible;
-      }
+    if (window.scrollY > 600) {
+      toTopBtn.setAttribute('data-visible', '');
+    } else {
+      toTopBtn.removeAttribute('data-visible');
     }
   });
 </script>

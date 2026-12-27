@@ -119,19 +119,19 @@ where the last word could be followed by “the door”, a noun phrase, or by �
 
 Instead, there are a total of five different selma'o used for logical connection: A, GA, GIhA, GUhA, and JA. Each of these includes four cmavo, one based on each of the four vowels, which is always the last vowel in the cmavo. In selma'o A, the vowel is the entire cmavo.
 
-Thus, in selma'o A, the cmavo for the function A is *[a](/glossary/?mode=exact&word=a)*. (Do not confuse A, which is a selma'o, with A, which is a truth function, or *[a](/glossary/?mode=exact&word=a)*, which is a cmavo.) Likewise, the cmavo for E in selma'o GIhA is *[gi'e](/glossary/?mode=exact&word=gi%27e)*, and the cmavo for U in selma'o GA is *[gu](/glossary/?mode=exact&word=gu)*. This systematic regularity makes the cmavo easier to learn.
+Thus, in selma'o A, the cmavo for the function A is _[a](/glossary/?mode=exact&word=a)_. (Do not confuse A, which is a selma'o, with A, which is a truth function, or _[a](/glossary/?mode=exact&word=a)_, which is a cmavo.) Likewise, the cmavo for E in selma'o GIhA is _[gi'e](/glossary/?mode=exact&word=gi%27e)_, and the cmavo for U in selma'o GA is _[gu](/glossary/?mode=exact&word=gu)_. This systematic regularity makes the cmavo easier to learn.
 
-Obviously, four cmavo are not enough to express the 14 truth functions explained in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables "14.1. Logical connection and truth tables"). Therefore, compound cmavo must be used. These compound cmavo follow a systematic pattern: each has one cmavo from the five logical connection selma'o at its heart, and may also contain one or more of the auxiliary cmavo *[se](/glossary/?mode=exact&word=se)*, *[na](/glossary/?mode=exact&word=na)*, or *[nai](/glossary/?mode=exact&word=nai)*. Which auxiliaries are used with which logical connection cmavo, and with what grammar and meaning, will be explained in the following sections. The uses of each of these auxiliary cmavo relates to its other uses in other parts of Lojban grammar.
+Obviously, four cmavo are not enough to express the 14 truth functions explained in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables '14.1. Logical connection and truth tables'). Therefore, compound cmavo must be used. These compound cmavo follow a systematic pattern: each has one cmavo from the five logical connection selma'o at its heart, and may also contain one or more of the auxiliary cmavo _[se](/glossary/?mode=exact&word=se)_, _[na](/glossary/?mode=exact&word=na)_, or _[nai](/glossary/?mode=exact&word=nai)_. Which auxiliaries are used with which logical connection cmavo, and with what grammar and meaning, will be explained in the following sections. The uses of each of these auxiliary cmavo relates to its other uses in other parts of Lojban grammar.
 
 For convenience, each of the types of compound cmavo used for logical connection is designated by a Lojban name. The name is derived by changing the final “-A” of the selma'o name to “-ek”; the reasons for using “-ek” are buried deep in the history of the Loglan Project. Thus, compound cmavo based on selma'o A are known as eks, and those based on selma'o JA are known as jeks. (When writing in English, it is conventional to use “eks” as the plural of “ek”.) When the term “logical connective” is used in this chapter, it refers to one or more of these kinds of compound cmavo.
 
-Why does the title of this section refer to “six types” when there are only five selma'o? A jek may be preceded by *[i](/glossary/?mode=exact&word=i)*, the usual Lojban cmavo for connecting two sentences. The compound produced by *[i](/glossary/?mode=exact&word=i)* followed by a jek is known as an ijek. It is useful to think of ijeks as a sixth kind of logical connective, parallel to eks, jeks, geks, giheks, and guheks.
+Why does the title of this section refer to “six types” when there are only five selma'o? A jek may be preceded by _[i](/glossary/?mode=exact&word=i)_, the usual Lojban cmavo for connecting two sentences. The compound produced by _[i](/glossary/?mode=exact&word=i)_ followed by a jek is known as an ijek. It is useful to think of ijeks as a sixth kind of logical connective, parallel to eks, jeks, geks, giheks, and guheks.
 
 There also exist giks, joiks, ijoiks, and joigiks, which are not logical connectives, but are other kinds of compound cmavo which will be introduced later.
 
 ## 14.4. Logical connection of bridi
 
-Now we are ready to express [Example 14.1](/chapter14/#example-141 "Example 14.1.") in Lojban! The kind of logical connective which is placed between two Lojban bridi to connect them logically is an ijek:
+Now we are ready to express [Example 14.1](/chapter14/#example-141 'Example 14.1.') in Lojban! The kind of logical connective which is placed between two Lojban bridi to connect them logically is an ijek:
 
 ##### Example 14.3.
 
@@ -144,7 +144,7 @@ Now we are ready to express [Example 14.1](/chapter14/#example-141 "Example 14.1
 
 :::
 
-Here we have two separate Lojban bridi, *la djan. nanmu* and *la djeimyz. ninmu*. These bridi are connected by *[ja](/glossary/?mode=exact&word=ja)*, the ijek for the truth function A. The *[i](/glossary/?mode=exact&word=i)* portion of the ijek tells us that we are dealing with separate sentences here. Similarly, we can now say:
+Here we have two separate Lojban bridi, _la djan. nanmu_ and _la djeimyz. ninmu_. These bridi are connected by _[ja](/glossary/?mode=exact&word=ja)_, the ijek for the truth function A. The _[i](/glossary/?mode=exact&word=i)_ portion of the ijek tells us that we are dealing with separate sentences here. Similarly, we can now say:
 
 ##### Example 14.4.
 
@@ -179,9 +179,9 @@ Here we have two separate Lojban bridi, *la djan. nanmu* and *la djeimyz. ninmu*
 
 :::
 
-To obtain the other truth tables listed in [Section 14.2](/chapter14/#142-the-four-basic-vowels "14.2. The Four basic vowels"), we need to know how to negate the two bridi which represent the component sentences. We could negate them directly by inserting *[na](/glossary/?mode=exact&word=na)* before the selbri, but Lojban also allows us to place the negation within the connective itself.
+To obtain the other truth tables listed in [Section 14.2](/chapter14/#142-the-four-basic-vowels '14.2. The Four basic vowels'), we need to know how to negate the two bridi which represent the component sentences. We could negate them directly by inserting _[na](/glossary/?mode=exact&word=na)_ before the selbri, but Lojban also allows us to place the negation within the connective itself.
 
-To negate the first or left-hand bridi, prefix *[na](/glossary/?mode=exact&word=na)* to the JA cmavo but after the *[i](/glossary/?mode=exact&word=i)*. To negate the second or right-hand bridi, suffix *-nai* to the JA cmavo. In either case, the negating word is placed on the side of the connective that is closest to the bridi being negated.
+To negate the first or left-hand bridi, prefix _[na](/glossary/?mode=exact&word=na)_ to the JA cmavo but after the _[i](/glossary/?mode=exact&word=i)_. To negate the second or right-hand bridi, suffix _-nai_ to the JA cmavo. In either case, the negating word is placed on the side of the connective that is closest to the bridi being negated.
 
 So to express the truth table FTTF, which requires O with either of the two bridi negated (not both), we can say either:
 
@@ -207,7 +207,7 @@ So to express the truth table FTTF, which requires O with either of the two brid
 
 :::
 
-The meaning of both [Example 14.7](/chapter14/#example-147 "Example 14.7.") and [Example 14.8](/chapter14/#example-148 "Example 14.8.") is the same as that of:
+The meaning of both [Example 14.7](/chapter14/#example-147 'Example 14.7.') and [Example 14.8](/chapter14/#example-148 'Example 14.8.') is the same as that of:
 
 ##### Example 14.9.
 
@@ -228,9 +228,9 @@ Here is another example:
 
 John is a man if James is a woman.
 
-How's that again? Are those two English sentences in [Example 14.10](/chapter14/#example-1410 "Example 14.10.") really equivalent? In English, no. The Lojban TTFT truth function can be glossed “A if B”, but the “if” does not quite have its English sense. [Example 14.10](/chapter14/#example-1410 "Example 14.10.") is true so long as John is a man, even if James is not a woman; likewise, it is true just because James is not a woman, regardless of John's gender. This kind of “if-then” is technically known as a “material conditional”.
+How's that again? Are those two English sentences in [Example 14.10](/chapter14/#example-1410 'Example 14.10.') really equivalent? In English, no. The Lojban TTFT truth function can be glossed “A if B”, but the “if” does not quite have its English sense. [Example 14.10](/chapter14/#example-1410 'Example 14.10.') is true so long as John is a man, even if James is not a woman; likewise, it is true just because James is not a woman, regardless of John's gender. This kind of “if-then” is technically known as a “material conditional”.
 
-Since James is not a woman (by our assertions in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables "14.1. Logical connection and truth tables")), the English sentence “John is a man if James is a woman” seems to be neither true nor false, since it assumes something which is not true. It turns out to be most convenient to treat this “if” as TTFT, which on investigation means that [Example 14.10](/chapter14/#example-1410 "Example 14.10.") is true. [Example 14.11](/chapter14/#example-1411 "Example 14.11."), however, is equally true:
+Since James is not a woman (by our assertions in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables '14.1. Logical connection and truth tables')), the English sentence “John is a man if James is a woman” seems to be neither true nor false, since it assumes something which is not true. It turns out to be most convenient to treat this “if” as TTFT, which on investigation means that [Example 14.10](/chapter14/#example-1410 'Example 14.10.') is true. [Example 14.11](/chapter14/#example-1411 'Example 14.11.'), however, is equally true:
 
 ##### Example 14.11.
 
@@ -245,7 +245,7 @@ Since James is not a woman (by our assertions in [Section 14.1](/chapter14/#141-
 
 This can be thought of as a principle of consistency, and may be paraphrased as follows: “If a false statement is true, any statement follows from it.” All uses of English “if” must be considered very carefully when translating into Lojban to see if they really fit this Lojban mold.
 
-[Example 14.12](/chapter14/#example-1412 "Example 14.12."), which uses the TFTT truth function, is subject to the same rules: the stated gloss of TFTT as “only if” works naturally only when the right-hand bridi is false; if it is true, the left-hand bridi may be either true or false. The last gloss of [Example 14.12](/chapter14/#example-1412 "Example 14.12.") illustrates the use of “if ... then” as a more natural substitute for “only if”.
+[Example 14.12](/chapter14/#example-1412 'Example 14.12.'), which uses the TFTT truth function, is subject to the same rules: the stated gloss of TFTT as “only if” works naturally only when the right-hand bridi is false; if it is true, the left-hand bridi may be either true or false. The last gloss of [Example 14.12](/chapter14/#example-1412 'Example 14.12.') illustrates the use of “if ... then” as a more natural substitute for “only if”.
 
 ##### Example 14.12.
 
@@ -261,7 +261,7 @@ This can be thought of as a principle of consistency, and may be paraphrased as 
 John is a man only if James is a woman.  
 If John is a man, then James is a woman.
 
-The following example illustrates the use of *[se](/glossary/?mode=exact&word=se)* to, in effect, exchange the two sentences. The normal use of *[se](/glossary/?mode=exact&word=se)* is to (in effect) transpose places of a bridi, as explained in [Section 5.11](/chapter05/#511-conversion-of-simple-selbri "5.11. Conversion of simple selbri").
+The following example illustrates the use of _[se](/glossary/?mode=exact&word=se)_ to, in effect, exchange the two sentences. The normal use of _[se](/glossary/?mode=exact&word=se)_ is to (in effect) transpose places of a bridi, as explained in [Section 5.11](/chapter05/#511-conversion-of-simple-selbri '5.11. Conversion of simple selbri').
 
 ##### Example 14.13.
 
@@ -275,7 +275,7 @@ The following example illustrates the use of *[se](/glossary/?mode=exact&word=se
 
 Whether or not John is a man, James is a woman.
 
-If both *[na](/glossary/?mode=exact&word=na)* and *[se](/glossary/?mode=exact&word=se)* are present, which is legal but never necessary, *[na](/glossary/?mode=exact&word=na)* would come before *[se](/glossary/?mode=exact&word=se)*.
+If both _[na](/glossary/?mode=exact&word=na)_ and _[se](/glossary/?mode=exact&word=se)_ are present, which is legal but never necessary, _[na](/glossary/?mode=exact&word=na)_ would come before _[se](/glossary/?mode=exact&word=se)_.
 
 The full syntax of ijeks, therefore, is:
 
@@ -285,7 +285,7 @@ where the cmavo in brackets are optional.
 
 ## 14.5. Forethought bridi connection
 
-Many concepts in Lojban are expressible in two different ways, generally referred to as “afterthought” and “forethought”. [Section 14.4](/chapter14/#144-logical-connection-of-bridi "14.4. Logical connection of bridi") discussed what is called “afterthought bridi logical connection”. The word “afterthought” is used because the connective cmavo and the second bridi were added, as it were, afterwards and without changing the form of the first bridi. This form might be used by someone who makes a statement and then wishes to add or qualify that statement after it has been completed. Thus,
+Many concepts in Lojban are expressible in two different ways, generally referred to as “afterthought” and “forethought”. [Section 14.4](/chapter14/#144-logical-connection-of-bridi '14.4. Logical connection of bridi') discussed what is called “afterthought bridi logical connection”. The word “afterthought” is used because the connective cmavo and the second bridi were added, as it were, afterwards and without changing the form of the first bridi. This form might be used by someone who makes a statement and then wishes to add or qualify that statement after it has been completed. Thus,
 
 ##### Example 14.14.
 
@@ -321,9 +321,9 @@ In forethought style the speaker decides in advance, before expressing the first
 
 Either John is a man or James is a woman (or both).
 
-*[ga](/glossary/?mode=exact&word=ga)* is the cmavo which represents the A truth function in selma'o GA. The word *[gi](/glossary/?mode=exact&word=gi)* does not belong to GA at all, but constitutes its own selma'o: it serves only to separate the two bridi without having any content of its own. The English translation of *[gi](/glossary/?mode=exact&word=gi)* is “either ... or”, but in the English form the truth function is specified both by the word “either” and by the word “or”: not so in Lojban.
+_[ga](/glossary/?mode=exact&word=ga)_ is the cmavo which represents the A truth function in selma'o GA. The word _[gi](/glossary/?mode=exact&word=gi)_ does not belong to GA at all, but constitutes its own selma'o: it serves only to separate the two bridi without having any content of its own. The English translation of _[gi](/glossary/?mode=exact&word=gi)_ is “either ... or”, but in the English form the truth function is specified both by the word “either” and by the word “or”: not so in Lojban.
 
-Even though two bridi are being connected, geks and giks do not have any *[i](/glossary/?mode=exact&word=i)* in them. The forethought construct binds up the two bridi into a single sentence as far as the grammar is concerned.
+Even though two bridi are being connected, geks and giks do not have any _[i](/glossary/?mode=exact&word=i)_ in them. The forethought construct binds up the two bridi into a single sentence as far as the grammar is concerned.
 
 Some more examples of forethought bridi connection are:
 
@@ -351,7 +351,7 @@ Some more examples of forethought bridi connection are:
 
 It is true that John is a man, whether or not James is a woman.
 
-It is worth emphasizing that [Example 14.18](/chapter14/#example-1418 "Example 14.18.") does not assert that James is (or is not) a woman. The *[gu](/glossary/?mode=exact&word=gu)* which indicates that *la djeimyz. ninmu* may be true or false is unfortunately rather remote from the bridi thus affected.
+It is worth emphasizing that [Example 14.18](/chapter14/#example-1418 'Example 14.18.') does not assert that James is (or is not) a woman. The _[gu](/glossary/?mode=exact&word=gu)_ which indicates that _la djeimyz. ninmu_ may be true or false is unfortunately rather remote from the bridi thus affected.
 
 Perhaps the most important of the truth functions commonly expressed in forethought is TFTT, which can be paraphrased as “if ... then ...”:
 
@@ -368,11 +368,11 @@ Perhaps the most important of the truth functions commonly expressed in forethou
 
 If John is a man, then James is a woman.
 
-Note the placement of the *[nai](/glossary/?mode=exact&word=nai)* in [Example 14.19](/chapter14/#example-1419 "Example 14.19."). When added to afterthought selma'o such as JA, a following *[nai](/glossary/?mode=exact&word=nai)* negates the second bridi, to which it is adjacent. Since GA cmavo precede the first bridi, a following *[nai](/glossary/?mode=exact&word=nai)* negates the first bridi instead.
+Note the placement of the _[nai](/glossary/?mode=exact&word=nai)_ in [Example 14.19](/chapter14/#example-1419 'Example 14.19.'). When added to afterthought selma'o such as JA, a following _[nai](/glossary/?mode=exact&word=nai)_ negates the second bridi, to which it is adjacent. Since GA cmavo precede the first bridi, a following _[nai](/glossary/?mode=exact&word=nai)_ negates the first bridi instead.
 
-Why does English insist on forethought in the translation of [Example 14.19](/chapter14/#example-1419 "Example 14.19.")? Possibly because it would be confusing to seemingly assert a sentence and then make it conditional (which, as the Lojban form shows, involves a negation). Truth functions which involve negating the first sentence may be confusing, even to the Lojbanic understanding, when expressed using afterthought.
+Why does English insist on forethought in the translation of [Example 14.19](/chapter14/#example-1419 'Example 14.19.')? Possibly because it would be confusing to seemingly assert a sentence and then make it conditional (which, as the Lojban form shows, involves a negation). Truth functions which involve negating the first sentence may be confusing, even to the Lojbanic understanding, when expressed using afterthought.
 
-It must be reiterated here that not every use of English “if ... then” is properly translated by *[ja](/glossary/?mode=exact&word=ja)* or *[gi](/glossary/?mode=exact&word=gi)*; anything with implications of time needs a somewhat different Lojban translation, which will be discussed in [Section 14.18](/chapter14/#1418-tenses-modals-and-logical-connection "14.18. Tenses, modals, and logical connection"). Causal sentences like “If you feed the pig, then it will grow” are not logical connectives of any type, but rather need a translation using *[rinka](/glossary/?mode=exact&word=rinka)* as the selbri joining two event abstractions, thus:
+It must be reiterated here that not every use of English “if ... then” is properly translated by _[ja](/glossary/?mode=exact&word=ja)_ or _[gi](/glossary/?mode=exact&word=gi)_; anything with implications of time needs a somewhat different Lojban translation, which will be discussed in [Section 14.18](/chapter14/#1418-tenses-modals-and-logical-connection '14.18. Tenses, modals, and logical connection'). Causal sentences like “If you feed the pig, then it will grow” are not logical connectives of any type, but rather need a translation using _[rinka](/glossary/?mode=exact&word=rinka)_ as the selbri joining two event abstractions, thus:
 
 ##### Example 14.20.
 
@@ -385,9 +385,9 @@ It must be reiterated here that not every use of English “if ... then” is pr
 
 :::
 
-Causality is discussed in far more detail in [Section 9.7](/chapter09/#97-modal-sentence-connection-the-causals "9.7. Modal sentence connection: the causals").
+Causality is discussed in far more detail in [Section 9.7](/chapter09/#97-modal-sentence-connection-the-causals '9.7. Modal sentence connection: the causals').
 
-[Example 14.21](/chapter14/#example-1421 "Example 14.21.") and [Example 14.22](/chapter14/#example-1422 "Example 14.22.") illustrates a truth function, FTTF, which needs to negate either the first or the second bridi. We already understand how to negate the first bridi:
+[Example 14.21](/chapter14/#example-1421 'Example 14.21.') and [Example 14.22](/chapter14/#example-1422 'Example 14.22.') illustrates a truth function, FTTF, which needs to negate either the first or the second bridi. We already understand how to negate the first bridi:
 
 ##### Example 14.21.
 
@@ -402,7 +402,7 @@ Causality is discussed in far more detail in [Section 9.7](/chapter09/#97-modal-
 John is not a man if and only if James is a woman.  
 Either John is a man or James is a woman but not both.
 
-How can the second bridi be negated? By adding *-nai* to the *[gi](/glossary/?mode=exact&word=gi)*.
+How can the second bridi be negated? By adding _-nai_ to the _[gi](/glossary/?mode=exact&word=gi)_.
 
 ##### Example 14.22.
 
@@ -415,9 +415,9 @@ How can the second bridi be negated? By adding *-nai* to the *[gi](/glossary/?mo
 :::
 
 John is a man if and only if James is not a woman.  
-Either John is a man or James is a woman but not both. 
+Either John is a man or James is a woman but not both.
 
-A compound cmavo based on *[gi](/glossary/?mode=exact&word=gi)* is called a gik; the only giks are *[gi](/glossary/?mode=exact&word=gi)* itself and *[nai](/glossary/?mode=exact&word=nai)*.
+A compound cmavo based on _[gi](/glossary/?mode=exact&word=gi)_ is called a gik; the only giks are _[gi](/glossary/?mode=exact&word=gi)_ itself and _[nai](/glossary/?mode=exact&word=nai)_.
 
 Further examples:
 
@@ -451,7 +451,7 @@ The syntax of geks is:
 
 and of giks (which are not themselves connectives, but part of the machinery of forethought connection) is:
 
-> *[gi](/glossary/?mode=exact&word=gi)* \[nai\]
+> _[gi](/glossary/?mode=exact&word=gi)_ \[nai\]
 
 ## 14.6. sumti connection
 
@@ -482,9 +482,9 @@ Here only a single sumti differs between the two bridi. Lojban does not require 
 
 :::
 
-[Example 14.26](/chapter14/#example-1426 "Example 14.26.") means exactly the same thing as [Example 14.25](/chapter14/#example-1425 "Example 14.25."): one may be rigorously transformed into the other without any change of logical meaning. This rule is true in general for every different kind of logical connection in Lojban; all of them, with one exception (see [Section 14.12](/chapter14/#1412-logical-connection-within-tanru "14.12. Logical connection within tanru")), can always be transformed into a logical connection between sentences that expresses the same truth function.
+[Example 14.26](/chapter14/#example-1426 'Example 14.26.') means exactly the same thing as [Example 14.25](/chapter14/#example-1425 'Example 14.25.'): one may be rigorously transformed into the other without any change of logical meaning. This rule is true in general for every different kind of logical connection in Lojban; all of them, with one exception (see [Section 14.12](/chapter14/#1412-logical-connection-within-tanru '14.12. Logical connection within tanru')), can always be transformed into a logical connection between sentences that expresses the same truth function.
 
-The afterthought logical connectives between sumti are eks, which contain a connective cmavo of selma'o A. If ijeks were used in [Example 14.26](/chapter14/#example-1426 "Example 14.26."), the meaning would be changed:
+The afterthought logical connectives between sumti are eks, which contain a connective cmavo of selma'o A. If ijeks were used in [Example 14.26](/chapter14/#example-1426 'Example 14.26.'), the meaning would be changed:
 
 ##### Example 14.27.
 
@@ -514,7 +514,7 @@ Any ek may be used between sumti, even if there is no direct English equivalent:
 
 John goes to the market if, and only if, Alice does.
 
-The second line of [Example 14.27](/chapter14/#example-1427 "Example 14.27.") is highly stilted English, but the first line (of which it is a literal translation) is excellent Lojban.
+The second line of [Example 14.27](/chapter14/#example-1427 'Example 14.27.') is highly stilted English, but the first line (of which it is a literal translation) is excellent Lojban.
 
 What about forethought sumti connection? As is the case for bridi connection, geks are appropriate. They are not the only selma'o of forethought logical-connectives, but are the most commonly used ones.
 
@@ -530,7 +530,7 @@ What about forethought sumti connection? As is the case for bridi connection, ge
 
 Either John or Alice (or both) goes to the market.
 
-Of course, eks include all the same patterns of compound cmavo that ijeks do. When *[na](/glossary/?mode=exact&word=na)* or *[se](/glossary/?mode=exact&word=se)* is part of an ek, a special writing convention is invoked, as in the following example:
+Of course, eks include all the same patterns of compound cmavo that ijeks do. When _[na](/glossary/?mode=exact&word=na)_ or _[se](/glossary/?mode=exact&word=se)_ is part of an ek, a special writing convention is invoked, as in the following example:
 
 ##### Example 14.30.
 
@@ -545,7 +545,7 @@ Of course, eks include all the same patterns of compound cmavo that ijeks do. Wh
 
 John goes to the market only if Alice does.
 
-Note the period in *[.a](/glossary/?mode=exact&word=a)*. The cmavo of A begin with vowels, and therefore must always be preceded by a pause. It is conventional to write all connective compounds as single words (with no spaces), but this pause must still be marked in writing as in speech; otherwise, the *[na](/glossary/?mode=exact&word=na)* and *[a](/glossary/?mode=exact&word=a)* would tend to run together.
+Note the period in _[.a](/glossary/?mode=exact&word=a)_. The cmavo of A begin with vowels, and therefore must always be preceded by a pause. It is conventional to write all connective compounds as single words (with no spaces), but this pause must still be marked in writing as in speech; otherwise, the _[na](/glossary/?mode=exact&word=na)_ and _[a](/glossary/?mode=exact&word=a)_ would tend to run together.
 
 ## 14.7. More than two propositions
 
@@ -592,13 +592,13 @@ O, however, is different. Working out the truth table for
 
 :::
 
-shows that [Example 14.33](/chapter14/#example-1433 "Example 14.33.") does not mean that either I am all three of these things or none of them; instead, an accurate translation would be:
+shows that [Example 14.33](/chapter14/#example-1433 'Example 14.33.') does not mean that either I am all three of these things or none of them; instead, an accurate translation would be:
 
 > Of the three properties – German-ness, wealth, and manhood – I possess either exactly one or else all three.
 
 Because of the counterintuitiveness of this outcome, it is safest to avoid O with more than two sentences. Likewise, the connectives which involve negation also have unexpected truth values when used with more than two sentences.
 
-In fact, no combination of logical connectives can produce the “all or none” interpretation intended (but not achieved) by [Example 14.33](/chapter14/#example-1433 "Example 14.33.") without repeating one of the bridi. See [Example 14.48](/chapter14/#example-1448 "Example 14.48.").
+In fact, no combination of logical connectives can produce the “all or none” interpretation intended (but not achieved) by [Example 14.33](/chapter14/#example-1433 'Example 14.33.') without repeating one of the bridi. See [Example 14.48](/chapter14/#example-1448 'Example 14.48.').
 
 There is an additional difficulty with the use of more than two sentences. What is the meaning of:
 
@@ -625,7 +625,7 @@ Or is the correct translation:
 
 Either I like John and I like Martha, or I like Mary, or both.
 
-[Example 14.36](/chapter14/#example-1436 "Example 14.36.") is the correct translation of [Example 14.34](/chapter14/#example-1434 "Example 14.34."). The reason is that Lojban logical connectives pair off from the left, like many constructs in the language. This rule, called the left-grouping rule, is easy to forget, especially when intuition pulls the other way. Forethought connectives are not subject to this problem:
+[Example 14.36](/chapter14/#example-1436 'Example 14.36.') is the correct translation of [Example 14.34](/chapter14/#example-1434 'Example 14.34.'). The reason is that Lojban logical connectives pair off from the left, like many constructs in the language. This rule, called the left-grouping rule, is easy to forget, especially when intuition pulls the other way. Forethought connectives are not subject to this problem:
 
 ##### Example 14.37.
 
@@ -638,7 +638,7 @@ Either I like John and I like Martha, or I like Mary, or both.
 
 :::
 
-is equivalent in meaning to [Example 14.34](/chapter14/#example-1434 "Example 14.34."), whereas
+is equivalent in meaning to [Example 14.34](/chapter14/#example-1434 'Example 14.34.'), whereas
 
 ##### Example 14.38.
 
@@ -661,11 +661,11 @@ is equivalent in meaning to [Example 14.34](/chapter14/#example-1434 "Example 14
 
 :::
 
-is not equivalent to [Example 14.34](/chapter14/#example-1434 "Example 14.34."), but is instead a valid translation into Lojban, using forethought, of [Example 14.35](/chapter14/#example-1435 "Example 14.35.").
+is not equivalent to [Example 14.34](/chapter14/#example-1434 'Example 14.34.'), but is instead a valid translation into Lojban, using forethought, of [Example 14.35](/chapter14/#example-1435 'Example 14.35.').
 
 ## 14.8. Grouping of afterthought connectives
 
-There are several ways in Lojban to render [Example 14.35](/chapter14/#example-1435 "Example 14.35.") using afterthought only. The simplest method is to make use of the cmavo *[bo](/glossary/?mode=exact&word=bo)* (of selma'o BO). This cmavo has several functions in Lojban, but is always associated with high precedence and short scope. In particular, if *[bo](/glossary/?mode=exact&word=bo)* is placed after an ijek, the result is a grammatically distinct kind of ijek which overrides the regular left-grouping rule. Connections marked with *[bo](/glossary/?mode=exact&word=bo)* are interpreted before connections not so marked. [Example 14.39](/chapter14/#example-1439 "Example 14.39.") is equivalent in meaning to [Example 14.38](/chapter14/#example-1438 "Example 14.38."):
+There are several ways in Lojban to render [Example 14.35](/chapter14/#example-1435 'Example 14.35.') using afterthought only. The simplest method is to make use of the cmavo _[bo](/glossary/?mode=exact&word=bo)_ (of selma'o BO). This cmavo has several functions in Lojban, but is always associated with high precedence and short scope. In particular, if _[bo](/glossary/?mode=exact&word=bo)_ is placed after an ijek, the result is a grammatically distinct kind of ijek which overrides the regular left-grouping rule. Connections marked with _[bo](/glossary/?mode=exact&word=bo)_ are interpreted before connections not so marked. [Example 14.39](/chapter14/#example-1439 'Example 14.39.') is equivalent in meaning to [Example 14.38](/chapter14/#example-1438 'Example 14.38.'):
 
 ##### Example 14.39.
 
@@ -683,31 +683,31 @@ There are several ways in Lojban to render [Example 14.35](/chapter14/#example-1
 
 :::
 
-The English translation feebly indicates with a comma what the Lojban marks far more clearly: the “I like Martha” and “I like Mary” sentences are joined by *[ja](/glossary/?mode=exact&word=ja)* first, before the result is joined to “I like John” by *[je](/glossary/?mode=exact&word=je)*.
+The English translation feebly indicates with a comma what the Lojban marks far more clearly: the “I like Martha” and “I like Mary” sentences are joined by _[ja](/glossary/?mode=exact&word=ja)_ first, before the result is joined to “I like John” by _[je](/glossary/?mode=exact&word=je)_.
 
-Eks can have *[bo](/glossary/?mode=exact&word=bo)* attached in exactly the same way, so that [Example 14.40](/chapter14/#example-1440 "Example 14.40.") is equivalent in meaning to [Example 14.39](/chapter14/#example-1439 "Example 14.39."):
+Eks can have _[bo](/glossary/?mode=exact&word=bo)_ attached in exactly the same way, so that [Example 14.40](/chapter14/#example-1440 'Example 14.40.') is equivalent in meaning to [Example 14.39](/chapter14/#example-1439 'Example 14.39.'):
 
 ##### Example 14.40.
 
 mi nelci la djan. .e la martas. .abo la meris.
 
-Forethought connectives, however, never can be suffixed with *[bo](/glossary/?mode=exact&word=bo)*, for every use of forethought connectives clearly indicates the intended pattern of grouping.
+Forethought connectives, however, never can be suffixed with _[bo](/glossary/?mode=exact&word=bo)_, for every use of forethought connectives clearly indicates the intended pattern of grouping.
 
-What happens if *[bo](/glossary/?mode=exact&word=bo)* is used on both connectives, giving them the same high precedence, as in [Example 14.41](/chapter14/#example-1441 "Example 14.41.")?
+What happens if _[bo](/glossary/?mode=exact&word=bo)_ is used on both connectives, giving them the same high precedence, as in [Example 14.41](/chapter14/#example-1441 'Example 14.41.')?
 
 ##### Example 14.41.
 
 mi nelci la djan. .ebo la martas. .abo la meris.
 
-Does this wind up meaning the same as [Example 14.34](/chapter14/#example-1434 "Example 14.34.") and [Example 14.36](/chapter14/#example-1436 "Example 14.36.")? Not at all. A second rule relating to *[bo](/glossary/?mode=exact&word=bo)* is that where several *[bo](/glossary/?mode=exact&word=bo)*-marked connectives are used in succession, the normal Lojban left-grouping rule is replaced by a right-grouping rule. As a result, [Example 14.41](/chapter14/#example-1441 "Example 14.41.") in fact means the same as [Example 14.39](/chapter14/#example-1439 "Example 14.39.") and [Example 14.40](/chapter14/#example-1440 "Example 14.40."). This rule may be occasionally exploited for special effects, but is tricky to keep straight; in writing intended to be easy to understand, multiple consecutive connectives marked with *[bo](/glossary/?mode=exact&word=bo)* should be avoided.
+Does this wind up meaning the same as [Example 14.34](/chapter14/#example-1434 'Example 14.34.') and [Example 14.36](/chapter14/#example-1436 'Example 14.36.')? Not at all. A second rule relating to _[bo](/glossary/?mode=exact&word=bo)_ is that where several _[bo](/glossary/?mode=exact&word=bo)_-marked connectives are used in succession, the normal Lojban left-grouping rule is replaced by a right-grouping rule. As a result, [Example 14.41](/chapter14/#example-1441 'Example 14.41.') in fact means the same as [Example 14.39](/chapter14/#example-1439 'Example 14.39.') and [Example 14.40](/chapter14/#example-1440 'Example 14.40.'). This rule may be occasionally exploited for special effects, but is tricky to keep straight; in writing intended to be easy to understand, multiple consecutive connectives marked with _[bo](/glossary/?mode=exact&word=bo)_ should be avoided.
 
-The use of *[bo](/glossary/?mode=exact&word=bo)*, therefore, gets tricky in complex connections of more than three sentences. Looking back at the English translations of [Example 14.37](/chapter14/#example-1437 "Example 14.37.") and [Example 14.38](/chapter14/#example-1438 "Example 14.38."), parentheses were used to clarify the grouping. These parentheses have their Lojban equivalents, two sets of them actually. *[tu'e](/glossary/?mode=exact&word=tu%27e)* and *[tu'u](/glossary/?mode=exact&word=tu%27u)* are used with ijeks, and *[ke](/glossary/?mode=exact&word=ke)* and *[ke](/glossary/?mode=exact&word=ke)* and *[ke'e](/glossary/?mode=exact&word=ke%27e)* are also used in other roles in the language, but always as grouping markers). Consider the English sentence:
+The use of _[bo](/glossary/?mode=exact&word=bo)_, therefore, gets tricky in complex connections of more than three sentences. Looking back at the English translations of [Example 14.37](/chapter14/#example-1437 'Example 14.37.') and [Example 14.38](/chapter14/#example-1438 'Example 14.38.'), parentheses were used to clarify the grouping. These parentheses have their Lojban equivalents, two sets of them actually. _[tu'e](/glossary/?mode=exact&word=tu%27e)_ and _[tu'u](/glossary/?mode=exact&word=tu%27u)_ are used with ijeks, and _[ke](/glossary/?mode=exact&word=ke)_ and _[ke](/glossary/?mode=exact&word=ke)_ and _[ke'e](/glossary/?mode=exact&word=ke%27e)_ are also used in other roles in the language, but always as grouping markers). Consider the English sentence:
 
 ##### Example 14.42.
 
 I kiss you and you kiss me, if I love you and you love me.
 
-where the semantics tells us that the instances of “and” are meant to have higher precedence than that of “if”. If we wish to express [Example 14.42](/chapter14/#example-1442 "Example 14.42.") in afterthought, we can say:
+where the semantics tells us that the instances of “and” are meant to have higher precedence than that of “if”. If we wish to express [Example 14.42](/chapter14/#example-1442 'Example 14.42.') in afterthought, we can say:
 
 ##### Example 14.43.
 
@@ -725,7 +725,7 @@ where the semantics tells us that the instances of “and” are meant to have h
 
 :::
 
-marking two of the ijeks with *[bo](/glossary/?mode=exact&word=bo)* for high precedence. (The first *[bo](/glossary/?mode=exact&word=bo)* is not strictly necessary, because of the left-grouping rule, and is shown here in brackets.)
+marking two of the ijeks with _[bo](/glossary/?mode=exact&word=bo)_ for high precedence. (The first _[bo](/glossary/?mode=exact&word=bo)_ is not strictly necessary, because of the left-grouping rule, and is shown here in brackets.)
 
 But it may be clearer to use explicit parenthesis words and say:
 
@@ -740,11 +740,11 @@ But it may be clearer to use explicit parenthesis words and say:
 
 :::
 
-where the *[tu'u](/glossary/?mode=exact&word=tu%27u)* pairs set off the structure. The cmavo *[tu'u](/glossary/?mode=exact&word=tu%27u)* is an elidable terminator, and its second occurrence in [Example 14.44](/chapter14/#example-1444 "Example 14.44.") is bracketed, because all terminators may be elided at the end of a text.
+where the _[tu'u](/glossary/?mode=exact&word=tu%27u)_ pairs set off the structure. The cmavo _[tu'u](/glossary/?mode=exact&word=tu%27u)_ is an elidable terminator, and its second occurrence in [Example 14.44](/chapter14/#example-1444 'Example 14.44.') is bracketed, because all terminators may be elided at the end of a text.
 
-In addition, parentheses are a general solution: multiple parentheses may be nested inside one another, and additional afterthought material may be added without upsetting the existing structure. Neither of these two advantages apply to *[bo](/glossary/?mode=exact&word=bo)* grouping. In general, afterthought constructions trade generality for simplicity.
+In addition, parentheses are a general solution: multiple parentheses may be nested inside one another, and additional afterthought material may be added without upsetting the existing structure. Neither of these two advantages apply to _[bo](/glossary/?mode=exact&word=bo)_ grouping. In general, afterthought constructions trade generality for simplicity.
 
-Because of the left-grouping rule, the first set of *[tu'u](/glossary/?mode=exact&word=tu%27u)* parentheses may actually be left off altogether, producing:
+Because of the left-grouping rule, the first set of _[tu'u](/glossary/?mode=exact&word=tu%27u)_ parentheses may actually be left off altogether, producing:
 
 ##### Example 14.45.
 
@@ -763,7 +763,7 @@ What about parenthesized sumti connection? Consider
 
 I walk to either the market and the house, or the school and the office.
 
-Two pairs of parentheses, analogous to [Example 14.44](/chapter14/#example-1444 "Example 14.44."), would seem to be the right approach. However, it is a rule of Lojban grammar that a sumti may not begin with *[ke](/glossary/?mode=exact&word=ke)*, so the first set of parentheses must be omitted, producing [Example 14.47](/chapter14/#example-1447 "Example 14.47."), which is instead parallel to [Example 14.45](/chapter14/#example-1445 "Example 14.45."):
+Two pairs of parentheses, analogous to [Example 14.44](/chapter14/#example-1444 'Example 14.44.'), would seem to be the right approach. However, it is a rule of Lojban grammar that a sumti may not begin with _[ke](/glossary/?mode=exact&word=ke)_, so the first set of parentheses must be omitted, producing [Example 14.47](/chapter14/#example-1447 'Example 14.47.'), which is instead parallel to [Example 14.45](/chapter14/#example-1445 'Example 14.45.'):
 
 ##### Example 14.47.
 
@@ -776,9 +776,9 @@ Two pairs of parentheses, analogous to [Example 14.44](/chapter14/#example-1444 
 
 :::
 
-If sumti were allowed to begin with *[ke](/glossary/?mode=exact&word=ke)*, unavoidable ambiguities would result, so *[ke](/glossary/?mode=exact&word=ke)* grouping of sumti is allowed only just after a logical connective. This rule does not apply to *[tu'e](/glossary/?mode=exact&word=tu%27e)* grouping of bridi, as [Example 14.44](/chapter14/#example-1444 "Example 14.44.") shows.
+If sumti were allowed to begin with _[ke](/glossary/?mode=exact&word=ke)_, unavoidable ambiguities would result, so _[ke](/glossary/?mode=exact&word=ke)_ grouping of sumti is allowed only just after a logical connective. This rule does not apply to _[tu'e](/glossary/?mode=exact&word=tu%27e)_ grouping of bridi, as [Example 14.44](/chapter14/#example-1444 'Example 14.44.') shows.
 
-Now we have enough facilities to handle the problem of [Example 14.33](/chapter14/#example-1433 "Example 14.33."): “I am German, rich, and a man – or else none of these.” The following paraphrase has the correct meaning:
+Now we have enough facilities to handle the problem of [Example 14.33](/chapter14/#example-1433 'Example 14.33.'): “I am German, rich, and a man – or else none of these.” The following paraphrase has the correct meaning:
 
 ##### Example 14.48.
 
@@ -825,7 +825,7 @@ is equivalent in meaning to the compound bridi:
 
 :::
 
-As [Example 14.50](/chapter14/#example-1450 "Example 14.50.") indicates, giheks are used in afterthought to create compound bridi; *[gi'e](/glossary/?mode=exact&word=gi%27e)* is the gihek corresponding to “and”. The actual phrases *klama le zarci* and *nelci la djan.* that the gihek connects are known as “bridi-tails”, because they represent (in this use) the “tail end” of a bridi, including the selbri and any following sumti, but excluding any sumti that precede the selbri:
+As [Example 14.50](/chapter14/#example-1450 'Example 14.50.') indicates, giheks are used in afterthought to create compound bridi; _[gi'e](/glossary/?mode=exact&word=gi%27e)_ is the gihek corresponding to “and”. The actual phrases _klama le zarci_ and _nelci la djan._ that the gihek connects are known as “bridi-tails”, because they represent (in this use) the “tail end” of a bridi, including the selbri and any following sumti, but excluding any sumti that precede the selbri:
 
 ##### Example 14.51.
 
@@ -838,7 +838,7 @@ As [Example 14.50](/chapter14/#example-1450 "Example 14.50.") indicates, giheks 
 
 :::
 
-In [Example 14.51](/chapter14/#example-1451 "Example 14.51."), the first bridi-tail is *[ricfu](/glossary/?mode=exact&word=ricfu)*, a simple selbri, and the second bridi-tail is *klama le zarci*, a selbri with one following sumti.
+In [Example 14.51](/chapter14/#example-1451 'Example 14.51.'), the first bridi-tail is _[ricfu](/glossary/?mode=exact&word=ricfu)_, a simple selbri, and the second bridi-tail is _klama le zarci_, a selbri with one following sumti.
 
 Suppose that more than a single sumti is identical between the two sentences:
 
@@ -853,7 +853,7 @@ Suppose that more than a single sumti is identical between the two sentences:
 
 :::
 
-In [Example 14.52](/chapter14/#example-1452 "Example 14.52."), the first and last sumti of each bridi are identical; the selbri and the second sumti are different. By moving the final sumti to the beginning, a form analogous to [Example 14.50](/chapter14/#example-1450 "Example 14.50.") can be achieved:
+In [Example 14.52](/chapter14/#example-1452 'Example 14.52.'), the first and last sumti of each bridi are identical; the selbri and the second sumti are different. By moving the final sumti to the beginning, a form analogous to [Example 14.50](/chapter14/#example-1450 'Example 14.50.') can be achieved:
 
 ##### Example 14.53.
 
@@ -866,7 +866,7 @@ In [Example 14.52](/chapter14/#example-1452 "Example 14.52."), the first and las
 
 :::
 
-where the *[fi](/glossary/?mode=exact&word=fi)* does not have an exact English translation because it merely places *[do](/glossary/?mode=exact&word=do)* in the third place of both *[lebna](/glossary/?mode=exact&word=lebna)* and *[dunda](/glossary/?mode=exact&word=dunda)*. However, a form that preserves natural sumti order also exists in Lojban. Giheks connect two bridi-tails, but also allow sumti to be added following the bridi-tail. These sumti are known as tail-terms, and apply to both bridi. The straightforward gihek version of [Example 14.52](/chapter14/#example-1452 "Example 14.52.") therefore is:
+where the _[fi](/glossary/?mode=exact&word=fi)_ does not have an exact English translation because it merely places _[do](/glossary/?mode=exact&word=do)_ in the third place of both _[lebna](/glossary/?mode=exact&word=lebna)_ and _[dunda](/glossary/?mode=exact&word=dunda)_. However, a form that preserves natural sumti order also exists in Lojban. Giheks connect two bridi-tails, but also allow sumti to be added following the bridi-tail. These sumti are known as tail-terms, and apply to both bridi. The straightforward gihek version of [Example 14.52](/chapter14/#example-1452 'Example 14.52.') therefore is:
 
 ##### Example 14.54.
 
@@ -879,7 +879,7 @@ where the *[fi](/glossary/?mode=exact&word=fi)* does not have an exact English t
 
 :::
 
-The *[vau](/glossary/?mode=exact&word=vau)* (of selma'o VAU) serves to separate the bridi-tail from the tail-terms. Every bridi-tail is terminated by an elidable *[vau](/glossary/?mode=exact&word=vau)*, but only in connection with compound bridi is it ever necessary to express this *[vau](/glossary/?mode=exact&word=vau)*. Thus:
+The _[vau](/glossary/?mode=exact&word=vau)_ (of selma'o VAU) serves to separate the bridi-tail from the tail-terms. Every bridi-tail is terminated by an elidable _[vau](/glossary/?mode=exact&word=vau)_, but only in connection with compound bridi is it ever necessary to express this _[vau](/glossary/?mode=exact&word=vau)_. Thus:
 
 ##### Example 14.55.
 
@@ -892,13 +892,13 @@ The *[vau](/glossary/?mode=exact&word=vau)* (of selma'o VAU) serves to separate 
 
 :::
 
-has a single elided *[vau](/glossary/?mode=exact&word=vau)*, and [Example 14.50](/chapter14/#example-1450 "Example 14.50.") is equivalent to:
+has a single elided _[vau](/glossary/?mode=exact&word=vau)_, and [Example 14.50](/chapter14/#example-1450 'Example 14.50.') is equivalent to:
 
 ##### Example 14.56.
 
 mi klama le zarci \[vau\] gi'e nelci la djan. \[vau\] \[vau\]
 
-where the double *[vau](/glossary/?mode=exact&word=vau)* at the end of [Example 14.56](/chapter14/#example-1456 "Example 14.56.") terminates both the right-hand bridi-tail and the unexpressed tail-terms.
+where the double _[vau](/glossary/?mode=exact&word=vau)_ at the end of [Example 14.56](/chapter14/#example-1456 'Example 14.56.') terminates both the right-hand bridi-tail and the unexpressed tail-terms.
 
 A final use of giheks is to combine bridi-tails used as complete sentences, the Lojban observative:
 
@@ -913,7 +913,7 @@ A final use of giheks is to combine bridi-tails used as complete sentences, the 
 
 :::
 
-Since x1 is omitted in both of the bridi underlying [Example 14.57](/chapter14/#example-1457 "Example 14.57."), this compound bridi does not necessarily imply that the goer and the walker are the same. Only the presence of an explicit x1 (other than *[zo'e](/glossary/?mode=exact&word=zo%27e)*, which is equivalent to omission) can force the goer and the walker to be identical.
+Since x1 is omitted in both of the bridi underlying [Example 14.57](/chapter14/#example-1457 'Example 14.57.'), this compound bridi does not necessarily imply that the goer and the walker are the same. Only the presence of an explicit x1 (other than _[zo'e](/glossary/?mode=exact&word=zo%27e)_, which is equivalent to omission) can force the goer and the walker to be identical.
 
 A strong argument for this convention is provided by analysis of the following example:
 
@@ -928,7 +928,7 @@ A strong argument for this convention is provided by analysis of the following e
 
 :::
 
-If the rule were that the x1 places of the two underlying bridi were considered identical, then (since there is nothing special about x1), the unspecified x4 (route) and x5 (means) places would also have to be the same, leading to the absurd result that the route from Phoenix to New York is the same as the route from Rome to New York. Inserting *[da](/glossary/?mode=exact&word=da)*, meaning roughly “something”, into the x1 place cures the problem:
+If the rule were that the x1 places of the two underlying bridi were considered identical, then (since there is nothing special about x1), the unspecified x4 (route) and x5 (means) places would also have to be the same, leading to the absurd result that the route from Phoenix to New York is the same as the route from Rome to New York. Inserting _[da](/glossary/?mode=exact&word=da)_, meaning roughly “something”, into the x1 place cures the problem:
 
 ##### Example 14.59.
 
@@ -949,7 +949,7 @@ which is exactly parallel to the syntax of eks.
 
 ## 14.10. Multiple compound bridi
 
-Giheks can be combined with *[bo](/glossary/?mode=exact&word=bo)* in the same way as eks:
+Giheks can be combined with _[bo](/glossary/?mode=exact&word=bo)_ in the same way as eks:
 
 ##### Example 14.60.
 
@@ -963,7 +963,7 @@ Giheks can be combined with *[bo](/glossary/?mode=exact&word=bo)* in the same wa
 
 I like John and ( like Martha or like Mary ).
 
-is equivalent in meaning to [Example 14.39](/chapter14/#example-1439 "Example 14.39.") and [Example 14.40](/chapter14/#example-1440 "Example 14.40."). Likewise, *[ke'e](/glossary/?mode=exact&word=ke%27e)* grouping can be used after giheks:
+is equivalent in meaning to [Example 14.39](/chapter14/#example-1439 'Example 14.39.') and [Example 14.40](/chapter14/#example-1440 'Example 14.40.'). Likewise, _[ke'e](/glossary/?mode=exact&word=ke%27e)_ grouping can be used after giheks:
 
 ##### Example 14.61.
 
@@ -976,7 +976,7 @@ is equivalent in meaning to [Example 14.39](/chapter14/#example-1439 "Example 14
 
 :::
 
-is the gihek version of [Example 14.47](/chapter14/#example-1447 "Example 14.47."). The same rule about using *[ke'e](/glossary/?mode=exact&word=ke%27e)* bracketing only just after a connective applies to bridi-tails as to sumti, so the first two bridi-tails in [Example 14.61](/chapter14/#example-1461 "Example 14.61.") cannot be explicitly grouped; implicit left-grouping suffices to associate them.
+is the gihek version of [Example 14.47](/chapter14/#example-1447 'Example 14.47.'). The same rule about using _[ke'e](/glossary/?mode=exact&word=ke%27e)_ bracketing only just after a connective applies to bridi-tails as to sumti, so the first two bridi-tails in [Example 14.61](/chapter14/#example-1461 'Example 14.61.') cannot be explicitly grouped; implicit left-grouping suffices to associate them.
 
 Each of the pairs of bridi-tails joined by multiple giheks can have its own set of tail-terms:
 
@@ -1004,7 +1004,7 @@ is equivalent in meaning to:
 
 :::
 
-The literal English translation in [Example 14.63](/chapter14/#example-1463 "Example 14.63.") is almost unintelligible, but the Lojban is perfectly grammatical. *[mi](/glossary/?mode=exact&word=mi)* fills the x1 place of all three selbri; *lo rupnu* is the x2 of *[dejni](/glossary/?mode=exact&word=dejni)*, whereas *le cukta* is a tail-term shared between *[dunda](/glossary/?mode=exact&word=dunda)* and *[lebna](/glossary/?mode=exact&word=lebna)*; *la djan.* is a tail-term shared by *[dejni](/glossary/?mode=exact&word=dejni)* and by *dunda gi'abo lebna*. In this case, greater clarity is probably achieved by moving *la djan.* to the beginning of the sentence, as in [Example 14.53](/chapter14/#example-1453 "Example 14.53."):
+The literal English translation in [Example 14.63](/chapter14/#example-1463 'Example 14.63.') is almost unintelligible, but the Lojban is perfectly grammatical. _[mi](/glossary/?mode=exact&word=mi)_ fills the x1 place of all three selbri; _lo rupnu_ is the x2 of _[dejni](/glossary/?mode=exact&word=dejni)_, whereas _le cukta_ is a tail-term shared between _[dunda](/glossary/?mode=exact&word=dunda)_ and _[lebna](/glossary/?mode=exact&word=lebna)_; _la djan._ is a tail-term shared by _[dejni](/glossary/?mode=exact&word=dejni)_ and by _dunda gi'abo lebna_. In this case, greater clarity is probably achieved by moving _la djan._ to the beginning of the sentence, as in [Example 14.53](/chapter14/#example-1453 'Example 14.53.'):
 
 ##### Example 14.64.
 
@@ -1030,7 +1030,7 @@ Finally, what about forethought logical connection of bridi-tails? There is no d
 
 :::
 
-is equivalent in meaning to [Example 14.50](/chapter14/#example-1450 "Example 14.50.").
+is equivalent in meaning to [Example 14.50](/chapter14/#example-1450 'Example 14.50.').
 
 Of course, either of the connected sentences may contain giheks:
 
@@ -1045,7 +1045,7 @@ Of course, either of the connected sentences may contain giheks:
 
 :::
 
-The entire gek-connected sentence pair may be negated as a whole by prefixing *[na](/glossary/?mode=exact&word=na)*:
+The entire gek-connected sentence pair may be negated as a whole by prefixing _[na](/glossary/?mode=exact&word=na)_:
 
 ##### Example 14.67.
 
@@ -1058,7 +1058,7 @@ The entire gek-connected sentence pair may be negated as a whole by prefixing *[
 
 :::
 
-Since a pair of sentences joined by geks is the equivalent of a bridi-tail, it may be followed by tail terms. The forethought equivalent of [Example 14.54](/chapter14/#example-1454 "Example 14.54.") is:
+Since a pair of sentences joined by geks is the equivalent of a bridi-tail, it may be followed by tail terms. The forethought equivalent of [Example 14.54](/chapter14/#example-1454 'Example 14.54.') is:
 
 ##### Example 14.68.
 
@@ -1071,7 +1071,7 @@ Since a pair of sentences joined by geks is the equivalent of a bridi-tail, it m
 
 :::
 
-Here is a pair of gek-connected observatives, a forethought equivalent of [Example 14.57](/chapter14/#example-1457 "Example 14.57."):
+Here is a pair of gek-connected observatives, a forethought equivalent of [Example 14.57](/chapter14/#example-1457 'Example 14.57.'):
 
 ##### Example 14.69.
 
@@ -1107,7 +1107,7 @@ So far we have seen sentences that differ in all components, and require bridi c
 
 I go to the market from the office and to the house from the school.
 
-The Lojban version of [Example 14.71](/chapter14/#example-1471 "Example 14.71.") requires two termsets joined by a logical connective. A “term” is either a sumti or a sumti preceded by a tense or modal tag such as *[pu](/glossary/?mode=exact&word=pu)* or *[bai](/glossary/?mode=exact&word=bai)*. Afterthought termsets are formed by linking terms together by inserting the cmavo *[ce'e](/glossary/?mode=exact&word=ce%27e)* (of selma'o CEhE) between each of them. Furthermore, the logical connective (which is a jek) must be prefixed by the cmavo *[pe'e](/glossary/?mode=exact&word=pe%27e)* (of selma'o PEhE). (We could refer to the combination of *[pe'e](/glossary/?mode=exact&word=pe%27e)* and a jek as a “pehejek”, I suppose.)
+The Lojban version of [Example 14.71](/chapter14/#example-1471 'Example 14.71.') requires two termsets joined by a logical connective. A “term” is either a sumti or a sumti preceded by a tense or modal tag such as _[pu](/glossary/?mode=exact&word=pu)_ or _[bai](/glossary/?mode=exact&word=bai)_. Afterthought termsets are formed by linking terms together by inserting the cmavo _[ce'e](/glossary/?mode=exact&word=ce%27e)_ (of selma'o CEhE) between each of them. Furthermore, the logical connective (which is a jek) must be prefixed by the cmavo _[pe'e](/glossary/?mode=exact&word=pe%27e)_ (of selma'o PEhE). (We could refer to the combination of _[pe'e](/glossary/?mode=exact&word=pe%27e)_ and a jek as a “pehejek”, I suppose.)
 
 ##### Example 14.72.
 
@@ -1161,7 +1161,7 @@ can be clearly understood by expansion to:
 
 :::
 
-So *le briju* is your origin but my destination, and thus falls in the x2 and x3 places of *[klama](/glossary/?mode=exact&word=klama)* simultaneously! This is legal because even though there is only one selbri, *[klama](/glossary/?mode=exact&word=klama)*, there are two distinct bridi expressed here. In addition, *[mi](/glossary/?mode=exact&word=mi)* in [Example 14.74](/chapter14/#example-1474 "Example 14.74.") is serving as a termset containing only one term. An analogous paradox applies to compound bridi with tail-terms and unequal numbers of sumti within the connected bridi-tails:
+So _le briju_ is your origin but my destination, and thus falls in the x2 and x3 places of _[klama](/glossary/?mode=exact&word=klama)_ simultaneously! This is legal because even though there is only one selbri, _[klama](/glossary/?mode=exact&word=klama)_, there are two distinct bridi expressed here. In addition, _[mi](/glossary/?mode=exact&word=mi)_ in [Example 14.74](/chapter14/#example-1474 'Example 14.74.') is serving as a termset containing only one term. An analogous paradox applies to compound bridi with tail-terms and unequal numbers of sumti within the connected bridi-tails:
 
 ##### Example 14.76.
 
@@ -1174,9 +1174,9 @@ So *le briju* is your origin but my destination, and thus falls in the x2 and x3
 
 :::
 
-means that I go to the market from the office, and I walk to the office; *le briju* is the x3 place of *[klama](/glossary/?mode=exact&word=klama)* and the x2 place of *[dzukla](/glossary/?mode=exact&word=dzukla)*.
+means that I go to the market from the office, and I walk to the office; _le briju_ is the x3 place of _[klama](/glossary/?mode=exact&word=klama)_ and the x2 place of _[dzukla](/glossary/?mode=exact&word=dzukla)_.
 
-Forethought termsets also exist, and use *[nu'i](/glossary/?mode=exact&word=nu%27i)* of selma'o NUhI to signal the beginning and *[nu'u](/glossary/?mode=exact&word=nu%27u)* of selma'o NUhU (an elidable terminator) to signal the end. Nothing is inserted between the individual terms: they simply sit side-by-side. To make a logical connection in a forethought termset, use a gek, with the gek just after the *[nu'i](/glossary/?mode=exact&word=nu%27i)*, and an extra *[nu'u](/glossary/?mode=exact&word=nu%27u)* just before the gik:
+Forethought termsets also exist, and use _[nu'i](/glossary/?mode=exact&word=nu%27i)_ of selma'o NUhI to signal the beginning and _[nu'u](/glossary/?mode=exact&word=nu%27u)_ of selma'o NUhU (an elidable terminator) to signal the end. Nothing is inserted between the individual terms: they simply sit side-by-side. To make a logical connection in a forethought termset, use a gek, with the gek just after the _[nu'i](/glossary/?mode=exact&word=nu%27i)_, and an extra _[nu'u](/glossary/?mode=exact&word=nu%27u)_ just before the gik:
 
 ##### Example 14.77.
 
@@ -1189,13 +1189,13 @@ Forethought termsets also exist, and use *[nu'i](/glossary/?mode=exact&word=nu%2
 
 :::
 
-Note that even though two termsets are being connected, only one *[nu'i](/glossary/?mode=exact&word=nu%27i)* is used.
+Note that even though two termsets are being connected, only one _[nu'i](/glossary/?mode=exact&word=nu%27i)_ is used.
 
-The grammatical uses of termsets that do not contain logical connectives are explained in [Section 9.8](/chapter09/#98-other-modal-connections "9.8. Other modal connections"), [Section 10.25](/chapter10/#1025-explicit-magnitudes "10.25. Explicit magnitudes"), and [Section 16.7](/chapter16/#167-grouping-of-quantifiers "16.7. Grouping of quantifiers").
+The grammatical uses of termsets that do not contain logical connectives are explained in [Section 9.8](/chapter09/#98-other-modal-connections '9.8. Other modal connections'), [Section 10.25](/chapter10/#1025-explicit-magnitudes '10.25. Explicit magnitudes'), and [Section 16.7](/chapter16/#167-grouping-of-quantifiers '16.7. Grouping of quantifiers').
 
 ## 14.12. Logical connection within tanru
 
-As noted at the beginning of [Section 14.9](/chapter14/#149-compound-bridi "14.9. Compound bridi"), there is no logical connective in Lojban that joins selbri and nothing but selbri. However, it is possible to have logical connectives within a selbri, forming a kind of tanru that involves a logical connection. Consider the simple tanru *blanu zdani*, blue house. Now anything that is a blue ball, in the most ordinary understanding of the phrase at least, is both blue and a ball. And indeed, instead of *blanu bolci*, Lojbanists can say *blanu je bolci*, using a jek connective within the tanru. (We saw jeks used in [Section 14.11](/chapter14/#1411-termset-logical-connection "14.11. Termset logical connection") also, but there they were always prefixed by *[pe'e](/glossary/?mode=exact&word=pe%27e)*; in this section they are used alone.) Here is a pair of examples:
+As noted at the beginning of [Section 14.9](/chapter14/#149-compound-bridi '14.9. Compound bridi'), there is no logical connective in Lojban that joins selbri and nothing but selbri. However, it is possible to have logical connectives within a selbri, forming a kind of tanru that involves a logical connection. Consider the simple tanru _blanu zdani_, blue house. Now anything that is a blue ball, in the most ordinary understanding of the phrase at least, is both blue and a ball. And indeed, instead of _blanu bolci_, Lojbanists can say _blanu je bolci_, using a jek connective within the tanru. (We saw jeks used in [Section 14.11](/chapter14/#1411-termset-logical-connection '14.11. Termset logical connection') also, but there they were always prefixed by _[pe'e](/glossary/?mode=exact&word=pe%27e)_; in this section they are used alone.) Here is a pair of examples:
 
 ##### Example 14.78.
 
@@ -1219,15 +1219,15 @@ As noted at the beginning of [Section 14.9](/chapter14/#149-compound-bridi "14.9
 
 :::
 
-But of course [Example 14.78](/chapter14/#example-1478 "Example 14.78.") and [Example 14.79](/chapter14/#example-1479 "Example 14.79.") are not necessarily equivalent in meaning! It is the most elementary point about Lojban tanru that [Example 14.78](/chapter14/#example-1478 "Example 14.78.") might just as well mean
+But of course [Example 14.78](/chapter14/#example-1478 'Example 14.78.') and [Example 14.79](/chapter14/#example-1479 'Example 14.79.') are not necessarily equivalent in meaning! It is the most elementary point about Lojban tanru that [Example 14.78](/chapter14/#example-1478 'Example 14.78.') might just as well mean
 
 ##### Example 14.80.
 
 This is a house for blue inhabitants.
 
-and [Example 14.79](/chapter14/#example-1479 "Example 14.79.") certainly is not equivalent in meaning to [Example 14.80](/chapter14/#example-1480 "Example 14.80.").
+and [Example 14.79](/chapter14/#example-1479 'Example 14.79.') certainly is not equivalent in meaning to [Example 14.80](/chapter14/#example-1480 'Example 14.80.').
 
-A full explanation of logical connection within tanru belongs rather to a discussion of selbri structure than to logical connectives in general. Why? Because although [Example 14.79](/chapter14/#example-1479 "Example 14.79.") happens to mean the same as
+A full explanation of logical connection within tanru belongs rather to a discussion of selbri structure than to logical connectives in general. Why? Because although [Example 14.79](/chapter14/#example-1479 'Example 14.79.') happens to mean the same as
 
 ##### Example 14.81.
 
@@ -1267,7 +1267,7 @@ would be true, because tanru grouping with a jek has higher precedence than unma
 
 is probably false, because the blueness is associated with the house, not with Alice, even leaving aside the question of what it means to say “Alice is a blue person”. (Perhaps she belongs to the Blue team, or is wearing blue clothes.) The semantic ambiguity of tanru make such logical manipulations impossible.
 
-It suffices to note here, then, a few purely grammatical points about tanru logical connection. *[bo](/glossary/?mode=exact&word=bo)* may be appended to jeks as to eks, with the same rules:
+It suffices to note here, then, a few purely grammatical points about tanru logical connection. _[bo](/glossary/?mode=exact&word=bo)_ may be appended to jeks as to eks, with the same rules:
 
 ##### Example 14.85.
 
@@ -1280,7 +1280,7 @@ It suffices to note here, then, a few purely grammatical points about tanru logi
 
 :::
 
-The components of tanru may be grouped with *[ke](/glossary/?mode=exact&word=ke)* both before and after a logical connective:
+The components of tanru may be grouped with _[ke](/glossary/?mode=exact&word=ke)_ both before and after a logical connective:
 
 ##### Example 14.86.
 
@@ -1293,7 +1293,7 @@ The components of tanru may be grouped with *[ke](/glossary/?mode=exact&word=ke)
 
 :::
 
-where the first *[ke'e](/glossary/?mode=exact&word=ke%27e)* pair may be omitted altogether by the rule of left-grouping, but is optionally permitted. In any case, the last instance of *[ke'e](/glossary/?mode=exact&word=ke%27e)* may be elided.
+where the first _[ke'e](/glossary/?mode=exact&word=ke%27e)_ pair may be omitted altogether by the rule of left-grouping, but is optionally permitted. In any case, the last instance of _[ke'e](/glossary/?mode=exact&word=ke%27e)_ may be elided.
 
 The syntax of jeks is:
 
@@ -1329,7 +1329,7 @@ Note that giks are used with guheks in exactly the same way they are used with g
 
 :::
 
-is the forethought version of [Example 14.83](/chapter14/#example-1483 "Example 14.83.").
+is the forethought version of [Example 14.83](/chapter14/#example-1483 'Example 14.83.').
 
 A word of caution about the use of logically connected tanru within descriptions. English-based intuition can lead the speaker astray. In correctly reducing
 
@@ -1370,13 +1370,13 @@ there is a great temptation to reduce further to:
 
 :::
 
-But [Example 14.91](/chapter14/#example-1491 "Example 14.91.") means that you see one thing which is both a man and a woman simultaneously! A *nanmu je ninmu* is a manwoman, a presumably non-existent creature who is both a *[nanmu](/glossary/?mode=exact&word=nanmu)* and a *[ninmu](/glossary/?mode=exact&word=ninmu)*.
+But [Example 14.91](/chapter14/#example-1491 'Example 14.91.') means that you see one thing which is both a man and a woman simultaneously! A _nanmu je ninmu_ is a manwoman, a presumably non-existent creature who is both a _[nanmu](/glossary/?mode=exact&word=nanmu)_ and a _[ninmu](/glossary/?mode=exact&word=ninmu)_.
 
 ## 14.13. Truth questions and connective questions
 
 So far we have addressed only sentences which are statements. Lojban, like all human languages, needs also to deal with sentences which are questions. There are many ways of asking questions in Lojban, but some of these (like questions about quantity, tense, and emotion) are discussed in other chapters.
 
-The simplest kind of question is of the type “Is it true that ...” where some statement follows. This type is called a “truth question”, and can be represented in English by [Example 14.92](/chapter14/#example-1492 "Example 14.92."):
+The simplest kind of question is of the type “Is it true that ...” where some statement follows. This type is called a “truth question”, and can be represented in English by [Example 14.92](/chapter14/#example-1492 'Example 14.92.'):
 
 ##### Example 14.92.
 
@@ -1384,7 +1384,7 @@ Is it true that Fido is a dog?
 
 Is Fido a dog?
 
-Note the two formulations. English truth questions can always be formed by prefixing “Is is true that” to the beginning of a statement; there is also usually a more idiomatic way involving putting the verb before its subject. “Is Fido a dog?” is the truth question corresponding to “Fido is a dog”. In Lojban, the equivalent mechanism is to prefix the cmavo *[xu](/glossary/?mode=exact&word=xu)* (of selma'o UI) to the statement:
+Note the two formulations. English truth questions can always be formed by prefixing “Is is true that” to the beginning of a statement; there is also usually a more idiomatic way involving putting the verb before its subject. “Is Fido a dog?” is the truth question corresponding to “Fido is a dog”. In Lojban, the equivalent mechanism is to prefix the cmavo _[xu](/glossary/?mode=exact&word=xu)_ (of selma'o UI) to the statement:
 
 ##### Example 14.93.
 
@@ -1397,9 +1397,9 @@ Note the two formulations. English truth questions can always be formed by prefi
 
 :::
 
-[Example 14.92](/chapter14/#example-1492 "Example 14.92.") and [Example 14.93](/chapter14/#example-1493 "Example 14.93.") are equivalent in meaning.
+[Example 14.92](/chapter14/#example-1492 'Example 14.92.') and [Example 14.93](/chapter14/#example-1493 'Example 14.93.') are equivalent in meaning.
 
-A truth question can be answered “yes” or “no”, depending on the truth or falsity, respectively, of the underlying statement. The standard way of saying “yes” in Lojban is *[go'i](/glossary/?mode=exact&word=go%27i)* and of saying “no” is *[go'i](/glossary/?mode=exact&word=go%27i)*. (The reasons for this rule are explained in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").) In answer to [Example 14.93](/chapter14/#example-1493 "Example 14.93."), the possible answers are:
+A truth question can be answered “yes” or “no”, depending on the truth or falsity, respectively, of the underlying statement. The standard way of saying “yes” in Lojban is _[go'i](/glossary/?mode=exact&word=go%27i)_ and of saying “no” is _[go'i](/glossary/?mode=exact&word=go%27i)_. (The reasons for this rule are explained in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").) In answer to [Example 14.93](/chapter14/#example-1493 'Example 14.93.'), the possible answers are:
 
 ##### Example 14.94.
 
@@ -1421,13 +1421,13 @@ Some English questions seemingly have the same form as the truth questions so fa
 
 Is Fido a dog or a cat?
 
-Superficially, [Example 14.96](/chapter14/#example-1496 "Example 14.96.") seems like a truth question with the underlying statement:
+Superficially, [Example 14.96](/chapter14/#example-1496 'Example 14.96.') seems like a truth question with the underlying statement:
 
 ##### Example 14.97.
 
 Fido is a dog or a cat.
 
-By translating [Example 14.97](/chapter14/#example-1497 "Example 14.97.") into Lojban and prefixing *[xu](/glossary/?mode=exact&word=xu)* to signal a truth question, we get:
+By translating [Example 14.97](/chapter14/#example-1497 'Example 14.97.') into Lojban and prefixing _[xu](/glossary/?mode=exact&word=xu)_ to signal a truth question, we get:
 
 ##### Example 14.98.
 
@@ -1440,9 +1440,9 @@ By translating [Example 14.97](/chapter14/#example-1497 "Example 14.97.") into L
 
 :::
 
-Given that Fido really is either a dog or a cat, the appropriate answer would be *[go'i](/glossary/?mode=exact&word=go%27i)*; if Fido were a fish, the appropriate answer would be *[go'i](/glossary/?mode=exact&word=go%27i)*.
+Given that Fido really is either a dog or a cat, the appropriate answer would be _[go'i](/glossary/?mode=exact&word=go%27i)_; if Fido were a fish, the appropriate answer would be _[go'i](/glossary/?mode=exact&word=go%27i)_.
 
-But that is not what an English-speaker who utters [Example 14.96](/chapter14/#example-1496 "Example 14.96.") is asking! The true significance of [Example 14.96](/chapter14/#example-1496 "Example 14.96.") is that the speaker desires to know the truth value of either of the two underlying bridi (it is presupposed that only one is true).
+But that is not what an English-speaker who utters [Example 14.96](/chapter14/#example-1496 'Example 14.96.') is asking! The true significance of [Example 14.96](/chapter14/#example-1496 'Example 14.96.') is that the speaker desires to know the truth value of either of the two underlying bridi (it is presupposed that only one is true).
 
 Lojban has an elegant mechanism for rendering this kind of question which is very unlike that used in English. Instead of asking about the truth value of the connected bridi, Lojban users ask about the truth function which connects them. This is done by using a special question cmavo: there is one of these for each of the logical connective selma'o, as shown by the following table:
 
@@ -1454,9 +1454,9 @@ Lojban has an elegant mechanism for rendering this kind of question which is ver
 | je'i | JA   | tanru connective question             |
 | ji   | A    | sumti connective question             |
 
-(This list unfortunately departs from the pretty regularity of the other cmavo for logical connection. The two-syllable selma'o, GIhA and GUhA, make use of the cmavo ending in “-i” which is not used for a truth function, but *[gi](/glossary/?mode=exact&word=gi)* and *[i](/glossary/?mode=exact&word=i)* were not available, and different cmavo had to be chosen. This table must simply be memorized, like most other non-connective cmavo assignments.)
+(This list unfortunately departs from the pretty regularity of the other cmavo for logical connection. The two-syllable selma'o, GIhA and GUhA, make use of the cmavo ending in “-i” which is not used for a truth function, but _[gi](/glossary/?mode=exact&word=gi)_ and _[i](/glossary/?mode=exact&word=i)_ were not available, and different cmavo had to be chosen. This table must simply be memorized, like most other non-connective cmavo assignments.)
 
-One correct translation of [Example 14.96](/chapter14/#example-1496 "Example 14.96.") employs a question gihek:
+One correct translation of [Example 14.96](/chapter14/#example-1496 'Example 14.96.') employs a question gihek:
 
 ##### Example 14.99.
 
@@ -1496,11 +1496,11 @@ gi'onai
 
 Alice is a dog or is a cat but not both (I'm not saying which).
 
-[Example 14.103](/chapter14/#example-14103 "Example 14.103.") is correct but uncooperative.
+[Example 14.103](/chapter14/#example-14103 'Example 14.103.') is correct but uncooperative.
 
 As usual, Lojban questions are answered by filling in the blank left by the question. Here the blank is a logical connective, and therefore it is grammatical in Lojban to utter a bare logical connective without anything for it to connect.
 
-The answer *[gi'e](/glossary/?mode=exact&word=gi%27e)*, meaning that Alice is a dog and is a cat, is impossible in the real world, but for:
+The answer _[gi'e](/glossary/?mode=exact&word=gi%27e)_, meaning that Alice is a dog and is a cat, is impossible in the real world, but for:
 
 ##### Example 14.104.
 
@@ -1515,9 +1515,9 @@ The answer *[gi'e](/glossary/?mode=exact&word=gi%27e)*, meaning that Alice is a 
 
 Do you want coffee or tea?
 
-the answer *[e](/glossary/?mode=exact&word=e)*, meaning that I want both, is perfectly plausible, if not necessarily polite.
+the answer _[e](/glossary/?mode=exact&word=e)_, meaning that I want both, is perfectly plausible, if not necessarily polite.
 
-The forethought questions *[ge'i](/glossary/?mode=exact&word=ge%27i)* and *[gu'i](/glossary/?mode=exact&word=gu%27i)* are used like the others, but ambiguity forbids the use of isolated forethought connectives as answers – they sound like the start of forethought-connected bridi. So although [Example 14.105](/chapter14/#example-14105 "Example 14.105.") is the forethought version of [Example 14.104](/chapter14/#example-14104 "Example 14.104."):
+The forethought questions _[ge'i](/glossary/?mode=exact&word=ge%27i)_ and _[gu'i](/glossary/?mode=exact&word=gu%27i)_ are used like the others, but ambiguity forbids the use of isolated forethought connectives as answers – they sound like the start of forethought-connected bridi. So although [Example 14.105](/chapter14/#example-14105 'Example 14.105.') is the forethought version of [Example 14.104](/chapter14/#example-14104 'Example 14.104.'):
 
 ##### Example 14.105.
 
@@ -1536,7 +1536,7 @@ There are natural languages, notably Chinese, which employ the Lojbanic form of 
 
 ##### Example 14.106.
 
-*ni3 zou3 hai2shi pao3*  
+_ni3 zou3 hai2shi pao3_  
 You walk \[or?\] run?
 
 means “Do you walk or run?”, and is exactly parallel to the Lojban:
@@ -1554,7 +1554,7 @@ means “Do you walk or run?”, and is exactly parallel to the Lojban:
 
 However, Chinese does not use logical connectives in the reply to such a question, so the resemblance, though striking, is superficial.
 
-Truth questions may be used in bridi connection. This form of sentence is perfectly legitimate, and can be interpreted by using the convention that a truth question is true if the answer is “yes” and false if the answer is *[no](/glossary/?mode=exact&word=no)*. Analogously, an imperative sentence (involving the special pro-sumti *[ko](/glossary/?mode=exact&word=ko)*, which means “you” but marks the sentence as a command) is true if the command is obeyed, and false otherwise. A request of Abraham Lincoln's may be translated thus:
+Truth questions may be used in bridi connection. This form of sentence is perfectly legitimate, and can be interpreted by using the convention that a truth question is true if the answer is “yes” and false if the answer is _[no](/glossary/?mode=exact&word=no)_. Analogously, an imperative sentence (involving the special pro-sumti _[ko](/glossary/?mode=exact&word=ko)_, which means “you” but marks the sentence as a command) is true if the command is obeyed, and false otherwise. A request of Abraham Lincoln's may be translated thus:
 
 ##### Example 14.108.
 
@@ -1569,11 +1569,11 @@ Truth questions may be used in bridi connection. This form of sentence is perfec
 
 If this is coffee, bring me tea; but if this is tea, bring me coffee.
 
-In logical terms, however, “but” is the same as “and”; the difference is that the sentence after a “but” is felt to be in tension or opposition to the sentence before it. Lojban represents this distinction by adding the discursive cmavo *[ku'i](/glossary/?mode=exact&word=ku%27i)* (of selma'o UI), which is explained in [Section 13.12](/chapter13/#1312-discursives "13.12. Discursives"), to the logical *[je](/glossary/?mode=exact&word=je)*.
+In logical terms, however, “but” is the same as “and”; the difference is that the sentence after a “but” is felt to be in tension or opposition to the sentence before it. Lojban represents this distinction by adding the discursive cmavo _[ku'i](/glossary/?mode=exact&word=ku%27i)_ (of selma'o UI), which is explained in [Section 13.12](/chapter13/#1312-discursives '13.12. Discursives'), to the logical _[je](/glossary/?mode=exact&word=je)_.
 
 ## 14.14. Non-logical connectives
 
-Way back in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables "14.1. Logical connection and truth tables"), the point was made that not every use of English “and”, “if ... then”, and so on represents a Lojban logical connective. In particular, consider the “and” of:
+Way back in [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables '14.1. Logical connection and truth tables'), the point was made that not every use of English “and”, “if ... then”, and so on represents a Lojban logical connective. In particular, consider the “and” of:
 
 ##### Example 14.109.
 
@@ -1585,7 +1585,7 @@ Given the nature of pianos, this probably means that John carried one end and Al
 
 John carried the piano, and Alice carried the piano.
 
-which would mean that each of them carried the piano by himself/herself. Lojban deals with this particular linguistic phenomenon as a “mass”. John and Alice are joined together into a mass, John-and-Alice, and it is this mass which carried the piano, not either of them separately. The cmavo *[joi](/glossary/?mode=exact&word=joi)* (of selma'o JOI) is used to join two or more components into a mass:
+which would mean that each of them carried the piano by himself/herself. Lojban deals with this particular linguistic phenomenon as a “mass”. John and Alice are joined together into a mass, John-and-Alice, and it is this mass which carried the piano, not either of them separately. The cmavo _[joi](/glossary/?mode=exact&word=joi)_ (of selma'o JOI) is used to join two or more components into a mass:
 
 ##### Example 14.111.
 
@@ -1598,9 +1598,9 @@ which would mean that each of them carried the piano by himself/herself. Lojban 
 
 :::
 
-[Example 14.111](/chapter14/#example-14111 "Example 14.111.") covers the case mentioned, where John and Alice divide the labor; it also could mean that John did all the hauling and Alice did the supervising. This possibility arises because the properties of a mass are the properties of its components, which can lead to apparent contradictions: if John is small and Alice is large, then John-and-Alice is both small and large. Masses are also discussed in [Section 6.3](/chapter06/#63-individuals-and-masses "6.3. Individuals and masses").
+[Example 14.111](/chapter14/#example-14111 'Example 14.111.') covers the case mentioned, where John and Alice divide the labor; it also could mean that John did all the hauling and Alice did the supervising. This possibility arises because the properties of a mass are the properties of its components, which can lead to apparent contradictions: if John is small and Alice is large, then John-and-Alice is both small and large. Masses are also discussed in [Section 6.3](/chapter06/#63-individuals-and-masses '6.3. Individuals and masses').
 
-Grammatically, *[joi](/glossary/?mode=exact&word=joi)* can appear between two sumti (like an ek) or between two tanru components (like a jek). This flexibility must be paid for in the form of occasional terminators that cannot be elided:
+Grammatically, _[joi](/glossary/?mode=exact&word=joi)_ can appear between two sumti (like an ek) or between two tanru components (like a jek). This flexibility must be paid for in the form of occasional terminators that cannot be elided:
 
 ##### Example 14.112.
 
@@ -1613,11 +1613,11 @@ Grammatically, *[joi](/glossary/?mode=exact&word=joi)* can appear between two su
 
 :::
 
-The cmavo *[ku](/glossary/?mode=exact&word=ku)* is the elidable terminator for *[le](/glossary/?mode=exact&word=le)*, which can almost always be elided, but not in this case. If the first *[ku](/glossary/?mode=exact&word=ku)* were elided here, Lojban's parsing rules would see *le nanmu joi* and assume that another tanru component is to follow; since the second *[le](/glossary/?mode=exact&word=le)* cannot be part of a tanru, a parsing error results. No such problem can occur with logical connectives, because an ek signals a following sumti and a jek a following tanru component unambiguously.
+The cmavo _[ku](/glossary/?mode=exact&word=ku)_ is the elidable terminator for _[le](/glossary/?mode=exact&word=le)_, which can almost always be elided, but not in this case. If the first _[ku](/glossary/?mode=exact&word=ku)_ were elided here, Lojban's parsing rules would see _le nanmu joi_ and assume that another tanru component is to follow; since the second _[le](/glossary/?mode=exact&word=le)_ cannot be part of a tanru, a parsing error results. No such problem can occur with logical connectives, because an ek signals a following sumti and a jek a following tanru component unambiguously.
 
 Single or compound cmavo involving members of selma'o JOI are called joiks, by analogy with the names for logical connectives. It is not grammatical to use joiks to connect bridi-tails.
 
-In tanru, *[joi](/glossary/?mode=exact&word=joi)* has the connotation “mixed with”, as in the following example:
+In tanru, _[joi](/glossary/?mode=exact&word=joi)_ has the connotation “mixed with”, as in the following example:
 
 ##### Example 14.113.
 
@@ -1632,25 +1632,25 @@ In tanru, *[joi](/glossary/?mode=exact&word=joi)* has the connotation “mixed w
 
 This is a blue and red ball.
 
-Here the ball is neither wholly blue nor wholly red, but partly blue and partly red. Its blue/redness is a mass property. (Just how blue something has to be to count as “wholly blue” is an unsettled question, though. A *blanu zdani* may be so even though not every part of it is blue.)
+Here the ball is neither wholly blue nor wholly red, but partly blue and partly red. Its blue/redness is a mass property. (Just how blue something has to be to count as “wholly blue” is an unsettled question, though. A _blanu zdani_ may be so even though not every part of it is blue.)
 
 There are several other cmavo in selma'o JOI which can be used in the same grammatical constructions. Not all of them are well-defined as yet in all contexts. All have clear definitions as sumti connectives; those definitions are shown in the following table:
 
 |                                                 |                                             |
 | ----------------------------------------------- | ------------------------------------------- |
-| A *[joi](/glossary/?mode=exact&word=joi)* B     | the mass with components A and B            |
-| A *[ce](/glossary/?mode=exact&word=ce)* B       | the set with elements A and B               |
-| A *[ce'o](/glossary/?mode=exact&word=ce%27o)* B | the sequence with elements A and B in order |
-| A *[ce'o](/glossary/?mode=exact&word=ce%27o)* B | the sequence with elements B and A in order |
-| A *[jo'u](/glossary/?mode=exact&word=jo%27u)* B | A and B considered jointly                  |
-| A *[fa'u](/glossary/?mode=exact&word=fa%27u)* B | A and B respectively                        |
-| A *[fa'u](/glossary/?mode=exact&word=fa%27u)* B | B and A respectively                        |
-| A *[jo'e](/glossary/?mode=exact&word=jo%27e)* B | the union of sets A and B                   |
-| A *[ku'a](/glossary/?mode=exact&word=ku%27a)* B | the intersection of sets A and B            |
-| A *[pi'u](/glossary/?mode=exact&word=pi%27u)* B | the cross product of sets A and B           |
-| A *[pi'u](/glossary/?mode=exact&word=pi%27u)* B | the cross product of sets B and A           |
+| A _[joi](/glossary/?mode=exact&word=joi)_ B     | the mass with components A and B            |
+| A _[ce](/glossary/?mode=exact&word=ce)_ B       | the set with elements A and B               |
+| A _[ce'o](/glossary/?mode=exact&word=ce%27o)_ B | the sequence with elements A and B in order |
+| A _[ce'o](/glossary/?mode=exact&word=ce%27o)_ B | the sequence with elements B and A in order |
+| A _[jo'u](/glossary/?mode=exact&word=jo%27u)_ B | A and B considered jointly                  |
+| A _[fa'u](/glossary/?mode=exact&word=fa%27u)_ B | A and B respectively                        |
+| A _[fa'u](/glossary/?mode=exact&word=fa%27u)_ B | B and A respectively                        |
+| A _[jo'e](/glossary/?mode=exact&word=jo%27e)_ B | the union of sets A and B                   |
+| A _[ku'a](/glossary/?mode=exact&word=ku%27a)_ B | the intersection of sets A and B            |
+| A _[pi'u](/glossary/?mode=exact&word=pi%27u)_ B | the cross product of sets A and B           |
+| A _[pi'u](/glossary/?mode=exact&word=pi%27u)_ B | the cross product of sets B and A           |
 
-The cmavo *[se](/glossary/?mode=exact&word=se)* is grammatical before any JOI cmavo, but only useful with those that have inherent order. Here are some examples of joiks:
+The cmavo _[se](/glossary/?mode=exact&word=se)_ is grammatical before any JOI cmavo, but only useful with those that have inherent order. Here are some examples of joiks:
 
 ##### Example 14.114.
 
@@ -1665,9 +1665,9 @@ The cmavo *[se](/glossary/?mode=exact&word=se)* is grammatical before any JOI cm
 
 I choose Alice from among Frank, Alice, and James.
 
-The x3 place of *[cuxna](/glossary/?mode=exact&word=cuxna)* is a set from which the choice is being made. A set is an abstract object which is determined by specifying its members. Unlike those of a mass, the properties of a set are unrelated to its members' properties: the set of all rats is large (since many rats exist), but the rats themselves are small. This chapter does not attempt to explain set theory (the mathematical study of sets) in detail: explaining propositional logic is quite enough for one chapter!
+The x3 place of _[cuxna](/glossary/?mode=exact&word=cuxna)_ is a set from which the choice is being made. A set is an abstract object which is determined by specifying its members. Unlike those of a mass, the properties of a set are unrelated to its members' properties: the set of all rats is large (since many rats exist), but the rats themselves are small. This chapter does not attempt to explain set theory (the mathematical study of sets) in detail: explaining propositional logic is quite enough for one chapter!
 
-In [Example 14.114](/chapter14/#example-14114 "Example 14.114.") we specify that set by listing the members with *[ce](/glossary/?mode=exact&word=ce)* joining them.
+In [Example 14.114](/chapter14/#example-14114 'Example 14.114.') we specify that set by listing the members with _[ce](/glossary/?mode=exact&word=ce)_ joining them.
 
 ##### Example 14.115.
 
@@ -1682,9 +1682,9 @@ In [Example 14.114](/chapter14/#example-14114 "Example 14.114.") we specify that
 
 This is a list of you, me, and John.
 
-The x2 place of *[liste](/glossary/?mode=exact&word=liste)* is a sequence of the things which are mentioned in the list. (It is worth pointing out that *lo liste* means a physical object such as a grocery list: a purely abstract list is *lo porsi*, a sequence.) Here the three sumti connected by *[ce'o](/glossary/?mode=exact&word=ce%27o)* are in a definite order, not just lumped together in a set or a mass.
+The x2 place of _[liste](/glossary/?mode=exact&word=liste)_ is a sequence of the things which are mentioned in the list. (It is worth pointing out that _lo liste_ means a physical object such as a grocery list: a purely abstract list is _lo porsi_, a sequence.) Here the three sumti connected by _[ce'o](/glossary/?mode=exact&word=ce%27o)_ are in a definite order, not just lumped together in a set or a mass.
 
-So *[joi](/glossary/?mode=exact&word=joi)*, *[ce](/glossary/?mode=exact&word=ce)*, and *[ce'o](/glossary/?mode=exact&word=ce%27o)* are parallel, in that the sumti connected are taken to be individuals, and the result is something else: a mass, a set, or a sequence respectively. The cmavo *[jo'u](/glossary/?mode=exact&word=jo%27u)* serves as a fourth element in this pattern: the sumti connected are individuals, and the result is still individuals – but inseparably so. The normal Lojban way of saying that James and George are brothers is:
+So _[joi](/glossary/?mode=exact&word=joi)_, _[ce](/glossary/?mode=exact&word=ce)_, and _[ce'o](/glossary/?mode=exact&word=ce%27o)_ are parallel, in that the sumti connected are taken to be individuals, and the result is something else: a mass, a set, or a sequence respectively. The cmavo _[jo'u](/glossary/?mode=exact&word=jo%27u)_ serves as a fourth element in this pattern: the sumti connected are individuals, and the result is still individuals – but inseparably so. The normal Lojban way of saying that James and George are brothers is:
 
 ##### Example 14.116.
 
@@ -1710,7 +1710,7 @@ possibly adding a discursive element meaning “and vice versa”. However, “J
 
 :::
 
-since that expands to two bridi and means that James is a brother and so is George, but not necessarily of each other. If the *[e](/glossary/?mode=exact&word=e)* is changed to *[jo'u](/glossary/?mode=exact&word=jo%27u)*, however, the meaning of [Example 14.116](/chapter14/#example-14116 "Example 14.116.") is preserved:
+since that expands to two bridi and means that James is a brother and so is George, but not necessarily of each other. If the _[e](/glossary/?mode=exact&word=e)_ is changed to _[jo'u](/glossary/?mode=exact&word=jo%27u)_, however, the meaning of [Example 14.116](/chapter14/#example-14116 'Example 14.116.') is preserved:
 
 ##### Example 14.118.
 
@@ -1723,7 +1723,7 @@ since that expands to two bridi and means that James is a brother and so is Geor
 
 :::
 
-The tanru *remei bruna* is not strictly necessary in this sentence, but is used to make clear that we are not saying that James and George are both brothers of some third person not specified. Alternatively, we could turn the tanru around: the x1 place of *[mei](/glossary/?mode=exact&word=mei)* is a mass with two components, leading to:
+The tanru _remei bruna_ is not strictly necessary in this sentence, but is used to make clear that we are not saying that James and George are both brothers of some third person not specified. Alternatively, we could turn the tanru around: the x1 place of _[mei](/glossary/?mode=exact&word=mei)_ is a mass with two components, leading to:
 
 ##### Example 14.119.
 
@@ -1736,9 +1736,9 @@ The tanru *remei bruna* is not strictly necessary in this sentence, but is used 
 
 :::
 
-where *[joi](/glossary/?mode=exact&word=joi)* is used to create the necessary mass.
+where _[joi](/glossary/?mode=exact&word=joi)_ is used to create the necessary mass.
 
-Likewise, *[fa'u](/glossary/?mode=exact&word=fa%27u)* can be used to put two individuals together where order matters. Typically, there will be another *[fa'u](/glossary/?mode=exact&word=fa%27u)* somewhere else in the same bridi:
+Likewise, _[fa'u](/glossary/?mode=exact&word=fa%27u)_ can be used to put two individuals together where order matters. Typically, there will be another _[fa'u](/glossary/?mode=exact&word=fa%27u)_ somewhere else in the same bridi:
 
 ##### Example 14.120.
 
@@ -1753,7 +1753,7 @@ Likewise, *[fa'u](/glossary/?mode=exact&word=fa%27u)* can be used to put two ind
 
 James and George love Mary and Martha, respectively.
 
-Here the information carried by the English adverb “respectively”, namely that James loves Mary and George loves Martha, is divided between the two occurrences of *[fa'u](/glossary/?mode=exact&word=fa%27u)*. If both uses of *[fa'u](/glossary/?mode=exact&word=fa%27u)* were to be changed to *[e](/glossary/?mode=exact&word=e)*, we would get:
+Here the information carried by the English adverb “respectively”, namely that James loves Mary and George loves Martha, is divided between the two occurrences of _[fa'u](/glossary/?mode=exact&word=fa%27u)_. If both uses of _[fa'u](/glossary/?mode=exact&word=fa%27u)_ were to be changed to _[e](/glossary/?mode=exact&word=e)_, we would get:
 
 ##### Example 14.121.
 
@@ -1779,7 +1779,7 @@ which can be transformed to four bridi:
 
 :::
 
-which represents quite a different state of affairs from [Example 14.120](/chapter14/#example-14120 "Example 14.120."). The meaning of [Example 14.120](/chapter14/#example-14120 "Example 14.120.") can also be conveyed by a termset:
+which represents quite a different state of affairs from [Example 14.120](/chapter14/#example-14120 'Example 14.120.'). The meaning of [Example 14.120](/chapter14/#example-14120 'Example 14.120.') can also be conveyed by a termset:
 
 ##### Example 14.123.
 
@@ -1809,7 +1809,7 @@ which conveys that James loves one sister and George the other, though we are no
 
 ## 14.15. More about non-logical connectives
 
-The final three JOI cmavo, *[jo'e](/glossary/?mode=exact&word=jo%27e)*, *[ku'a](/glossary/?mode=exact&word=ku%27a)*, and *[pi'u](/glossary/?mode=exact&word=pi%27u)*, are probably only useful when talking explicitly about sets. They represent three standard set operators usually called “union”, “intersection”, and “cross product” (also known as “Cartesian product”). The union of two sets is a set containing all the members that are in either set; the intersection of two sets is a set containing all the members that are in both sets. The cross product of two sets is the set of all possible ordered pairs, where each ordered pair contains a single element from the first set followed by a single element from the second. This may seem very abstract; hopefully, the following examples will help:
+The final three JOI cmavo, _[jo'e](/glossary/?mode=exact&word=jo%27e)_, _[ku'a](/glossary/?mode=exact&word=ku%27a)_, and _[pi'u](/glossary/?mode=exact&word=pi%27u)_, are probably only useful when talking explicitly about sets. They represent three standard set operators usually called “union”, “intersection”, and “cross product” (also known as “Cartesian product”). The union of two sets is a set containing all the members that are in either set; the intersection of two sets is a set containing all the members that are in both sets. The cross product of two sets is the set of all possible ordered pairs, where each ordered pair contains a single element from the first set followed by a single element from the second. This may seem very abstract; hopefully, the following examples will help:
 
 ##### Example 14.125.
 
@@ -1833,7 +1833,7 @@ The final three JOI cmavo, *[jo'e](/glossary/?mode=exact&word=jo%27e)*, *[ku'a](
 
 :::
 
-There is a parallelism between logic and set theory that makes [Example 14.125](/chapter14/#example-14125 "Example 14.125.") and [Example 14.126](/chapter14/#example-14126 "Example 14.126.") equivalent respectively to:
+There is a parallelism between logic and set theory that makes [Example 14.125](/chapter14/#example-14125 'Example 14.125.') and [Example 14.126](/chapter14/#example-14126 'Example 14.126.') equivalent respectively to:
 
 ##### Example 14.127.
 
@@ -1859,7 +1859,7 @@ and
 
 :::
 
-The following example uses *se remei*, which is a set (not a mass) of two elements:
+The following example uses _se remei_, which is a set (not a mass) of two elements:
 
 ##### Example 14.129.
 
@@ -1872,9 +1872,9 @@ The following example uses *se remei*, which is a set (not a mass) of two elemen
 
 :::
 
-means that each of the pairs James/Mary, George/Mary, James/Martha, and George/Martha love each other. Therefore it is similar in meaning to [Example 14.121](/chapter14/#example-14121 "Example 14.121."); however, that example speaks only of the men loving the women, not vice versa.
+means that each of the pairs James/Mary, George/Mary, James/Martha, and George/Martha love each other. Therefore it is similar in meaning to [Example 14.121](/chapter14/#example-14121 'Example 14.121.'); however, that example speaks only of the men loving the women, not vice versa.
 
-Joiks may be combined with *[bo](/glossary/?mode=exact&word=bo)* or with *[ke](/glossary/?mode=exact&word=ke)* in the same way as eks and jeks; this allows grouping of non-logical connections between sumti and tanru units, in complete parallelism with logical connections:
+Joiks may be combined with _[bo](/glossary/?mode=exact&word=bo)_ or with _[ke](/glossary/?mode=exact&word=ke)_ in the same way as eks and jeks; this allows grouping of non-logical connections between sumti and tanru units, in complete parallelism with logical connections:
 
 ##### Example 14.130.
 
@@ -1889,9 +1889,9 @@ Joiks may be combined with *[bo](/glossary/?mode=exact&word=bo)* or with *[ke](/
 
 asserts that there is a set of two items each of which is a mass.
 
-Non-logical connection is permitted at the joint of a termset; this is useful for associating more than one sumti or tagged sumti with each side of the non-logical connection. The place structure of *[casnu](/glossary/?mode=exact&word=casnu)* is:
+Non-logical connection is permitted at the joint of a termset; this is useful for associating more than one sumti or tagged sumti with each side of the non-logical connection. The place structure of _[casnu](/glossary/?mode=exact&word=casnu)_ is:
 
-> *[casnu](/glossary/?mode=exact&word=casnu)* the mass x1 discusses/talks about x2
+> _[casnu](/glossary/?mode=exact&word=casnu)_ the mass x1 discusses/talks about x2
 
 so the x1 place must be occupied by a mass (for reasons not explained here); however, different components of the mass may discuss in different languages. To associate each participant with his or her language, we can say:
 
@@ -1906,7 +1906,7 @@ so the x1 place must be occupied by a mass (for reasons not explained here); how
 
 :::
 
-Like all non-logical connectives, the usage shown in [Example 14.131](/chapter14/#example-14131 "Example 14.131.") cannot be mechanically converted into a non-logical connective placed at another location in the bridi. The forethought equivalent of [Example 14.131](/chapter14/#example-14131 "Example 14.131.") is:
+Like all non-logical connectives, the usage shown in [Example 14.131](/chapter14/#example-14131 'Example 14.131.') cannot be mechanically converted into a non-logical connective placed at another location in the bridi. The forethought equivalent of [Example 14.131](/chapter14/#example-14131 'Example 14.131.') is:
 
 ##### Example 14.132.
 
@@ -1927,9 +1927,9 @@ Non-logical forethought termsets are also useful when the things to be non-logic
 
 John and Frank speak in Lojban and under George's compulsion, respectively.
 
-[Example 14.133](/chapter14/#example-14133 "Example 14.133.") associates speaking in Lojban with John, and speaking under George's compulsion with Frank. We do not know what language Frank uses, or whether John speaks under anyone's compulsion.
+[Example 14.133](/chapter14/#example-14133 'Example 14.133.') associates speaking in Lojban with John, and speaking under George's compulsion with Frank. We do not know what language Frank uses, or whether John speaks under anyone's compulsion.
 
-Joiks may be prefixed with *[i](/glossary/?mode=exact&word=i)* to produce ijoiks, which serve to non-logically connect sentences. The ijoik *[ce'o](/glossary/?mode=exact&word=ce%27o)* indicates that the event of the second bridi follows that of the first bridi in some way other than a time relationship (which is handled with a tense):
+Joiks may be prefixed with _[i](/glossary/?mode=exact&word=i)_ to produce ijoiks, which serve to non-logically connect sentences. The ijoik _[ce'o](/glossary/?mode=exact&word=ce%27o)_ indicates that the event of the second bridi follows that of the first bridi in some way other than a time relationship (which is handled with a tense):
 
 ##### Example 14.134.
 
@@ -1944,11 +1944,11 @@ Joiks may be prefixed with *[i](/glossary/?mode=exact&word=i)* to produce ijoiks
 
 List of things to do: Figure taxes. Wash car. Walk dog.
 
-[Example 14.134](/chapter14/#example-14134 "Example 14.134.") represents a list of things to be done in priority order. The order is important, hence the need for a sequence connective, but does not necessarily represent a time order (the dog may end up getting walked first). Note the use of *[tu'e](/glossary/?mode=exact&word=tu%27e)* and *[tu'u](/glossary/?mode=exact&word=tu%27u)* as general brackets around the whole list. This is related to, but distinct from, their use in [Section 14.8](/chapter14/#148-grouping-of-afterthought-connectives "14.8. Grouping of afterthought connectives"), because there is no logical connective between the introductory phrase *mi ba gasnu la'edi'e* and the rest. The brackets effectively show how large an utterance the word *[di'e](/glossary/?mode=exact&word=di%27e)*, which means “the following utterance”, refers to.
+[Example 14.134](/chapter14/#example-14134 'Example 14.134.') represents a list of things to be done in priority order. The order is important, hence the need for a sequence connective, but does not necessarily represent a time order (the dog may end up getting walked first). Note the use of _[tu'e](/glossary/?mode=exact&word=tu%27e)_ and _[tu'u](/glossary/?mode=exact&word=tu%27u)_ as general brackets around the whole list. This is related to, but distinct from, their use in [Section 14.8](/chapter14/#148-grouping-of-afterthought-connectives '14.8. Grouping of afterthought connectives'), because there is no logical connective between the introductory phrase _mi ba gasnu la'edi'e_ and the rest. The brackets effectively show how large an utterance the word _[di'e](/glossary/?mode=exact&word=di%27e)_, which means “the following utterance”, refers to.
 
-Similarly, *[joi](/glossary/?mode=exact&word=joi)* is used to connect sentences that represent the components of a joint event such as a joint cause: the Lojban equivalent of “Fran hit her head and fell out of the boat, so that she drowned” would join the events “Fran hit her head” and “Fran fell out of the boat” with *[joi](/glossary/?mode=exact&word=joi)*.
+Similarly, _[joi](/glossary/?mode=exact&word=joi)_ is used to connect sentences that represent the components of a joint event such as a joint cause: the Lojban equivalent of “Fran hit her head and fell out of the boat, so that she drowned” would join the events “Fran hit her head” and “Fran fell out of the boat” with _[joi](/glossary/?mode=exact&word=joi)_.
 
-The following *[nai](/glossary/?mode=exact&word=nai)*, if present, does not negate either of the things to be connected, but instead specifies that some other connection (logical or non-logical) is applicable: it is a scalar negation:
+The following _[nai](/glossary/?mode=exact&word=nai)_, if present, does not negate either of the things to be connected, but instead specifies that some other connection (logical or non-logical) is applicable: it is a scalar negation:
 
 ##### Example 14.135.
 
@@ -1961,7 +1961,7 @@ The following *[nai](/glossary/?mode=exact&word=nai)*, if present, does not nega
 
 :::
 
-The result of *mi jo'u do* would be two individuals, not a mass, therefore *[jo'u](/glossary/?mode=exact&word=jo%27u)* is not applicable; *[joi](/glossary/?mode=exact&word=joi)* would be the correct connective.
+The result of _mi jo'u do_ would be two individuals, not a mass, therefore _[jo'u](/glossary/?mode=exact&word=jo%27u)_ is not applicable; _[joi](/glossary/?mode=exact&word=joi)_ would be the correct connective.
 
 There is no joik question cmavo as such; however, joiks and ijoiks may be uttered in isolation in response to a logical connective question, as in the following exchange:
 
@@ -1991,13 +1991,13 @@ Do you want coffee or tea?
 
 Both as a mass (i.e, mixed together).
 
-Ugh. (Or in Lojban: *[ro'o](/glossary/?mode=exact&word=ro%27o)*.)
+Ugh. (Or in Lojban: _[ro'o](/glossary/?mode=exact&word=ro%27o)_.)
 
 ## 14.16. Interval connectives and forethought non-logical connection
 
-In addition to the non-logical connectives of selma'o JOI explained in [Section 14.14](/chapter14/#1414-non-logical-connectives "14.14. Non-logical connectives") and [Section 14.15](/chapter14/#1415-more-about-non-logical-connectives "14.15. More about non-logical connectives"), there are three other connectives which can appear in joiks: *[bi'i](/glossary/?mode=exact&word=bi%27i)*, *[bi'o](/glossary/?mode=exact&word=bi%27o)*, and *[mi'i](/glossary/?mode=exact&word=mi%27i)*, all of selma'o BIhI. The first two cmavo are used to specify intervals: abstract objects defined by two endpoints. The cmavo *[bi'i](/glossary/?mode=exact&word=bi%27i)* is correct if the endpoints are independent of order, whereas *[bi'o](/glossary/?mode=exact&word=bi%27o)* or *[bi'o](/glossary/?mode=exact&word=bi%27o)* are used when order matters.
+In addition to the non-logical connectives of selma'o JOI explained in [Section 14.14](/chapter14/#1414-non-logical-connectives '14.14. Non-logical connectives') and [Section 14.15](/chapter14/#1415-more-about-non-logical-connectives '14.15. More about non-logical connectives'), there are three other connectives which can appear in joiks: _[bi'i](/glossary/?mode=exact&word=bi%27i)_, _[bi'o](/glossary/?mode=exact&word=bi%27o)_, and _[mi'i](/glossary/?mode=exact&word=mi%27i)_, all of selma'o BIhI. The first two cmavo are used to specify intervals: abstract objects defined by two endpoints. The cmavo _[bi'i](/glossary/?mode=exact&word=bi%27i)_ is correct if the endpoints are independent of order, whereas _[bi'o](/glossary/?mode=exact&word=bi%27o)_ or _[bi'o](/glossary/?mode=exact&word=bi%27o)_ are used when order matters.
 
-An example of *[bi'i](/glossary/?mode=exact&word=bi%27i)* in sumti connection:
+An example of _[bi'i](/glossary/?mode=exact&word=bi%27i)_ in sumti connection:
 
 ##### Example 14.138.
 
@@ -2012,7 +2012,7 @@ An example of *[bi'i](/glossary/?mode=exact&word=bi%27i)* in sumti connection:
 
 I am standing between Dresden and Frankfurt.
 
-In [Example 14.138](/chapter14/#example-14138 "Example 14.138."), it is all the same whether I am standing between Dresden and Frankfurt or between Frankfurt and Dresden, so *[bi'i](/glossary/?mode=exact&word=bi%27i)* is the appropriate interval connective. The sumti *la drezdn. bi'i la frankfurt.* falls into the x2 place of *[sanli](/glossary/?mode=exact&word=sanli)*, which is the surface I stand on; the interval specifies that surface by its limits. (Obviously, I am not standing on the whole of the interval; the x2 place of *[sanli](/glossary/?mode=exact&word=sanli)* specifies a surface which is typically larger in extent than just the size of the stander's feet.)
+In [Example 14.138](/chapter14/#example-14138 'Example 14.138.'), it is all the same whether I am standing between Dresden and Frankfurt or between Frankfurt and Dresden, so _[bi'i](/glossary/?mode=exact&word=bi%27i)_ is the appropriate interval connective. The sumti _la drezdn. bi'i la frankfurt._ falls into the x2 place of _[sanli](/glossary/?mode=exact&word=sanli)_, which is the surface I stand on; the interval specifies that surface by its limits. (Obviously, I am not standing on the whole of the interval; the x2 place of _[sanli](/glossary/?mode=exact&word=sanli)_ specifies a surface which is typically larger in extent than just the size of the stander's feet.)
 
 ##### Example 14.139.
 
@@ -2027,9 +2027,9 @@ In [Example 14.138](/chapter14/#example-14138 "Example 14.138."), it is all the 
 
 I walk from one o'clock to two o'clock.
 
-In [Example 14.139](/chapter14/#example-14139 "Example 14.139."), on the other hand, it is essential that *la pacac.* comes before *la recac.*; otherwise we have an 11-hour (or 23-hour) interval rather than a one-hour interval. In this use of an interval, the whole interval is probably intended, or at least most of it.
+In [Example 14.139](/chapter14/#example-14139 'Example 14.139.'), on the other hand, it is essential that _la pacac._ comes before _la recac._; otherwise we have an 11-hour (or 23-hour) interval rather than a one-hour interval. In this use of an interval, the whole interval is probably intended, or at least most of it.
 
-[Example 14.139](/chapter14/#example-14139 "Example 14.139.") is equivalent to:
+[Example 14.139](/chapter14/#example-14139 'Example 14.139.') is equivalent to:
 
 ##### Example 14.140.
 
@@ -2042,9 +2042,9 @@ In [Example 14.139](/chapter14/#example-14139 "Example 14.139."), on the other h
 
 :::
 
-English cannot readily express *[bi'o](/glossary/?mode=exact&word=bi%27o)*, but its meaning can be understood by reversing the two sumti.
+English cannot readily express _[bi'o](/glossary/?mode=exact&word=bi%27o)_, but its meaning can be understood by reversing the two sumti.
 
-The third cmavo of selma'o BIhI, namely *[mi'i](/glossary/?mode=exact&word=mi%27i)*, expresses an interval seen from a different viewpoint: not a pair of endpoints, but a center point and a distance. For example:
+The third cmavo of selma'o BIhI, namely _[mi'i](/glossary/?mode=exact&word=mi%27i)_, expresses an interval seen from a different viewpoint: not a pair of endpoints, but a center point and a distance. For example:
 
 ##### Example 14.141.
 
@@ -2061,7 +2061,7 @@ The bomb destroyed Washington and fifty miles around.
 
 Here we have an interval whose center is Washington and whose distance, or radius, is fifty miles.
 
-In [Example 14.138](/chapter14/#example-14138 "Example 14.138."), is it possible that I am standing in Dresden (or Frankfurt) itself? Yes. The connectives of selma'o BIhI are ambiguous about whether the endpoints themselves are included in or excluded from the interval. Two auxiliary cmavo *[ga'o](/glossary/?mode=exact&word=ga%27o)* and *[ke'i](/glossary/?mode=exact&word=ke%27i)* (of cmavo GAhO) are used to indicate the status of the endpoints: *[ga'o](/glossary/?mode=exact&word=ga%27o)* means that the endpoint is included, *[ke'i](/glossary/?mode=exact&word=ke%27i)* that it is excluded:
+In [Example 14.138](/chapter14/#example-14138 'Example 14.138.'), is it possible that I am standing in Dresden (or Frankfurt) itself? Yes. The connectives of selma'o BIhI are ambiguous about whether the endpoints themselves are included in or excluded from the interval. Two auxiliary cmavo _[ga'o](/glossary/?mode=exact&word=ga%27o)_ and _[ke'i](/glossary/?mode=exact&word=ke%27i)_ (of cmavo GAhO) are used to indicate the status of the endpoints: _[ga'o](/glossary/?mode=exact&word=ga%27o)_ means that the endpoint is included, _[ke'i](/glossary/?mode=exact&word=ke%27i)_ that it is excluded:
 
 ##### Example 14.142.
 
@@ -2117,11 +2117,11 @@ I am standing between Dresden and Frankfurt, exclusive of both.
 
 As these examples should make clear, the GAhO cmavo that applies to a given endpoint is the one that stands physically adjacent to it: the left-hand endpoint is referred to by the first GAhO, and the right-hand endpoint by the second GAhO. It is ungrammatical to have just one GAhO.
 
-(Etymologically, *[ga'o](/glossary/?mode=exact&word=ga%27o)* is derived from *[ganlo](/glossary/?mode=exact&word=ganlo)*, which means “closed”, and *[ke'i](/glossary/?mode=exact&word=ke%27i)* from *[kalri](/glossary/?mode=exact&word=kalri)*, which means “open”. In mathematics, inclusive intervals are referred to as closed intervals, and exclusive intervals as open ones.)
+(Etymologically, _[ga'o](/glossary/?mode=exact&word=ga%27o)_ is derived from _[ganlo](/glossary/?mode=exact&word=ganlo)_, which means “closed”, and _[ke'i](/glossary/?mode=exact&word=ke%27i)_ from _[kalri](/glossary/?mode=exact&word=kalri)_, which means “open”. In mathematics, inclusive intervals are referred to as closed intervals, and exclusive intervals as open ones.)
 
 BIhI joiks are grammatical anywhere that other joiks are, including in tanru connection and (as ijoiks) between sentences. No meanings have been found for these uses.
 
-Negated intervals, marked with a *-nai* following the BIhI cmavo, indicate an interval that includes everything but what is between the endpoints (with respect to some understood scale):
+Negated intervals, marked with a _-nai_ following the BIhI cmavo, indicate an interval that includes everything but what is between the endpoints (with respect to some understood scale):
 
 ##### Example 14.146.
 
@@ -2144,7 +2144,7 @@ The complete syntax of joiks is:
 >
 > - GAhO \[se\] BIhI \[nai\] GAhO
 
-Notice that the colloquial English translations of *[bi'i](/glossary/?mode=exact&word=bi%27i)* and *[bi'o](/glossary/?mode=exact&word=bi%27o)* have forethought form: “between ... and” for *[bi'i](/glossary/?mode=exact&word=bi%27i)*, and “from ... to” for *[bi'o](/glossary/?mode=exact&word=bi%27o)*. In Lojban too, non-logical connectives can be expressed in forethought. Rather than using a separate selma'o, the forethought logical connectives are constructed from the afterthought ones by suffixing *[gi](/glossary/?mode=exact&word=gi)*. Such a compound cmavo is not unnaturally called a “joigik”; the syntax of joigiks is any of:
+Notice that the colloquial English translations of _[bi'i](/glossary/?mode=exact&word=bi%27i)_ and _[bi'o](/glossary/?mode=exact&word=bi%27o)_ have forethought form: “between ... and” for _[bi'i](/glossary/?mode=exact&word=bi%27i)_, and “from ... to” for _[bi'o](/glossary/?mode=exact&word=bi%27o)_. In Lojban too, non-logical connectives can be expressed in forethought. Rather than using a separate selma'o, the forethought logical connectives are constructed from the afterthought ones by suffixing _[gi](/glossary/?mode=exact&word=gi)_. Such a compound cmavo is not unnaturally called a “joigik”; the syntax of joigiks is any of:
 
 > - \[se\] JOI \[nai\] GI
 >
@@ -2154,7 +2154,7 @@ Notice that the colloquial English translations of *[bi'i](/glossary/?mode=exact
 
 Joigiks may be used to non-logically connect bridi, sumti, and bridi-tails; and also in termsets.
 
-[Example 14.111](/chapter14/#example-14111 "Example 14.111.") in forethought becomes:
+[Example 14.111](/chapter14/#example-14111 'Example 14.111.') in forethought becomes:
 
 ##### Example 14.147.
 
@@ -2167,9 +2167,9 @@ Joigiks may be used to non-logically connect bridi, sumti, and bridi-tails; and 
 
 :::
 
-The first *[gi](/glossary/?mode=exact&word=gi)* is part of the joigik; the second *[gi](/glossary/?mode=exact&word=gi)* is the regular gik that separates the two things being connected in all forethought forms.
+The first _[gi](/glossary/?mode=exact&word=gi)_ is part of the joigik; the second _[gi](/glossary/?mode=exact&word=gi)_ is the regular gik that separates the two things being connected in all forethought forms.
 
-[Example 14.143](/chapter14/#example-14143 "Example 14.143.") can be expressed in forethought as:
+[Example 14.143](/chapter14/#example-14143 'Example 14.143.') can be expressed in forethought as:
 
 ##### Example 14.148.
 
@@ -2188,15 +2188,15 @@ In forethought, unfortunately, the GAhOs become physically separated from the en
 
 ## 14.17. Logical and non-logical connectives within mekso
 
-Lojban has a separate grammar embedded within the main grammar for representing mathematical expressions (or mekso in Lojban) such as “2 + 2”. Mathematical expressions are explained fully in [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban"). The basic components of mekso are operands, like “2”, and operators, like “+”. Both of these may be either logically or non-logically connected.
+Lojban has a separate grammar embedded within the main grammar for representing mathematical expressions (or mekso in Lojban) such as “2 + 2”. Mathematical expressions are explained fully in [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban'). The basic components of mekso are operands, like “2”, and operators, like “+”. Both of these may be either logically or non-logically connected.
 
-Operands are connected in afterthought with eks and in forethought with geks, just like sumti. Operators, on the other hand, are connected in afterthought with jeks and in forethought with guheks, just like tanru components. (However, jeks and joiks with *[bo](/glossary/?mode=exact&word=bo)* are not allowed for operators.) This parallelism is no accident.
+Operands are connected in afterthought with eks and in forethought with geks, just like sumti. Operators, on the other hand, are connected in afterthought with jeks and in forethought with guheks, just like tanru components. (However, jeks and joiks with _[bo](/glossary/?mode=exact&word=bo)_ are not allowed for operators.) This parallelism is no accident.
 
-In addition, eks with *[bo](/glossary/?mode=exact&word=bo)* and with *[ke'e](/glossary/?mode=exact&word=ke%27e)* are allowed for grouping logically connected operands, and *[ke'e](/glossary/?mode=exact&word=ke%27e)* is allowed for grouping logically connected operators, although there is no analogue of tanru among the operators.
+In addition, eks with _[bo](/glossary/?mode=exact&word=bo)_ and with _[ke'e](/glossary/?mode=exact&word=ke%27e)_ are allowed for grouping logically connected operands, and _[ke'e](/glossary/?mode=exact&word=ke%27e)_ is allowed for grouping logically connected operators, although there is no analogue of tanru among the operators.
 
-Only a few examples of each kind of mekso connection will be given. Despite the large number of rules required to support this feature, it is of relatively minor importance in either the mekso or the logical-connective scheme of things. These examples are drawn from [Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso "18.17. Logical and non-logical connectives within mekso"), and contain many mekso features not explained in this chapter.
+Only a few examples of each kind of mekso connection will be given. Despite the large number of rules required to support this feature, it is of relatively minor importance in either the mekso or the logical-connective scheme of things. These examples are drawn from [Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso '18.17. Logical and non-logical connectives within mekso'), and contain many mekso features not explained in this chapter.
 
-[Example 14.149](/chapter14/#example-14149 "Example 14.149.") exhibits afterthought logical connection between operands:
+[Example 14.149](/chapter14/#example-14149 'Example 14.149.') exhibits afterthought logical connection between operands:
 
 ##### Example 14.149.
 
@@ -2209,7 +2209,7 @@ Only a few examples of each kind of mekso connection will be given. Despite the 
 
 :::
 
-[Example 14.150](/chapter14/#example-14150 "Example 14.150.") is equivalent in meaning, but uses forethought connection:
+[Example 14.150](/chapter14/#example-14150 'Example 14.150.') is equivalent in meaning, but uses forethought connection:
 
 ##### Example 14.150.
 
@@ -2222,7 +2222,7 @@ Only a few examples of each kind of mekso connection will be given. Despite the 
 
 :::
 
-Note that the mekso in [Example 14.149](/chapter14/#example-14149 "Example 14.149.") and [Example 14.150](/chapter14/#example-14150 "Example 14.150.") are being used as quantifiers. Lojban requires that any mekso other than a simple number be enclosed in *[vei](/glossary/?mode=exact&word=vei)* and *[ve'o](/glossary/?mode=exact&word=ve%27o)* parentheses when used as a quantifier. The right parenthesis mark, *[ve'o](/glossary/?mode=exact&word=ve%27o)*, is an elidable terminator.
+Note that the mekso in [Example 14.149](/chapter14/#example-14149 'Example 14.149.') and [Example 14.150](/chapter14/#example-14150 'Example 14.150.') are being used as quantifiers. Lojban requires that any mekso other than a simple number be enclosed in _[vei](/glossary/?mode=exact&word=vei)_ and _[ve'o](/glossary/?mode=exact&word=ve%27o)_ parentheses when used as a quantifier. The right parenthesis mark, _[ve'o](/glossary/?mode=exact&word=ve%27o)_, is an elidable terminator.
 
 Simple examples of logical connection between operators are hard to come by. A contrived example is:
 
@@ -2239,7 +2239,7 @@ Simple examples of logical connection between operators are hard to come by. A c
 
 2 + 2 = 4 and 2 x 2 = 4.
 
-The forethought form of [Example 14.151](/chapter14/#example-14151 "Example 14.151.") is:
+The forethought form of [Example 14.151](/chapter14/#example-14151 'Example 14.151.') is:
 
 ##### Example 14.152.
 
@@ -2254,7 +2254,7 @@ The forethought form of [Example 14.151](/chapter14/#example-14151 "Example 14.1
 
 Both 2 + 2 = 4 and 2 x 2 = 4.
 
-Non-logical connection with joiks or joigiks is also permitted between operands and between operators. One use for this construct is to connect operands with *[bi'i](/glossary/?mode=exact&word=bi%27i)* to create mathematical intervals:
+Non-logical connection with joiks or joigiks is also permitted between operands and between operators. One use for this construct is to connect operands with _[bi'i](/glossary/?mode=exact&word=bi%27i)_ to create mathematical intervals:
 
 ##### Example 14.153.
 
@@ -2271,7 +2271,7 @@ $[0,1)$
 
 the numbers from zero to one, including zero but not including one
 
-You can also combine two operands with *[ce'o](/glossary/?mode=exact&word=0%2C1%29%24%0A%0Athe%20numbers%20from%20zero%20to%20one%2C%20including%20zero%20but%20not%20including%20one%0A%0AYou%20can%20also%20combine%20two%20operands%20with%20%2A%5Bce%27o)*, the sequence connective of selma'o JOI, to make a compound subscript:
+You can also combine two operands with _[ce'o](/glossary/?mode=exact&word=0%2C1%29%24%0A%0Athe%20numbers%20from%20zero%20to%20one%2C%20including%20zero%20but%20not%20including%20one%0A%0AYou%20can%20also%20combine%20two%20operands%20with%20%2A%5Bce%27o)_, the sequence connective of selma'o JOI, to make a compound subscript:
 
 ##### Example 14.154.
 
@@ -2286,11 +2286,11 @@ You can also combine two operands with *[ce'o](/glossary/?mode=exact&word=0%2C1%
 
 $x_{b,d}$
 
-Note that the *[boi](/glossary/?mode=exact&word=boi)* in [Example 14.154](/chapter14/#example-14154 "Example 14.154.") is not elidable, because the *[xi](/glossary/?mode=exact&word=xi)* subscript needs something to attach to.
+Note that the _[boi](/glossary/?mode=exact&word=boi)_ in [Example 14.154](/chapter14/#example-14154 'Example 14.154.') is not elidable, because the _[xi](/glossary/?mode=exact&word=xi)_ subscript needs something to attach to.
 
 ## 14.18. Tenses, modals, and logical connection
 
-The tense and modal systems of Lojban interact with the logical connective system. No one chapter can explain all of these simultaneously, so each chapter must present its own view of the area of interaction with emphasis on its own concepts and terminology. In the examples of this chapter, the many tenses of various selma'o as well as the modals of selma'o BAI are represented by the simple time cmavo *[pu](/glossary/?mode=exact&word=pu)*, *[ca](/glossary/?mode=exact&word=ca)*, and *[ba](/glossary/?mode=exact&word=ba)* (of selma'o PU) representing the past, the present, and the future respectively. Preceding a selbri, these cmavo state the time when the bridi was, is, or will be true (analogous to English verb tenses); preceding a sumti, they state that the event of the main bridi is before, simultaneous with, or after the event given by the sumti (which is generally a *le nu* abstraction; see [Section 11.2](/chapter11/#112-event-abstraction "11.2. Event abstraction")).
+The tense and modal systems of Lojban interact with the logical connective system. No one chapter can explain all of these simultaneously, so each chapter must present its own view of the area of interaction with emphasis on its own concepts and terminology. In the examples of this chapter, the many tenses of various selma'o as well as the modals of selma'o BAI are represented by the simple time cmavo _[pu](/glossary/?mode=exact&word=pu)_, _[ca](/glossary/?mode=exact&word=ca)_, and _[ba](/glossary/?mode=exact&word=ba)_ (of selma'o PU) representing the past, the present, and the future respectively. Preceding a selbri, these cmavo state the time when the bridi was, is, or will be true (analogous to English verb tenses); preceding a sumti, they state that the event of the main bridi is before, simultaneous with, or after the event given by the sumti (which is generally a _le nu_ abstraction; see [Section 11.2](/chapter11/#112-event-abstraction '11.2. Event abstraction')).
 
 The two types of interaction between tenses and logical connectives are logically connected tenses and tensed logical connections. The former are fairly simple. Jeks may be used between tense cmavo to specify two connected bridi that differ only in tense:
 
@@ -2322,7 +2322,7 @@ can be reduced to:
 
 Arthur was and will be king.
 
-[Example 14.155](/chapter14/#example-14155 "Example 14.155.") and [Example 14.156](/chapter14/#example-14156 "Example 14.156.") are equivalent in meaning; neither says anything about whether Arthur is king now.
+[Example 14.155](/chapter14/#example-14155 'Example 14.155.') and [Example 14.156](/chapter14/#example-14156 'Example 14.156.') are equivalent in meaning; neither says anything about whether Arthur is king now.
 
 Non-logical connection with joiks is also possible between tenses:
 
@@ -2349,7 +2349,7 @@ Tensed logical connections are both more complex and more important than logical
 
 I went to the market, and I bought food.
 
-The verbatim translation of [Example 14.158](/chapter14/#example-14158 "Example 14.158."), namely:
+The verbatim translation of [Example 14.158](/chapter14/#example-14158 'Example 14.158.'), namely:
 
 ##### Example 14.159.
 
@@ -2362,7 +2362,7 @@ The verbatim translation of [Example 14.158](/chapter14/#example-14158 "Example 
 
 :::
 
-fails to fully represent a feature of the English, namely that the buying came after the going. (It also fails to represent that the buying was a consequence of the going, which can be expressed by a modal that is discussed in [Chapter 9](/chapter09/ "Chapter 9. To Boston Via The Road Go I, With An Excursion Into The Land Of Modals").) However, the tense information – that the event of my going to the market preceded the event of my buying food – can be added to the logical connective as follows. The *[je](/glossary/?mode=exact&word=je)* is replaced by *[bo](/glossary/?mode=exact&word=bo)*, and the tense cmavo *[ba](/glossary/?mode=exact&word=ba)* is inserted between *[je](/glossary/?mode=exact&word=je)* and *[bo](/glossary/?mode=exact&word=bo)*:
+fails to fully represent a feature of the English, namely that the buying came after the going. (It also fails to represent that the buying was a consequence of the going, which can be expressed by a modal that is discussed in [Chapter 9](/chapter09/ 'Chapter 9. To Boston Via The Road Go I, With An Excursion Into The Land Of Modals').) However, the tense information – that the event of my going to the market preceded the event of my buying food – can be added to the logical connective as follows. The _[je](/glossary/?mode=exact&word=je)_ is replaced by _[bo](/glossary/?mode=exact&word=bo)_, and the tense cmavo _[ba](/glossary/?mode=exact&word=ba)_ is inserted between _[je](/glossary/?mode=exact&word=je)_ and _[bo](/glossary/?mode=exact&word=bo)_:
 
 ##### Example 14.160.
 
@@ -2375,11 +2375,11 @@ fails to fully represent a feature of the English, namely that the buying came a
 
 :::
 
-Here the *[pu](/glossary/?mode=exact&word=pu)* cmavo in the two bridi-tails express the time of both actions with respect to the speaker: in the past. The *[ba](/glossary/?mode=exact&word=ba)* relates the two items to one another: the second item is later than the first item. The grammar does not permit omitting the *[bo](/glossary/?mode=exact&word=bo)*; if it were omitted, the *[ba](/glossary/?mode=exact&word=ba)* and the second *[pu](/glossary/?mode=exact&word=pu)* would run together to form a compound tense *[bapu](/glossary/?mode=exact&word=bapu)* applying to the second bridi-tail only.
+Here the _[pu](/glossary/?mode=exact&word=pu)_ cmavo in the two bridi-tails express the time of both actions with respect to the speaker: in the past. The _[ba](/glossary/?mode=exact&word=ba)_ relates the two items to one another: the second item is later than the first item. The grammar does not permit omitting the _[bo](/glossary/?mode=exact&word=bo)_; if it were omitted, the _[ba](/glossary/?mode=exact&word=ba)_ and the second _[pu](/glossary/?mode=exact&word=pu)_ would run together to form a compound tense _[bapu](/glossary/?mode=exact&word=bapu)_ applying to the second bridi-tail only.
 
 Adding tense or modal information to a logical connective is permitted only in the following situations:
 
-Between an ek (or joik) and *[bo](/glossary/?mode=exact&word=bo)*, as in:
+Between an ek (or joik) and _[bo](/glossary/?mode=exact&word=bo)_, as in:
 
 ##### Example 14.161.
 
@@ -2394,7 +2394,7 @@ Between an ek (or joik) and *[bo](/glossary/?mode=exact&word=bo)*, as in:
 
 John and Alice go to the market simultaneously.
 
-Between an ek (or joik) and *[ke](/glossary/?mode=exact&word=ke)*, as in:
+Between an ek (or joik) and _[ke](/glossary/?mode=exact&word=ke)_, as in:
 
 ##### Example 14.162.
 
@@ -2409,7 +2409,7 @@ Between an ek (or joik) and *[ke](/glossary/?mode=exact&word=ke)*, as in:
 
 I walk to the market and, before that, to the house or the school.
 
-Between a gihek and *[bo](/glossary/?mode=exact&word=bo)*, as in:
+Between a gihek and _[bo](/glossary/?mode=exact&word=bo)_, as in:
 
 ##### Example 14.163.
 
@@ -2424,7 +2424,7 @@ Between a gihek and *[bo](/glossary/?mode=exact&word=bo)*, as in:
 
 I give you the book and then take some dollars (pounds, yen) from you.
 
-Between a gihek and *[ke](/glossary/?mode=exact&word=ke)*, as in:
+Between a gihek and _[ke](/glossary/?mode=exact&word=ke)_, as in:
 
 ##### Example 14.164.
 
@@ -2439,7 +2439,7 @@ Between a gihek and *[ke](/glossary/?mode=exact&word=ke)*, as in:
 
 I walk to the market and at the same time talk to John.
 
-Between an ijek (or ijoik) and *[bo](/glossary/?mode=exact&word=bo)*, as in:
+Between an ijek (or ijoik) and _[bo](/glossary/?mode=exact&word=bo)_, as in:
 
 ##### Example 14.165.
 
@@ -2454,7 +2454,7 @@ Between an ijek (or ijoik) and *[bo](/glossary/?mode=exact&word=bo)*, as in:
 
 I see a man, and then I see a woman.
 
-Between an ijek (or ijoik) and *[tu'e](/glossary/?mode=exact&word=tu%27e)*, as in:
+Between an ijek (or ijoik) and _[tu'e](/glossary/?mode=exact&word=tu%27e)_, as in:
 
 ##### Example 14.166.
 
@@ -2469,7 +2469,7 @@ Between an ijek (or ijoik) and *[tu'e](/glossary/?mode=exact&word=tu%27e)*, as i
 
 I see a man, and then I see a woman.
 
-And finally, between a jek (or joik) and *[bo](/glossary/?mode=exact&word=bo)*, as in:
+And finally, between a jek (or joik) and _[bo](/glossary/?mode=exact&word=bo)_, as in:
 
 ##### Example 14.167.
 
@@ -2484,9 +2484,9 @@ And finally, between a jek (or joik) and *[bo](/glossary/?mode=exact&word=bo)*, 
 
 I am a doctor and future rich person.
 
-As can be seen from [Example 14.165](/chapter14/#example-14165 "Example 14.165.") and [Example 14.166](/chapter14/#example-14166 "Example 14.166."), the choice between *[bo](/glossary/?mode=exact&word=bo)* and *[ke](/glossary/?mode=exact&word=ke)* (or *[tu'e](/glossary/?mode=exact&word=tu%27e)*) is arbitrary when there are only two things to be connected. If there were no tense information to include, of course neither would be required; it is only the rule that tense information must always be sandwiched between the logical connective and a following *[bo](/glossary/?mode=exact&word=bo)*, *[ke](/glossary/?mode=exact&word=ke)*, or *[tu'e](/glossary/?mode=exact&word=tu%27e)* that requires the use of one of these grouping cmavo in [Example 14.161](/chapter14/#example-14161 "Example 14.161.") and [Example 14.163](/chapter14/#example-14163 "Example 14.163.") through [Example 14.167](/chapter14/#example-14167 "Example 14.167.").
+As can be seen from [Example 14.165](/chapter14/#example-14165 'Example 14.165.') and [Example 14.166](/chapter14/#example-14166 'Example 14.166.'), the choice between _[bo](/glossary/?mode=exact&word=bo)_ and _[ke](/glossary/?mode=exact&word=ke)_ (or _[tu'e](/glossary/?mode=exact&word=tu%27e)_) is arbitrary when there are only two things to be connected. If there were no tense information to include, of course neither would be required; it is only the rule that tense information must always be sandwiched between the logical connective and a following _[bo](/glossary/?mode=exact&word=bo)_, _[ke](/glossary/?mode=exact&word=ke)_, or _[tu'e](/glossary/?mode=exact&word=tu%27e)_ that requires the use of one of these grouping cmavo in [Example 14.161](/chapter14/#example-14161 'Example 14.161.') and [Example 14.163](/chapter14/#example-14163 'Example 14.163.') through [Example 14.167](/chapter14/#example-14167 'Example 14.167.').
 
-Non-logical connectives with *[bo](/glossary/?mode=exact&word=bo)* and *[ke](/glossary/?mode=exact&word=ke)* can include tense information in exactly the same way as logical connectives. Forethought connectives, however (except as noted below) are unable to do so, as are termsets or tense connectives. Mathematical operands and operators can also include tense information in their logical connectives as a result of their close parallelism with sumti and tanru components respectively:
+Non-logical connectives with _[bo](/glossary/?mode=exact&word=bo)_ and _[ke](/glossary/?mode=exact&word=ke)_ can include tense information in exactly the same way as logical connectives. Forethought connectives, however (except as noted below) are unable to do so, as are termsets or tense connectives. Mathematical operands and operators can also include tense information in their logical connectives as a result of their close parallelism with sumti and tanru components respectively:
 
 ##### Example 14.168.
 
@@ -2516,11 +2516,11 @@ is a simple example. There is a special grammatical rule for use when a tense ap
 
 I went to the market and bought some food.
 
-[Example 14.169](/chapter14/#example-14169 "Example 14.169.") is similar to [Example 14.159](/chapter14/#example-14159 "Example 14.159."). There is no time relationship specified between the going and the buying; both are simply set in the past.
+[Example 14.169](/chapter14/#example-14169 'Example 14.169.') is similar to [Example 14.159](/chapter14/#example-14159 'Example 14.159.'). There is no time relationship specified between the going and the buying; both are simply set in the past.
 
 ## 14.19. Abstractor connection and connection within abstractions
 
-Last and (as a matter of fact) least: a logical connective is allowed between abstraction markers of selma'o NU. As usual, the connection can be expanded to a bridi connection between two bridi which differ only in abstraction marker. Jeks are the appropriate connective. [Example 14.170](/chapter14/#example-14170 "Example 14.170.") and [Example 14.171](/chapter14/#example-14171 "Example 14.171.") are equivalent in meaning:
+Last and (as a matter of fact) least: a logical connective is allowed between abstraction markers of selma'o NU. As usual, the connection can be expanded to a bridi connection between two bridi which differ only in abstraction marker. Jeks are the appropriate connective. [Example 14.170](/chapter14/#example-14170 'Example 14.170.') and [Example 14.171](/chapter14/#example-14171 'Example 14.171.') are equivalent in meaning:
 
 ##### Example 14.170.
 
@@ -2574,7 +2574,7 @@ is true, since the embedded sentence is a tautology, but:
 
 :::
 
-is false, since I have no evidence one way or the other (*[jinvi](/glossary/?mode=exact&word=jinvi)* requires some sort of evidence, real or fancied, unlike *[krici](/glossary/?mode=exact&word=krici)*).
+is false, since I have no evidence one way or the other (_[jinvi](/glossary/?mode=exact&word=jinvi)_ requires some sort of evidence, real or fancied, unlike _[krici](/glossary/?mode=exact&word=krici)_).
 
 ## 14.20. Constructs and appropriate connectives
 
@@ -2584,64 +2584,63 @@ A dash indicates that connection of the specified type is not possible.
 
 | construct     | afterthought logical                                                                                     | forethought logical                                                                                      | afterthought non-logical                                                                                  | forethought non-logical                                                                                                            |
 | ------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| bridi         | [ijek\*](/chapter14/#section-bridi-connection "14.4. Logical connection of bridi")                       | [gek](/chapter14/#section-forethought-bridi-connection "14.5. Forethought bridi connection")             | [ijoik\*](/chapter14/#section-non-logical-continued "14.15. More about non-logical connectives")          | [joigik](/chapter14/#section-non-logical-continued-continued "14.16. Interval connectives and forethought non-logical connection") |
-| sumti         | [ek\*](/chapter14/#section-sumti-connection "14.6. sumti connection")                                    | [gek](/chapter14/#section-sumti-connection "14.6. sumti connection")                                     | [joik\*](/chapter14/#section-non-logical-connectives "14.14. Non-logical connectives")                    | [joigik](/chapter14/#section-non-logical-continued-continued "14.16. Interval connectives and forethought non-logical connection") |
-| bridi-tails   | [gihek\*](/chapter14/#section-compound-bridi "14.9. Compound bridi")                                     | [gek](/chapter14/#section-multiple-compound-bridi "14.10. Multiple compound bridi")                      | -                                                                                                         | [joigik](/chapter14/#section-non-logical-continued-continued "14.16. Interval connectives and forethought non-logical connection") |
-| termsets      | [ek\*](/chapter14/#section-termsets "14.11. Termset logical connection")                                 | [gek](/chapter14/#section-termsets "14.11. Termset logical connection")                                  | [joik\*](/chapter14/#section-termsets "14.11. Termset logical connection")                                | [joigik](/chapter14/#section-termsets "14.11. Termset logical connection")                                                         |
-| tanru parts   | [jek](/chapter14/#section-tanru "14.12. Logical connection within tanru")                                | [guhek](/chapter14/#section-tanru "14.12. Logical connection within tanru")                              | [joik\*](/chapter14/#section-tanru "14.12. Logical connection within tanru")                              | -                                                                                                                                  |
-| operands      | [ek\*](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso")  | [gek](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso")   | [joik\*](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso") | [joigik](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso")                          |
-| operators     | [jek](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso")   | [guhek](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso") | [joik](/chapter14/#section-mekso-connections "14.17. Logical and non-logical connectives within mekso")   | -                                                                                                                                  |
-| tenses/modals | [jek](/chapter14/#section-sumtcita "14.18. Tenses, modals, and logical connection")                      | -                                                                                                        | [joik](/chapter14/#section-sumtcita "14.18. Tenses, modals, and logical connection")                      | -                                                                                                                                  |
-| abstractors   | [jek](/chapter14/#section-abstractors "14.19. Abstractor connection and connection within abstractions") | -                                                                                                        | [joik](/chapter14/#section-abstractors "14.19. Abstractor connection and connection within abstractions") | -                                                                                                                                  |
+| bridi         | [ijek\*](/chapter14/#section-bridi-connection '14.4. Logical connection of bridi')                       | [gek](/chapter14/#section-forethought-bridi-connection '14.5. Forethought bridi connection')             | [ijoik\*](/chapter14/#section-non-logical-continued '14.15. More about non-logical connectives')          | [joigik](/chapter14/#section-non-logical-continued-continued '14.16. Interval connectives and forethought non-logical connection') |
+| sumti         | [ek\*](/chapter14/#section-sumti-connection '14.6. sumti connection')                                    | [gek](/chapter14/#section-sumti-connection '14.6. sumti connection')                                     | [joik\*](/chapter14/#section-non-logical-connectives '14.14. Non-logical connectives')                    | [joigik](/chapter14/#section-non-logical-continued-continued '14.16. Interval connectives and forethought non-logical connection') |
+| bridi-tails   | [gihek\*](/chapter14/#section-compound-bridi '14.9. Compound bridi')                                     | [gek](/chapter14/#section-multiple-compound-bridi '14.10. Multiple compound bridi')                      | -                                                                                                         | [joigik](/chapter14/#section-non-logical-continued-continued '14.16. Interval connectives and forethought non-logical connection') |
+| termsets      | [ek\*](/chapter14/#section-termsets '14.11. Termset logical connection')                                 | [gek](/chapter14/#section-termsets '14.11. Termset logical connection')                                  | [joik\*](/chapter14/#section-termsets '14.11. Termset logical connection')                                | [joigik](/chapter14/#section-termsets '14.11. Termset logical connection')                                                         |
+| tanru parts   | [jek](/chapter14/#section-tanru '14.12. Logical connection within tanru')                                | [guhek](/chapter14/#section-tanru '14.12. Logical connection within tanru')                              | [joik\*](/chapter14/#section-tanru '14.12. Logical connection within tanru')                              | -                                                                                                                                  |
+| operands      | [ek\*](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso')  | [gek](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso')   | [joik\*](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso') | [joigik](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso')                          |
+| operators     | [jek](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso')   | [guhek](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso') | [joik](/chapter14/#section-mekso-connections '14.17. Logical and non-logical connectives within mekso')   | -                                                                                                                                  |
+| tenses/modals | [jek](/chapter14/#section-sumtcita '14.18. Tenses, modals, and logical connection')                      | -                                                                                                        | [joik](/chapter14/#section-sumtcita '14.18. Tenses, modals, and logical connection')                      | -                                                                                                                                  |
+| abstractors   | [jek](/chapter14/#section-abstractors '14.19. Abstractor connection and connection within abstractions') | -                                                                                                        | [joik](/chapter14/#section-abstractors '14.19. Abstractor connection and connection within abstractions') | -                                                                                                                                  |
 
 ## 14.21. Truth functions and corresponding logical connectives
 
-The following table specifies, for each truth function, the most-often used cmavo or compound cmavo which expresses it for each of the six types of logical connective. (Other compound cmavo are often possible: for example, *[.a](/glossary/?mode=exact&word=a)* means the same as *[a](/glossary/?mode=exact&word=a)*, and could be used instead.)
+The following table specifies, for each truth function, the most-often used cmavo or compound cmavo which expresses it for each of the six types of logical connective. (Other compound cmavo are often possible: for example, _[.a](/glossary/?mode=exact&word=a)_ means the same as _[a](/glossary/?mode=exact&word=a)_, and could be used instead.)
 
 | truth | ek                                                                                                                 | jek                                                                                                                 | gihek                                                                                                                     | gek-gik                                 | guhek-gik                               |
 | ----- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------- |
-| TTTF  | *[a](/glossary/?mode=exact&word=a)*                                                                                | *[ja](/glossary/?mode=exact&word=ja)*                                                                               | *[gi'a](/glossary/?mode=exact&word=gi%27a)*                                                                               | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| TTFT  | *[.a](/glossary/?mode=exact&word=a)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[ja](/glossary/?mode=exact&word=ja)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[gi'a](/glossary/?mode=exact&word=gi%27a)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
-| TTFF  | *[u](/glossary/?mode=exact&word=u)*                                                                                | *[ju](/glossary/?mode=exact&word=ju)*                                                                               | *[gi'u](/glossary/?mode=exact&word=gi%27u)*                                                                               | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| TFTT  | *[na](/glossary/?mode=exact&word=na)* *[.a](/glossary/?mode=exact&word=a)*                                         | *[na](/glossary/?mode=exact&word=na)* *[ja](/glossary/?mode=exact&word=ja)*                                         | *[na](/glossary/?mode=exact&word=na)* *[gi'a](/glossary/?mode=exact&word=gi%27a)*                                         | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| TFTF  | *[se](/glossary/?mode=exact&word=se)* *[.u](/glossary/?mode=exact&word=u)*                                         | *[se](/glossary/?mode=exact&word=se)* *[ju](/glossary/?mode=exact&word=ju)*                                         | *[se](/glossary/?mode=exact&word=se)* *[gi'u](/glossary/?mode=exact&word=gi%27u)*                                         | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| TFFT  | *[o](/glossary/?mode=exact&word=o)*                                                                                | *[jo](/glossary/?mode=exact&word=jo)*                                                                               | *[gi'o](/glossary/?mode=exact&word=gi%27o)*                                                                               | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| TFFF  | *[e](/glossary/?mode=exact&word=e)*                                                                                | *[je](/glossary/?mode=exact&word=je)*                                                                               | *[gi'e](/glossary/?mode=exact&word=gi%27e)*                                                                               | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| FTTT  | *[na](/glossary/?mode=exact&word=na)* *[.a](/glossary/?mode=exact&word=a)* *[nai](/glossary/?mode=exact&word=nai)* | *[na](/glossary/?mode=exact&word=na)* *[ja](/glossary/?mode=exact&word=ja)* *[nai](/glossary/?mode=exact&word=nai)* | *[na](/glossary/?mode=exact&word=na)* *[gi'a](/glossary/?mode=exact&word=gi%27a)* *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
-| FTTF  | *[.o](/glossary/?mode=exact&word=o)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[jo](/glossary/?mode=exact&word=jo)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[gi'o](/glossary/?mode=exact&word=gi%27o)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
-| FTFT  | *[se](/glossary/?mode=exact&word=se)* *[.u](/glossary/?mode=exact&word=u)* *[nai](/glossary/?mode=exact&word=nai)* | *[se](/glossary/?mode=exact&word=se)* *[ju](/glossary/?mode=exact&word=ju)* *[nai](/glossary/?mode=exact&word=nai)* | *[se](/glossary/?mode=exact&word=se)* *[gi'u](/glossary/?mode=exact&word=gi%27u)* *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
-| FTFF  | *[.e](/glossary/?mode=exact&word=e)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[je](/glossary/?mode=exact&word=je)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[gi'e](/glossary/?mode=exact&word=gi%27e)* *[nai](/glossary/?mode=exact&word=nai)*                                       | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
-| FFTT  | *[na](/glossary/?mode=exact&word=na)* *[.u](/glossary/?mode=exact&word=u)*                                         | *[na](/glossary/?mode=exact&word=na)* *[ju](/glossary/?mode=exact&word=ju)*                                         | *[na](/glossary/?mode=exact&word=na)* *[gi'u](/glossary/?mode=exact&word=gi%27u)*                                         | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| FFTF  | *[na](/glossary/?mode=exact&word=na)* *[.e](/glossary/?mode=exact&word=e)*                                         | *[na](/glossary/?mode=exact&word=na)* *[je](/glossary/?mode=exact&word=je)*                                         | *[na](/glossary/?mode=exact&word=na)* *[gi'e](/glossary/?mode=exact&word=gi%27e)*                                         | *[gi](/glossary/?mode=exact&word=gi)*   | *[gi](/glossary/?mode=exact&word=gi)*   |
-| FFFT  | *[na](/glossary/?mode=exact&word=na)* *[.e](/glossary/?mode=exact&word=e)* *[nai](/glossary/?mode=exact&word=nai)* | *[na](/glossary/?mode=exact&word=na)* *[je](/glossary/?mode=exact&word=je)* *[nai](/glossary/?mode=exact&word=nai)* | *[na](/glossary/?mode=exact&word=na)* *[gi'e](/glossary/?mode=exact&word=gi%27e)* *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* | *[nai](/glossary/?mode=exact&word=nai)* |
+| TTTF  | _[a](/glossary/?mode=exact&word=a)_                                                                                | _[ja](/glossary/?mode=exact&word=ja)_                                                                               | _[gi'a](/glossary/?mode=exact&word=gi%27a)_                                                                               | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| TTFT  | _[.a](/glossary/?mode=exact&word=a)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[ja](/glossary/?mode=exact&word=ja)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[gi'a](/glossary/?mode=exact&word=gi%27a)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
+| TTFF  | _[u](/glossary/?mode=exact&word=u)_                                                                                | _[ju](/glossary/?mode=exact&word=ju)_                                                                               | _[gi'u](/glossary/?mode=exact&word=gi%27u)_                                                                               | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| TFTT  | _[na](/glossary/?mode=exact&word=na)_ _[.a](/glossary/?mode=exact&word=a)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[ja](/glossary/?mode=exact&word=ja)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[gi'a](/glossary/?mode=exact&word=gi%27a)_                                         | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| TFTF  | _[se](/glossary/?mode=exact&word=se)_ _[.u](/glossary/?mode=exact&word=u)_                                         | _[se](/glossary/?mode=exact&word=se)_ _[ju](/glossary/?mode=exact&word=ju)_                                         | _[se](/glossary/?mode=exact&word=se)_ _[gi'u](/glossary/?mode=exact&word=gi%27u)_                                         | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| TFFT  | _[o](/glossary/?mode=exact&word=o)_                                                                                | _[jo](/glossary/?mode=exact&word=jo)_                                                                               | _[gi'o](/glossary/?mode=exact&word=gi%27o)_                                                                               | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| TFFF  | _[e](/glossary/?mode=exact&word=e)_                                                                                | _[je](/glossary/?mode=exact&word=je)_                                                                               | _[gi'e](/glossary/?mode=exact&word=gi%27e)_                                                                               | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| FTTT  | _[na](/glossary/?mode=exact&word=na)_ _[.a](/glossary/?mode=exact&word=a)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[na](/glossary/?mode=exact&word=na)_ _[ja](/glossary/?mode=exact&word=ja)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[na](/glossary/?mode=exact&word=na)_ _[gi'a](/glossary/?mode=exact&word=gi%27a)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
+| FTTF  | _[.o](/glossary/?mode=exact&word=o)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[jo](/glossary/?mode=exact&word=jo)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[gi'o](/glossary/?mode=exact&word=gi%27o)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
+| FTFT  | _[se](/glossary/?mode=exact&word=se)_ _[.u](/glossary/?mode=exact&word=u)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[se](/glossary/?mode=exact&word=se)_ _[ju](/glossary/?mode=exact&word=ju)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[se](/glossary/?mode=exact&word=se)_ _[gi'u](/glossary/?mode=exact&word=gi%27u)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
+| FTFF  | _[.e](/glossary/?mode=exact&word=e)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[je](/glossary/?mode=exact&word=je)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[gi'e](/glossary/?mode=exact&word=gi%27e)_ _[nai](/glossary/?mode=exact&word=nai)_                                       | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
+| FFTT  | _[na](/glossary/?mode=exact&word=na)_ _[.u](/glossary/?mode=exact&word=u)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[ju](/glossary/?mode=exact&word=ju)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[gi'u](/glossary/?mode=exact&word=gi%27u)_                                         | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| FFTF  | _[na](/glossary/?mode=exact&word=na)_ _[.e](/glossary/?mode=exact&word=e)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[je](/glossary/?mode=exact&word=je)_                                         | _[na](/glossary/?mode=exact&word=na)_ _[gi'e](/glossary/?mode=exact&word=gi%27e)_                                         | _[gi](/glossary/?mode=exact&word=gi)_   | _[gi](/glossary/?mode=exact&word=gi)_   |
+| FFFT  | _[na](/glossary/?mode=exact&word=na)_ _[.e](/glossary/?mode=exact&word=e)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[na](/glossary/?mode=exact&word=na)_ _[je](/glossary/?mode=exact&word=je)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[na](/glossary/?mode=exact&word=na)_ _[gi'e](/glossary/?mode=exact&word=gi%27e)_ _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ | _[nai](/glossary/?mode=exact&word=nai)_ |
 
-Note: ijeks are exactly the same as the corresponding jeks, except for the prefixed *[i](/glossary/?mode=exact&word=i)*.
+Note: ijeks are exactly the same as the corresponding jeks, except for the prefixed _[i](/glossary/?mode=exact&word=i)_.
 
 ## 14.22. Rules for making logical and non-logical connectives
 
-The full set of rules for inserting *[na](/glossary/?mode=exact&word=na)*, *[se](/glossary/?mode=exact&word=se)*, and *[nai](/glossary/?mode=exact&word=nai)* into any connective is:
+The full set of rules for inserting _[na](/glossary/?mode=exact&word=na)_, _[se](/glossary/?mode=exact&word=se)_, and _[nai](/glossary/?mode=exact&word=nai)_ into any connective is:
 
 Afterthought logical connectives (eks, jeks, giheks, ijeks):
 
-- Negate first construct: Place *[na](/glossary/?mode=exact&word=na)* before the connective cmavo (but after the *[i](/glossary/?mode=exact&word=i)* of an ijek).
-- Negate second construct: Place *[nai](/glossary/?mode=exact&word=nai)* after the connective cmavo.
-- Exchange constructs: Place *[se](/glossary/?mode=exact&word=se)* before the connective cmavo (after *[na](/glossary/?mode=exact&word=na)* if any).
+- Negate first construct: Place _[na](/glossary/?mode=exact&word=na)_ before the connective cmavo (but after the _[i](/glossary/?mode=exact&word=i)_ of an ijek).
+- Negate second construct: Place _[nai](/glossary/?mode=exact&word=nai)_ after the connective cmavo.
+- Exchange constructs: Place _[se](/glossary/?mode=exact&word=se)_ before the connective cmavo (after _[na](/glossary/?mode=exact&word=na)_ if any).
 
 Forethought logical connectives (geks, guheks):
 
-- Negate first construct: Place *[nai](/glossary/?mode=exact&word=nai)* after the connective cmavo.
-- Negate second construct: Place *[nai](/glossary/?mode=exact&word=nai)* after the *[gi](/glossary/?mode=exact&word=gi)*.
-- Exchange constructs: Place *[se](/glossary/?mode=exact&word=se)* before the connective cmavo.
+- Negate first construct: Place _[nai](/glossary/?mode=exact&word=nai)_ after the connective cmavo.
+- Negate second construct: Place _[nai](/glossary/?mode=exact&word=nai)_ after the _[gi](/glossary/?mode=exact&word=gi)_.
+- Exchange constructs: Place _[se](/glossary/?mode=exact&word=se)_ before the connective cmavo.
 
 Non-logical connectives (joiks, joigiks):
 
-- Negate connection: Place *[nai](/glossary/?mode=exact&word=nai)* after the connective cmavo (but before the *[gi](/glossary/?mode=exact&word=gi)* of a joigik).
-- Exchange constructs: Place *[se](/glossary/?mode=exact&word=se)* before the connective cmavo.
+- Negate connection: Place _[nai](/glossary/?mode=exact&word=nai)_ after the connective cmavo (but before the _[gi](/glossary/?mode=exact&word=gi)_ of a joigik).
+- Exchange constructs: Place _[se](/glossary/?mode=exact&word=se)_ before the connective cmavo.
 
 ## 14.23. Locations of other tables
 
-- [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables "14.1. Logical connection and truth tables"): a table explaining the meaning of each truth function in English.
-- [Section 14.2](/chapter14/#142-the-four-basic-vowels "14.2. The Four basic vowels"): a table relating the truth functions to the four basic vowels.
-- [Section 14.13](/chapter14/#1413-truth-questions-and-connective-questions "14.13. Truth questions and connective questions"): a table of the connective question cmavo.
-- [Section 14.14](/chapter14/#1414-non-logical-connectives "14.14. Non-logical connectives"): a table of the meanings of JOI cmavo when used to connect sumti.
-
+- [Section 14.1](/chapter14/#141-logical-connection-and-truth-tables '14.1. Logical connection and truth tables'): a table explaining the meaning of each truth function in English.
+- [Section 14.2](/chapter14/#142-the-four-basic-vowels '14.2. The Four basic vowels'): a table relating the truth functions to the four basic vowels.
+- [Section 14.13](/chapter14/#1413-truth-questions-and-connective-questions '14.13. Truth questions and connective questions'): a table of the connective question cmavo.
+- [Section 14.14](/chapter14/#1414-non-logical-connectives '14.14. Non-logical connectives'): a table of the meanings of JOI cmavo when used to connect sumti.

@@ -1,6 +1,6 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Search from '../components/Search.astro';
+import Layout from '$/layouts/Layout.astro';
+import Search from '$/components/Search.astro';
 ---
 
 <Layout>
@@ -13,7 +13,7 @@ import Search from '../components/Search.astro';
     body {
       @apply flow-root lg:grid min-block-lvh;
 
-      grid-template-areas: 
+      grid-template-areas:
         'h h h'
         'l m r'
         'f f f';
@@ -38,7 +38,8 @@ import Search from '../components/Search.astro';
       grid-area: r;
     }
 
-    .__lside, .__rside {
+    .__lside,
+    .__rside {
       @apply max-lg:hidden;
     }
 

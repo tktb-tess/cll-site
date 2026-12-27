@@ -5,7 +5,7 @@ title: 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic
 
 ## 16.1. What's wrong with this picture?
 
-The following brief dialogue is from *Chapter 7* of *Through The Looking Glass* by Lewis Carroll.
+The following brief dialogue is from _Chapter 7_ of _Through The Looking Glass_ by Lewis Carroll.
 
 ##### Example 16.1.
 
@@ -29,13 +29,13 @@ The following brief dialogue is from *Chapter 7* of *Through The Looking Glass* 
 
 This nonsensical conversation results because the King insists on treating the word “nobody” as a name, a name of somebody. However, the essential nature of the English word “nobody” is that it doesn't refer to somebody; or to put the matter another way, there isn't anybody to which it refers.
 
-The central point of contradiction in the dialogue arises in [Example 16.3](/chapter16/#example-163 "Example 16.3."), when the King says “... Nobody walks slower than you”. This claim would be plausible if “Nobody” were really a name, since the Messenger could only pass someone who does walk more slowly than he. But the Messenger interprets the word “nobody” in the ordinary English way, and says (in [Example 16.4](/chapter16/#example-164 "Example 16.4.")) “... nobody walks much faster than I do” (i.e., I walk faster, or as fast as, almost everyone), which the King then again misunderstands. Both the King and the Messenger are correct according to their respective understandings of the ambiguous word “nobody/Nobody”.
+The central point of contradiction in the dialogue arises in [Example 16.3](/chapter16/#example-163 'Example 16.3.'), when the King says “... Nobody walks slower than you”. This claim would be plausible if “Nobody” were really a name, since the Messenger could only pass someone who does walk more slowly than he. But the Messenger interprets the word “nobody” in the ordinary English way, and says (in [Example 16.4](/chapter16/#example-164 'Example 16.4.')) “... nobody walks much faster than I do” (i.e., I walk faster, or as fast as, almost everyone), which the King then again misunderstands. Both the King and the Messenger are correct according to their respective understandings of the ambiguous word “nobody/Nobody”.
 
 There are Lojban words or phrases corresponding to the problematic English words “somebody”, “nobody”, “anybody”, “everybody” (and their counterparts “some/no/any/everyone” and “some/no/any/everything”), but they obey rules which can often be surprising to English-speakers. The dialogue above simply cannot be translated into Lojban without distortion: the name “Nobody” would have to be represented by a Lojban name, which would spoil the perfection of the wordplay. As a matter of fact, this is the desired result: a logical language should not allow two conversationalists to affirm “Nobody walks slower than the Messenger” and “Nobody walks faster than the Messenger” and both be telling the truth. (Unless, of course, nobody but the Messenger walks at all, or everyone walks at exactly the same speed.)
 
 This chapter will explore the Lojban mechanisms that allow the correct and consistent construction of sentences like those in the dialogue. There are no new grammatical constructs explained in this chapter; instead, it discusses the way in which existing facilities that allow Lojban-speakers to resolve problems like the above, using the concepts of modern logic. However, we will not approach the matter from the viewpoint of logicians, although readers who know something of logic will discover familiar notions in Lojban guise.
 
-Although Lojban is called a logical language, not every feature of it is “logical”. In particular, the use of *[le](/glossary/?mode=exact&word=le)* is incompatible with logical reasoning based on the description selbri, because that selbri may not truthfully apply: you cannot conclude from my statement that
+Although Lojban is called a logical language, not every feature of it is “logical”. In particular, the use of _[le](/glossary/?mode=exact&word=le)_ is incompatible with logical reasoning based on the description selbri, because that selbri may not truthfully apply: you cannot conclude from my statement that
 
 ##### Example 16.6.
 
@@ -52,7 +52,7 @@ I see the man/men.
 
 that there really is a man; the only thing you can conclude is that there is one thing (or more) that I choose to refer to as a man. You cannot even tell which man is meant for sure without asking me (although communication is served if you already know from the context).
 
-In addition, the use of attitudinals (see [Chapter 13](/chapter13/ "Chapter 13. Oooh! Arrgh! Ugh! Yecch! Attitudinal and Emotional Indicators")) often reduces or removes the ability to make deductions about the bridi to which those attitudinals are applied. From the fact that I hope George will win the election, you can conclude nothing about George's actual victory or defeat.
+In addition, the use of attitudinals (see [Chapter 13](/chapter13/ 'Chapter 13. Oooh! Arrgh! Ugh! Yecch! Attitudinal and Emotional Indicators')) often reduces or removes the ability to make deductions about the bridi to which those attitudinals are applied. From the fact that I hope George will win the election, you can conclude nothing about George's actual victory or defeat.
 
 ## 16.2. Existential claims, prenexes, and variables
 
@@ -62,7 +62,7 @@ Let us consider, to begin with, a sentence that is not in the dialogue:
 
 Something sees me.
 
-There are two plausible Lojban translations of [Example 16.7](/chapter16/#example-167 "Example 16.7."). The simpler one is:
+There are two plausible Lojban translations of [Example 16.7](/chapter16/#example-167 'Example 16.7.'). The simpler one is:
 
 ##### Example 16.8.
 
@@ -75,7 +75,7 @@ There are two plausible Lojban translations of [Example 16.7](/chapter16/#exampl
 
 :::
 
-The cmavo *[zo'e](/glossary/?mode=exact&word=zo%27e)* indicates that a sumti has been omitted (indeed, even *[zo'e](/glossary/?mode=exact&word=zo%27e)* itself can be omitted in this case, as explained in [Section 7.7](/chapter07/#section-zohe-cohe-series)) and the listener must fill in the correct value from context. In other words, [Example 16.8](/chapter16/#example-random-id-b9pV) means “‘You-know-what’ sees me.”
+The cmavo _[zo'e](/glossary/?mode=exact&word=zo%27e)_ indicates that a sumti has been omitted (indeed, even _[zo'e](/glossary/?mode=exact&word=zo%27e)_ itself can be omitted in this case, as explained in [Section 7.7](/chapter07/#section-zohe-cohe-series)) and the listener must fill in the correct value from context. In other words, [Example 16.8](/chapter16/#example-random-id-b9pV) means “‘You-know-what’ sees me.”
 
 However, [Example 16.7](/chapter16/#example-random-id-Mxj3) is just as likely to assert simply that there is someone who sees me, in which case a correct translation is:
 
@@ -90,9 +90,9 @@ However, [Example 16.7](/chapter16/#example-random-id-Mxj3) is just as likely to
 
 :::
 
-[Example 16.9](/chapter16/#example-169 "Example 16.9.") does not presuppose that the listener knows who sees the speaker, but simply tells the listener that there is someone who sees the speaker. Statements of this kind are called “existential claims”. (Formally, the one doing the seeing is not restricted to being a person; it could be an animal or – in principle – an inanimate object. We will see in [Section 16.4](/chapter16/#164-restricted-claims-da-poi "16.4. Restricted claims: da poi") how to represent such restrictions.)
+[Example 16.9](/chapter16/#example-169 'Example 16.9.') does not presuppose that the listener knows who sees the speaker, but simply tells the listener that there is someone who sees the speaker. Statements of this kind are called “existential claims”. (Formally, the one doing the seeing is not restricted to being a person; it could be an animal or – in principle – an inanimate object. We will see in [Section 16.4](/chapter16/#164-restricted-claims-da-poi '16.4. Restricted claims: da poi') how to represent such restrictions.)
 
-[Example 16.9](/chapter16/#example-169 "Example 16.9.") has a two-part structure: there is the part *da zo'u*, called the prenex, and the part *da viska mi*, the main bridi. Almost any Lojban bridi can be preceded by a prenex, which syntactically is any number of sumti followed by the cmavo *[zo'u](/glossary/?mode=exact&word=zo%27u)* (of selma'o ZOhU). For the moment, the sumti will consist of one or more of the cmavo *[da](/glossary/?mode=exact&word=da)*, *[de](/glossary/?mode=exact&word=de)*, and *[di](/glossary/?mode=exact&word=di)* (of selma'o KOhA), glossed in the literal translations as “X”, “Y”, and “Z” respectively. By analogy to the terminology of symbolic logic, these cmavo are called “variables”.
+[Example 16.9](/chapter16/#example-169 'Example 16.9.') has a two-part structure: there is the part _da zo'u_, called the prenex, and the part _da viska mi_, the main bridi. Almost any Lojban bridi can be preceded by a prenex, which syntactically is any number of sumti followed by the cmavo _[zo'u](/glossary/?mode=exact&word=zo%27u)_ (of selma'o ZOhU). For the moment, the sumti will consist of one or more of the cmavo _[da](/glossary/?mode=exact&word=da)_, _[de](/glossary/?mode=exact&word=de)_, and _[di](/glossary/?mode=exact&word=di)_ (of selma'o KOhA), glossed in the literal translations as “X”, “Y”, and “Z” respectively. By analogy to the terminology of symbolic logic, these cmavo are called “variables”.
 
 Here is an example of a prenex with two variables:
 
@@ -109,7 +109,7 @@ Here is an example of a prenex with two variables:
 
 Somebody loves somebody.
 
-In [Example 16.10](/chapter16/#example-1610 "Example 16.10."), the literal interpretation of the two variables *[da](/glossary/?mode=exact&word=da)* and *[de](/glossary/?mode=exact&word=de)* as “there-is-an-X” and “there-is-a-Y” tells us that there are two things which stand in the relationship that one loves the other. It might be the case that the supposed two things are really just a single thing that loves itself; nothing in the Lojban version of [Example 16.10](/chapter16/#example-1610 "Example 16.10.") rules out that interpretation, which is why the colloquial translation does not say “Somebody loves somebody else.” The things referred to by different variables may be different or the same. (We use “somebody” here rather than “something” for naturalness; lovers and beloveds are usually persons, though the Lojban does not say so.)
+In [Example 16.10](/chapter16/#example-1610 'Example 16.10.'), the literal interpretation of the two variables _[da](/glossary/?mode=exact&word=da)_ and _[de](/glossary/?mode=exact&word=de)_ as “there-is-an-X” and “there-is-a-Y” tells us that there are two things which stand in the relationship that one loves the other. It might be the case that the supposed two things are really just a single thing that loves itself; nothing in the Lojban version of [Example 16.10](/chapter16/#example-1610 'Example 16.10.') rules out that interpretation, which is why the colloquial translation does not say “Somebody loves somebody else.” The things referred to by different variables may be different or the same. (We use “somebody” here rather than “something” for naturalness; lovers and beloveds are usually persons, though the Lojban does not say so.)
 
 It is perfectly all right for the variables to appear more than once in the main bridi:
 
@@ -126,7 +126,7 @@ It is perfectly all right for the variables to appear more than once in the main
 
 Somebody loves himself/herself.
 
-What [Example 16.11](/chapter16/#example-1611 "Example 16.11.") claims is fundamentally different from what [Example 16.10](/chapter16/#example-1610 "Example 16.10.") claims, because *da prami da* is not structurally the same as *da prami de*. However,
+What [Example 16.11](/chapter16/#example-1611 'Example 16.11.') claims is fundamentally different from what [Example 16.10](/chapter16/#example-1610 'Example 16.10.') claims, because _da prami da_ is not structurally the same as _da prami de_. However,
 
 ##### Example 16.12.
 
@@ -139,7 +139,7 @@ What [Example 16.11](/chapter16/#example-1611 "Example 16.11.") claims is fundam
 
 :::
 
-means exactly the same thing as [Example 16.11](/chapter16/#example-1611 "Example 16.11."); it does not matter which variable is used as long as they are used consistently.
+means exactly the same thing as [Example 16.11](/chapter16/#example-1611 'Example 16.11.'); it does not matter which variable is used as long as they are used consistently.
 
 It is not necessary for a variable to be a sumti of the main bridi directly:
 
@@ -156,7 +156,7 @@ It is not necessary for a variable to be a sumti of the main bridi directly:
 
 Somebody's dog sees me
 
-is perfectly correct even though the *[da](/glossary/?mode=exact&word=da)* is used only in a possessive construction. (Possessives are explained in [Section 8.7](/chapter08/#87-possessive-sumti "8.7. Possessive sumti").)
+is perfectly correct even though the _[da](/glossary/?mode=exact&word=da)_ is used only in a possessive construction. (Possessives are explained in [Section 8.7](/chapter08/#87-possessive-sumti '8.7. Possessive sumti').)
 
 It is very peculiar, however, even if technically grammatical, for the variable not to appear in the main bridi at all:
 
@@ -177,7 +177,7 @@ has a variable bound in a prenex whose relevance to the claim of the following b
 
 ## 16.3. Universal claims
 
-What happens if we substitute “everything” for “something” in [Example 16.7](/chapter16/#example-167 "Example 16.7.")? We get:
+What happens if we substitute “everything” for “something” in [Example 16.7](/chapter16/#example-167 'Example 16.7.')? We get:
 
 ##### Example 16.15.
 
@@ -185,7 +185,7 @@ Everything sees me.
 
 Of course, this example is false, because there are many things which do not see the speaker. It is not easy to find simple truthful examples of so-called universal claims (those which are about everything), so bear with us for a while. (Indeed, some Lojbanists tend to avoid universal claims even in other languages, since they are so rarely true in Lojban.)
 
-The Lojban translation of [Example 16.15](/chapter16/#example-1615 "Example 16.15.") is
+The Lojban translation of [Example 16.15](/chapter16/#example-1615 'Example 16.15.') is
 
 ##### Example 16.16.
 
@@ -198,7 +198,7 @@ The Lojban translation of [Example 16.15](/chapter16/#example-1615 "Example 16.1
 
 :::
 
-When the variable cmavo *[da](/glossary/?mode=exact&word=da)* is preceded by *[ro](/glossary/?mode=exact&word=ro)*, the combination means “For every X” rather than “There is an X”. Superficially, these English formulations look totally unrelated: [Section 16.6](/chapter16/#166-variables-with-generalized-quantifiers "16.6. Variables with generalized quantifiers") will bring them within a common viewpoint. For the moment, accept the use of *ro da* for “everything” on faith.
+When the variable cmavo _[da](/glossary/?mode=exact&word=da)_ is preceded by _[ro](/glossary/?mode=exact&word=ro)_, the combination means “For every X” rather than “There is an X”. Superficially, these English formulations look totally unrelated: [Section 16.6](/chapter16/#166-variables-with-generalized-quantifiers '16.6. Variables with generalized quantifiers') will bring them within a common viewpoint. For the moment, accept the use of _ro da_ for “everything” on faith.
 
 Here is a universal claim with two variables:
 
@@ -215,9 +215,9 @@ Here is a universal claim with two variables:
 
 Everything loves everything.
 
-Again, X and Y can represent the same thing, so [Example 16.17](/chapter16/#example-1617 "Example 16.17.") does not mean “Everything loves everything else.” Furthermore, because the claim is universal, it is about every thing, not merely every person, so we cannot use “everyone” or “everybody” in the translation.
+Again, X and Y can represent the same thing, so [Example 16.17](/chapter16/#example-1617 'Example 16.17.') does not mean “Everything loves everything else.” Furthermore, because the claim is universal, it is about every thing, not merely every person, so we cannot use “everyone” or “everybody” in the translation.
 
-Note that *[ro](/glossary/?mode=exact&word=ro)* appears before both *[da](/glossary/?mode=exact&word=da)* and *[de](/glossary/?mode=exact&word=de)*. If *[ro](/glossary/?mode=exact&word=ro)* is omitted before either variable, we get a mixed claim, partly existential like those of [Section 16.2](/chapter16/#162-existential-claims-prenexes-and-variables "16.2. Existential claims, prenexes, and variables"), partly universal.
+Note that _[ro](/glossary/?mode=exact&word=ro)_ appears before both _[da](/glossary/?mode=exact&word=da)_ and _[de](/glossary/?mode=exact&word=de)_. If _[ro](/glossary/?mode=exact&word=ro)_ is omitted before either variable, we get a mixed claim, partly existential like those of [Section 16.2](/chapter16/#162-existential-claims-prenexes-and-variables '16.2. Existential claims, prenexes, and variables'), partly universal.
 
 ##### Example 16.18.
 
@@ -245,15 +245,15 @@ Everything sees something.
 
 Something sees everything.
 
-[Example 16.18](/chapter16/#example-1618 "Example 16.18.") and [Example 16.19](/chapter16/#example-1619 "Example 16.19.") mean completely different things. [Example 16.18](/chapter16/#example-1618 "Example 16.18.") says that for everything, there is something which it sees, not necessarily the same thing seen for every seer. [Example 16.19](/chapter16/#example-1619 "Example 16.19."), on the other hand, says that there is a particular thing which can see everything that there is (including itself). Both of these are fairly silly, but they are different kinds of silliness.
+[Example 16.18](/chapter16/#example-1618 'Example 16.18.') and [Example 16.19](/chapter16/#example-1619 'Example 16.19.') mean completely different things. [Example 16.18](/chapter16/#example-1618 'Example 16.18.') says that for everything, there is something which it sees, not necessarily the same thing seen for every seer. [Example 16.19](/chapter16/#example-1619 'Example 16.19.'), on the other hand, says that there is a particular thing which can see everything that there is (including itself). Both of these are fairly silly, but they are different kinds of silliness.
 
-There are various possible translations of universal claims in English: sometimes we use “anybody/anything” rather than “everybody/everything”. Often it makes no difference which of these is used: when it does make a difference, it is a rather subtle one which is explained in [Section 16.8](/chapter16/#168-the-problem-of-any "16.8. The problem of “any”").
+There are various possible translations of universal claims in English: sometimes we use “anybody/anything” rather than “everybody/everything”. Often it makes no difference which of these is used: when it does make a difference, it is a rather subtle one which is explained in [Section 16.8](/chapter16/#168-the-problem-of-any '16.8. The problem of “any”').
 
-## 16.4. Restricted claims: *da poi*
+## 16.4. Restricted claims: _da poi_
 
-The universal claims of [Section 16.3](/chapter16/#163-universal-claims "16.3. Universal claims") are not only false but absurd: there is really very little to be said that is both true and non-trivial about every object whatsoever. Furthermore, we have been glossing over the distinction between “everything” and “everybody” and the other pairs ending in “-thing” and “-body”. It is time to bring up the most useful feature of Lojban variables: the ability to restrict their ranges.
+The universal claims of [Section 16.3](/chapter16/#163-universal-claims '16.3. Universal claims') are not only false but absurd: there is really very little to be said that is both true and non-trivial about every object whatsoever. Furthermore, we have been glossing over the distinction between “everything” and “everybody” and the other pairs ending in “-thing” and “-body”. It is time to bring up the most useful feature of Lojban variables: the ability to restrict their ranges.
 
-In Lojban, a variable *[da](/glossary/?mode=exact&word=da)*, *[de](/glossary/?mode=exact&word=de)*, or *[di](/glossary/?mode=exact&word=di)* may be followed by a *[poi](/glossary/?mode=exact&word=poi)* relative clause in order to restrict the range of things that the variable describes. Relative clauses are described in detail in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated"), but the kind we will need at present consist of *[poi](/glossary/?mode=exact&word=poi)* followed by a bridi (often just a selbri) terminated with *[ku'o](/glossary/?mode=exact&word=ku%27o)* or *[vau](/glossary/?mode=exact&word=vau)* (which can usually be elided). Consider the difference between
+In Lojban, a variable _[da](/glossary/?mode=exact&word=da)_, _[de](/glossary/?mode=exact&word=de)_, or _[di](/glossary/?mode=exact&word=di)_ may be followed by a _[poi](/glossary/?mode=exact&word=poi)_ relative clause in order to restrict the range of things that the variable describes. Relative clauses are described in detail in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated'), but the kind we will need at present consist of _[poi](/glossary/?mode=exact&word=poi)_ followed by a bridi (often just a selbri) terminated with _[ku'o](/glossary/?mode=exact&word=ku%27o)_ or _[vau](/glossary/?mode=exact&word=vau)_ (which can usually be elided). Consider the difference between
 
 ##### Example 16.20.
 
@@ -283,7 +283,7 @@ and
 
 Someone sees Jim.
 
-In [Example 16.20](/chapter16/#example-1620 "Example 16.20."), the variable *[da](/glossary/?mode=exact&word=da)* can refer to any object whatever; there are no restrictions on it. In [Example 16.21](/chapter16/#example-1621 "Example 16.21."), *[da](/glossary/?mode=exact&word=da)* is restricted by the *poi prenu* relative clause to persons only, and so *da poi prenu* translates as “someone.” (The difference between “someone” and “somebody” is a matter of English style, with no real counterpart in Lojban.) If [Example 16.21](/chapter16/#example-1621 "Example 16.21.") is true, then [Example 16.20](/chapter16/#example-1620 "Example 16.20.") must be true, but not necessarily vice versa.
+In [Example 16.20](/chapter16/#example-1620 'Example 16.20.'), the variable _[da](/glossary/?mode=exact&word=da)_ can refer to any object whatever; there are no restrictions on it. In [Example 16.21](/chapter16/#example-1621 'Example 16.21.'), _[da](/glossary/?mode=exact&word=da)_ is restricted by the _poi prenu_ relative clause to persons only, and so _da poi prenu_ translates as “someone.” (The difference between “someone” and “somebody” is a matter of English style, with no real counterpart in Lojban.) If [Example 16.21](/chapter16/#example-1621 'Example 16.21.') is true, then [Example 16.20](/chapter16/#example-1620 'Example 16.20.') must be true, but not necessarily vice versa.
 
 Universal claims benefit even more from the existence of relative clauses. Consider
 
@@ -317,7 +317,7 @@ Every dog breathes.
 Each dog breathes.  
 All dogs breathe.
 
-[Example 16.22](/chapter16/#example-1622 "Example 16.22.") is a silly falsehood, but [Example 16.23](/chapter16/#example-1623 "Example 16.23.") is an important truth (at least if applied in a timeless or potential sense: see [Section 10.19](/chapter10/#1019-actuality-potentiality-capability-caha "10.19. Actuality, potentiality, capability: CAhA")). Note the various colloquial translations “every dog”, “each dog”, and “all dogs”. They all come to the same thing in Lojban, since what is true of every dog is true of all dogs. “All dogs” is treated as an English plural and the others as singular, but Lojban makes no distinction.
+[Example 16.22](/chapter16/#example-1622 'Example 16.22.') is a silly falsehood, but [Example 16.23](/chapter16/#example-1623 'Example 16.23.') is an important truth (at least if applied in a timeless or potential sense: see [Section 10.19](/chapter10/#1019-actuality-potentiality-capability-caha '10.19. Actuality, potentiality, capability: CAhA')). Note the various colloquial translations “every dog”, “each dog”, and “all dogs”. They all come to the same thing in Lojban, since what is true of every dog is true of all dogs. “All dogs” is treated as an English plural and the others as singular, but Lojban makes no distinction.
 
 If we make an existential claim about dogs rather than a universal one, we get:
 
@@ -336,7 +336,7 @@ Some dog breathes.
 
 ## 16.5. Dropping the prenex
 
-It isn't really necessary for every Lojban bridi involving variables to have a prenex on the front. In fact, none of the examples we've seen so far required prenexes at all! The rule for dropping the prenex is simple: if the variables appear in the same order within the bridi as they did in the prenex, then the prenex is superfluous. However, any *[ro](/glossary/?mode=exact&word=ro)* or *[poi](/glossary/?mode=exact&word=poi)* appearing in the prenex must be transferred to the first occurrence of the variable in the main part of the bridi. Thus, [Example 16.9](/chapter16/#example-169 "Example 16.9.") becomes just:
+It isn't really necessary for every Lojban bridi involving variables to have a prenex on the front. In fact, none of the examples we've seen so far required prenexes at all! The rule for dropping the prenex is simple: if the variables appear in the same order within the bridi as they did in the prenex, then the prenex is superfluous. However, any _[ro](/glossary/?mode=exact&word=ro)_ or _[poi](/glossary/?mode=exact&word=poi)_ appearing in the prenex must be transferred to the first occurrence of the variable in the main part of the bridi. Thus, [Example 16.9](/chapter16/#example-169 'Example 16.9.') becomes just:
 
 ##### Example 16.25.
 
@@ -351,7 +351,7 @@ It isn't really necessary for every Lojban bridi involving variables to have a p
 
 Something sees me.
 
-and [Example 16.23](/chapter16/#example-1623 "Example 16.23.") becomes:
+and [Example 16.23](/chapter16/#example-1623 'Example 16.23.') becomes:
 
 ##### Example 16.26.
 
@@ -379,13 +379,13 @@ You might well suppose, then, that the purpose of the prenex is to allow the var
 
 :::
 
-The prenex of [Example 16.27](/chapter16/#example-1627 "Example 16.27.") is like that of [Example 16.18](/chapter16/#example-1618 "Example 16.18.") (but with relative clauses): it notes that the following bridi is true of every person with respect to some dog, not necessarily the same dog for each. But in the main bridi part, the *[de](/glossary/?mode=exact&word=de)* appears before the *[da](/glossary/?mode=exact&word=da)*. Therefore, the true translation is
+The prenex of [Example 16.27](/chapter16/#example-1627 'Example 16.27.') is like that of [Example 16.18](/chapter16/#example-1618 'Example 16.18.') (but with relative clauses): it notes that the following bridi is true of every person with respect to some dog, not necessarily the same dog for each. But in the main bridi part, the _[de](/glossary/?mode=exact&word=de)_ appears before the _[da](/glossary/?mode=exact&word=da)_. Therefore, the true translation is
 
 ##### Example 16.28.
 
 Every person is bitten by some dog (or other).
 
-If we tried to omit the prenex and move the *[ro](/glossary/?mode=exact&word=ro)* and the relative clauses into the main bridi, we would get:
+If we tried to omit the prenex and move the _[ro](/glossary/?mode=exact&word=ro)_ and the relative clauses into the main bridi, we would get:
 
 ##### Example 16.29.
 
@@ -400,11 +400,11 @@ If we tried to omit the prenex and move the *[ro](/glossary/?mode=exact&word=ro)
 
 Some dog bites everyone.
 
-which has the structure of [Example 16.19](/chapter16/#example-1619 "Example 16.19."): it says that there is a dog (call him Fido) who bites, has bitten, or will bite every person that has ever existed! We can safely rule out Fido's existence, and say that [Example 16.29](/chapter16/#example-1629 "Example 16.29.") is false, while agreeing to [Example 16.27](/chapter16/#example-1627 "Example 16.27.").
+which has the structure of [Example 16.19](/chapter16/#example-1619 'Example 16.19.'): it says that there is a dog (call him Fido) who bites, has bitten, or will bite every person that has ever existed! We can safely rule out Fido's existence, and say that [Example 16.29](/chapter16/#example-1629 'Example 16.29.') is false, while agreeing to [Example 16.27](/chapter16/#example-1627 'Example 16.27.').
 
-Even so, [Example 16.27](/chapter16/#example-1627 "Example 16.27.") is most probably false, since some people never experience dogbite. Examples like [Example 16.27](/chapter16/#example-1627 "Example 16.27.") and [Example 16.23](/chapter16/#example-1623 "Example 16.23.") (might there be some dogs which never have breathed, because they died as embryos?) indicate the danger in Lojban of universal claims even when restricted. In English we are prone to say that “Everyone says” or that “Everybody does” or that “Everything is” when in fact there are obvious counterexamples which we are ignoring for the sake of making a rhetorical point. Such statements are plain falsehoods in Lojban, unless saved by a context (such as tense) which implicitly restricts them.
+Even so, [Example 16.27](/chapter16/#example-1627 'Example 16.27.') is most probably false, since some people never experience dogbite. Examples like [Example 16.27](/chapter16/#example-1627 'Example 16.27.') and [Example 16.23](/chapter16/#example-1623 'Example 16.23.') (might there be some dogs which never have breathed, because they died as embryos?) indicate the danger in Lojban of universal claims even when restricted. In English we are prone to say that “Everyone says” or that “Everybody does” or that “Everything is” when in fact there are obvious counterexamples which we are ignoring for the sake of making a rhetorical point. Such statements are plain falsehoods in Lojban, unless saved by a context (such as tense) which implicitly restricts them.
 
-How can we express [Example 16.27](/chapter16/#example-1627 "Example 16.27.") in Lojban without a prenex? Since it is the order in which variables appear that matters, we can say:
+How can we express [Example 16.27](/chapter16/#example-1627 'Example 16.27.') in Lojban without a prenex? Since it is the order in which variables appear that matters, we can say:
 
 ##### Example 16.30.
 
@@ -417,9 +417,9 @@ How can we express [Example 16.27](/chapter16/#example-1627 "Example 16.27.") in
 
 :::
 
-using the conversion operator *[se](/glossary/?mode=exact&word=se)* (explained in [Section 5.11](/chapter05/#511-conversion-of-simple-selbri "5.11. Conversion of simple selbri")) to change the selbri *[batci](/glossary/?mode=exact&word=batci)* (“bites”) into *se batci* (“is bitten by”). The translation given in [Example 16.28](/chapter16/#example-1628 "Example 16.28.") uses the corresponding strategy in English, since English does not have prenexes (except in strained “logician's English”). This implies that a sentence with both a universal and an existential variable can't be freely converted with *[se](/glossary/?mode=exact&word=se)*; one must be careful to preserve the order of the variables.
+using the conversion operator _[se](/glossary/?mode=exact&word=se)_ (explained in [Section 5.11](/chapter05/#511-conversion-of-simple-selbri '5.11. Conversion of simple selbri')) to change the selbri _[batci](/glossary/?mode=exact&word=batci)_ (“bites”) into _se batci_ (“is bitten by”). The translation given in [Example 16.28](/chapter16/#example-1628 'Example 16.28.') uses the corresponding strategy in English, since English does not have prenexes (except in strained “logician's English”). This implies that a sentence with both a universal and an existential variable can't be freely converted with _[se](/glossary/?mode=exact&word=se)_; one must be careful to preserve the order of the variables.
 
-If a variable occurs more than once, then any *[ro](/glossary/?mode=exact&word=ro)* or *[poi](/glossary/?mode=exact&word=poi)* decorations are moved only to the first occurrence of the variable when the prenex is dropped. For example,
+If a variable occurs more than once, then any _[ro](/glossary/?mode=exact&word=ro)_ or _[poi](/glossary/?mode=exact&word=poi)_ decorations are moved only to the first occurrence of the variable when the prenex is dropped. For example,
 
 ##### Example 16.31.
 
@@ -434,7 +434,7 @@ If a variable occurs more than once, then any *[ro](/glossary/?mode=exact&word=r
 
 This is a weapon for someone to use against himself/herself.
 
-(in which *[di](/glossary/?mode=exact&word=di)* is used rather than *[da](/glossary/?mode=exact&word=da)* just for variety) loses its prenex as follows:
+(in which _[di](/glossary/?mode=exact&word=di)_ is used rather than _[da](/glossary/?mode=exact&word=da)_ just for variety) loses its prenex as follows:
 
 ##### Example 16.32.
 
@@ -451,7 +451,7 @@ As the examples in this section show, dropping the prenex makes for terseness of
 
 ## 16.6. Variables with generalized quantifiers
 
-So far, we have seen variables with either nothing in front, or with the cmavo *[ro](/glossary/?mode=exact&word=ro)* in front. Now *[ro](/glossary/?mode=exact&word=ro)* is a Lojban number, and means “all”; thus *ro prenu* means “all persons”, just as *re prenu* means “two persons”. In fact, unadorned *[da](/glossary/?mode=exact&word=da)* is also taken to have an implicit number in front of it, namely *[su'o](/glossary/?mode=exact&word=su%27o)*, which means “at least one”. Why is this? Consider [Example 16.9](/chapter16/#example-169 "Example 16.9.") again, this time with an explicit *[su'o](/glossary/?mode=exact&word=su%27o)*:
+So far, we have seen variables with either nothing in front, or with the cmavo _[ro](/glossary/?mode=exact&word=ro)_ in front. Now _[ro](/glossary/?mode=exact&word=ro)_ is a Lojban number, and means “all”; thus _ro prenu_ means “all persons”, just as _re prenu_ means “two persons”. In fact, unadorned _[da](/glossary/?mode=exact&word=da)_ is also taken to have an implicit number in front of it, namely _[su'o](/glossary/?mode=exact&word=su%27o)_, which means “at least one”. Why is this? Consider [Example 16.9](/chapter16/#example-169 'Example 16.9.') again, this time with an explicit _[su'o](/glossary/?mode=exact&word=su%27o)_:
 
 ##### Example 16.33.
 
@@ -466,9 +466,9 @@ So far, we have seen variables with either nothing in front, or with the cmavo *
 
 Something sees me.
 
-From this version of [Example 16.9](/chapter16/#example-169 "Example 16.9."), we understand the speaker's claim to be that of all the things that there are, at least one of them sees him or her. The corresponding universal claim, [Example 16.16](/chapter16/#example-1616 "Example 16.16."), says that of all the things that exist, every one of them can see the speaker.
+From this version of [Example 16.9](/chapter16/#example-169 'Example 16.9.'), we understand the speaker's claim to be that of all the things that there are, at least one of them sees him or her. The corresponding universal claim, [Example 16.16](/chapter16/#example-1616 'Example 16.16.'), says that of all the things that exist, every one of them can see the speaker.
 
-Any other number can be used instead of *[ro](/glossary/?mode=exact&word=ro)* or *[su'o](/glossary/?mode=exact&word=su%27o)* to precede a variable. Then we get claims like:
+Any other number can be used instead of _[ro](/glossary/?mode=exact&word=ro)_ or _[su'o](/glossary/?mode=exact&word=su%27o)_ to precede a variable. Then we get claims like:
 
 ##### Example 16.34.
 
@@ -496,9 +496,9 @@ This means that exactly two things, no more or less, saw the speaker on the rele
 
 :::
 
-which would be false if nothing, or only one thing, saw the speaker, but not otherwise. We note the *[su'o](/glossary/?mode=exact&word=su%27o)* here meaning “at least”; *[su'o](/glossary/?mode=exact&word=su%27o)* by itself is short for *su'opa* where *[pa](/glossary/?mode=exact&word=pa)* means “one”, as is explained in [Section 18.9](/chapter18/#189-approximation-and-inexact-numbers "18.9. Approximation and inexact numbers").
+which would be false if nothing, or only one thing, saw the speaker, but not otherwise. We note the _[su'o](/glossary/?mode=exact&word=su%27o)_ here meaning “at least”; _[su'o](/glossary/?mode=exact&word=su%27o)_ by itself is short for _su'opa_ where _[pa](/glossary/?mode=exact&word=pa)_ means “one”, as is explained in [Section 18.9](/chapter18/#189-approximation-and-inexact-numbers '18.9. Approximation and inexact numbers').
 
-The prenex may be removed from [Example 16.34](/chapter16/#example-1634 "Example 16.34.") and [Example 16.35](/chapter16/#example-1635 "Example 16.35.") as from the others, leading to:
+The prenex may be removed from [Example 16.34](/chapter16/#example-1634 'Example 16.34.') and [Example 16.35](/chapter16/#example-1635 'Example 16.35.') as from the others, leading to:
 
 ##### Example 16.36.
 
@@ -524,9 +524,9 @@ and
 
 :::
 
-respectively, subject to the rules prescribed in [Section 16.5](/chapter16/#165-dropping-the-prenex "16.5. Dropping the prenex").
+respectively, subject to the rules prescribed in [Section 16.5](/chapter16/#165-dropping-the-prenex '16.5. Dropping the prenex').
 
-Now we can explain the constructions *ro prenu* for “all persons” and *re prenu* for “two persons” which were casually mentioned at the beginning of this Section. In fact, *ro prenu*, a so-called “indefinite description”, is shorthand for *ro DA poi prenu*, where “DA” represents a fictitious variable that hasn't been used yet and will not be used in future. (Even if all three of *[da](/glossary/?mode=exact&word=da)*, *[de](/glossary/?mode=exact&word=de)*, and *[di](/glossary/?mode=exact&word=di)* have been used up, it does not matter, for there are ways of getting more variables, discussed in [Section 16.14](/chapter16/#1614-a-few-notes-on-variables "16.14. A few notes on variables").) So in fact
+Now we can explain the constructions _ro prenu_ for “all persons” and _re prenu_ for “two persons” which were casually mentioned at the beginning of this Section. In fact, _ro prenu_, a so-called “indefinite description”, is shorthand for _ro DA poi prenu_, where “DA” represents a fictitious variable that hasn't been used yet and will not be used in future. (Even if all three of _[da](/glossary/?mode=exact&word=da)_, _[de](/glossary/?mode=exact&word=de)_, and _[di](/glossary/?mode=exact&word=di)_ have been used up, it does not matter, for there are ways of getting more variables, discussed in [Section 16.14](/chapter16/#1614-a-few-notes-on-variables '16.14. A few notes on variables').) So in fact
 
 ##### Example 16.38.
 
@@ -569,7 +569,7 @@ Note that when we move more than one variable to the prenex (along with its atta
 
 ## 16.7. Grouping of quantifiers
 
-Let us consider a sentence containing two quantifier expressions neither of which is *[ro](/glossary/?mode=exact&word=ro)* or *[su'o](/glossary/?mode=exact&word=su%27o)* (remembering that *[su'o](/glossary/?mode=exact&word=su%27o)* is implicit where no explicit quantifier is given):
+Let us consider a sentence containing two quantifier expressions neither of which is _[ro](/glossary/?mode=exact&word=ro)_ or _[su'o](/glossary/?mode=exact&word=su%27o)_ (remembering that _[su'o](/glossary/?mode=exact&word=su%27o)_ is implicit where no explicit quantifier is given):
 
 ##### Example 16.41.
 
@@ -582,7 +582,7 @@ Let us consider a sentence containing two quantifier expressions neither of whic
 
 :::
 
-The question raised by [Example 16.41](/chapter16/#example-1641 "Example 16.41.") is, does each of the dogs bite the same two men, or is it possible that there are two different men per dog, for six men altogether? If the former interpretation is taken, the number of men involved is fixed at two; but if the latter, then the speaker has to be taken as saying that there might be any number of men between two and six inclusive. Let us transform [Example 16.41](/chapter16/#example-1641 "Example 16.41.") step by step as we did with [Example 16.38](/chapter16/#example-1638 "Example 16.38."):
+The question raised by [Example 16.41](/chapter16/#example-1641 'Example 16.41.') is, does each of the dogs bite the same two men, or is it possible that there are two different men per dog, for six men altogether? If the former interpretation is taken, the number of men involved is fixed at two; but if the latter, then the speaker has to be taken as saying that there might be any number of men between two and six inclusive. Let us transform [Example 16.41](/chapter16/#example-1641 'Example 16.41.') step by step as we did with [Example 16.38](/chapter16/#example-1638 'Example 16.38.'):
 
 ##### Example 16.42.
 
@@ -595,7 +595,7 @@ The question raised by [Example 16.41](/chapter16/#example-1641 "Example 16.41."
 
 :::
 
-(Note that we need separate variables *[da](/glossary/?mode=exact&word=da)* and *[de](/glossary/?mode=exact&word=de)*, because of the rule that says each indefinite description gets a variable never used before or since.)
+(Note that we need separate variables _[da](/glossary/?mode=exact&word=da)_ and _[de](/glossary/?mode=exact&word=de)_, because of the rule that says each indefinite description gets a variable never used before or since.)
 
 ##### Example 16.43.
 
@@ -623,9 +623,9 @@ How then are we to express the other interpretation, in which just two men are i
 
 :::
 
-for although we have now limited the number of men to exactly two, we end up with an indeterminate number of dogs, from three to six. The distinction is called a “scope distinction”: in [Example 16.42](/chapter16/#example-1642 "Example 16.42."), *ci gerku* is said to have wider scope than *re nanmu*, and therefore precedes it in the prenex. In [Example 16.44](/chapter16/#example-1644 "Example 16.44.") the reverse is true.
+for although we have now limited the number of men to exactly two, we end up with an indeterminate number of dogs, from three to six. The distinction is called a “scope distinction”: in [Example 16.42](/chapter16/#example-1642 'Example 16.42.'), _ci gerku_ is said to have wider scope than _re nanmu_, and therefore precedes it in the prenex. In [Example 16.44](/chapter16/#example-1644 'Example 16.44.') the reverse is true.
 
-The solution is to use a termset, which is a group of terms either joined by *[ce'e](/glossary/?mode=exact&word=ce%27e)* (of selma'o CEhE) between each term, or else surrounded by *[nu'i](/glossary/?mode=exact&word=nu%27i)* (of selma'o NUhI) on the front and *[nu'u](/glossary/?mode=exact&word=nu%27u)* (of selma'o NUhU) on the rear. Terms (which are either sumti or sumti prefixed by tense or modal tags) that are grouped into a termset are understood to have equal scope:
+The solution is to use a termset, which is a group of terms either joined by _[ce'e](/glossary/?mode=exact&word=ce%27e)_ (of selma'o CEhE) between each term, or else surrounded by _[nu'i](/glossary/?mode=exact&word=nu%27i)_ (of selma'o NUhI) on the front and _[nu'u](/glossary/?mode=exact&word=nu%27u)_ (of selma'o NUhU) on the rear. Terms (which are either sumti or sumti prefixed by tense or modal tags) that are grouped into a termset are understood to have equal scope:
 
 ##### Example 16.45.
 
@@ -639,9 +639,9 @@ The solution is to use a termset, which is a group of terms either joined by *[c
 
 :::
 
-which picks out two groups, one of three dogs and the other of two men, and says that every one of the dogs bites each of the men. The second Lojban version uses forethought; note that *[nu'u](/glossary/?mode=exact&word=nu%27u)* is an elidable terminator, and in this case can be freely elided.
+which picks out two groups, one of three dogs and the other of two men, and says that every one of the dogs bites each of the men. The second Lojban version uses forethought; note that _[nu'u](/glossary/?mode=exact&word=nu%27u)_ is an elidable terminator, and in this case can be freely elided.
 
-What about descriptors, like *ci lo gerku*, *le nanmu* or *re le ci mlatu*? They too can be grouped in termsets, but usually need not be, except for the *[lo](/glossary/?mode=exact&word=lo)* case which functions like the case without a descriptor. Unless an actual quantifier precedes it, *le nanmu* means *ro le nanmu*, as is explained in [Section 6.7](/chapter06/#67-quantified-descriptions "6.7. Quantified descriptions"). Two sumti with *[ro](/glossary/?mode=exact&word=ro)* quantifiers are independent of order, so:
+What about descriptors, like _ci lo gerku_, _le nanmu_ or _re le ci mlatu_? They too can be grouped in termsets, but usually need not be, except for the _[lo](/glossary/?mode=exact&word=lo)_ case which functions like the case without a descriptor. Unless an actual quantifier precedes it, _le nanmu_ means _ro le nanmu_, as is explained in [Section 6.7](/chapter06/#67-quantified-descriptions '6.7. Quantified descriptions'). Two sumti with _[ro](/glossary/?mode=exact&word=ro)_ quantifiers are independent of order, so:
 
 ##### Example 16.46.
 
@@ -654,7 +654,7 @@ What about descriptors, like *ci lo gerku*, *le nanmu* or *re le ci mlatu*? They
 
 :::
 
-means that each of the dogs specified bites each of the men specified, for six acts of biting altogether. However, if there is an explicit quantifier before *[le](/glossary/?mode=exact&word=le)* other than *[ro](/glossary/?mode=exact&word=ro)*, the problems of this section reappear.
+means that each of the dogs specified bites each of the men specified, for six acts of biting altogether. However, if there is an explicit quantifier before _[le](/glossary/?mode=exact&word=le)_ other than _[ro](/glossary/?mode=exact&word=ro)_, the problems of this section reappear.
 
 ## 16.8. The problem of “any”
 
@@ -679,7 +679,7 @@ Using the facilities already discussed, a plausible translation might be
 
 Everyone who goes to the store walks across the field.
 
-But there is a subtle difference between [Example 16.47](/chapter16/#example-1647 "Example 16.47.") and [Example 16.48](/chapter16/#example-1648 "Example 16.48."). [Example 16.48](/chapter16/#example-1648 "Example 16.48.") tells us that, in fact, there are people who go to the store, and that they walk across the field. A sumti of the type *ro da poi klama* requires that there are things which *[klama](/glossary/?mode=exact&word=klama)*: Lojban universal claims always imply the corresponding existential claims as well. [Example 16.47](/chapter16/#example-1647 "Example 16.47."), on the other hand, does not require that there are any people who go to the store: it simply states, conditionally, that if there is anyone who goes to the store, he or she walks across the field as well. This conditional form mirrors the true Lojban translation of [Example 16.47](/chapter16/#example-1647 "Example 16.47."):
+But there is a subtle difference between [Example 16.47](/chapter16/#example-1647 'Example 16.47.') and [Example 16.48](/chapter16/#example-1648 'Example 16.48.'). [Example 16.48](/chapter16/#example-1648 'Example 16.48.') tells us that, in fact, there are people who go to the store, and that they walk across the field. A sumti of the type _ro da poi klama_ requires that there are things which _[klama](/glossary/?mode=exact&word=klama)_: Lojban universal claims always imply the corresponding existential claims as well. [Example 16.47](/chapter16/#example-1647 'Example 16.47.'), on the other hand, does not require that there are any people who go to the store: it simply states, conditionally, that if there is anyone who goes to the store, he or she walks across the field as well. This conditional form mirrors the true Lojban translation of [Example 16.47](/chapter16/#example-1647 'Example 16.47.'):
 
 ##### Example 16.49.
 
@@ -692,7 +692,7 @@ But there is a subtle difference between [Example 16.47](/chapter16/#example-164
 
 :::
 
-Although [Example 16.49](/chapter16/#example-1649 "Example 16.49.") is a universal claim as well, its universality only implies that there are objects of some sort or another in the universe of discourse. Because the claim is conditional, nothing is implied about the existence of goers-to-the-store or of walkers-on-the-field, merely that any entity which is one is also the other.
+Although [Example 16.49](/chapter16/#example-1649 'Example 16.49.') is a universal claim as well, its universality only implies that there are objects of some sort or another in the universe of discourse. Because the claim is conditional, nothing is implied about the existence of goers-to-the-store or of walkers-on-the-field, merely that any entity which is one is also the other.
 
 There is another use of “any” in English that is not universal but existential. Consider
 
@@ -700,7 +700,7 @@ There is another use of “any” in English that is not universal but existenti
 
 I need any box that is bigger than this one.
 
-[Example 16.50](/chapter16/#example-1650 "Example 16.50.") does not at all mean that I need every box bigger than this one, for indeed I do not; I require only one box. But the naive translation
+[Example 16.50](/chapter16/#example-1650 'Example 16.50.') does not at all mean that I need every box bigger than this one, for indeed I do not; I require only one box. But the naive translation
 
 ##### Example 16.51.
 
@@ -726,7 +726,7 @@ does not work either, because it asserts that there really is such a box, as the
 
 :::
 
-What to do? Well, the x2 place of *[nitcu](/glossary/?mode=exact&word=nitcu)* can be filled with an event as well as an object, and in fact [Example 16.51](/chapter16/#example-1651 "Example 16.51.") can also be paraphrased as:
+What to do? Well, the x2 place of _[nitcu](/glossary/?mode=exact&word=nitcu)_ can be filled with an event as well as an object, and in fact [Example 16.51](/chapter16/#example-1651 'Example 16.51.') can also be paraphrased as:
 
 ##### Example 16.53.
 
@@ -739,7 +739,7 @@ What to do? Well, the x2 place of *[nitcu](/glossary/?mode=exact&word=nitcu)* ca
 
 :::
 
-Rewritten using variables, [Example 16.53](/chapter16/#example-1653 "Example 16.53.") becomes
+Rewritten using variables, [Example 16.53](/chapter16/#example-1653 'Example 16.53.') becomes
 
 ##### Example 16.54.
 
@@ -765,19 +765,19 @@ So we see that a prenex can be attached to a bridi that is within a sentence. By
 
 :::
 
-But what are the implications of [Example 16.53](/chapter16/#example-1653 "Example 16.53.") and [Example 16.55](/chapter16/#example-1655 "Example 16.55.")? The main difference is that in [Example 16.55](/chapter16/#example-1655 "Example 16.55."), the *[da](/glossary/?mode=exact&word=da)* is said to exist in the real world of the outer bridi; but in [Example 16.53](/chapter16/#example-1653 "Example 16.53."), the existence is only within the inner bridi, which is a mere event that need not necessarily come to pass. So [Example 16.55](/chapter16/#example-1655 "Example 16.55.") means
+But what are the implications of [Example 16.53](/chapter16/#example-1653 'Example 16.53.') and [Example 16.55](/chapter16/#example-1655 'Example 16.55.')? The main difference is that in [Example 16.55](/chapter16/#example-1655 'Example 16.55.'), the _[da](/glossary/?mode=exact&word=da)_ is said to exist in the real world of the outer bridi; but in [Example 16.53](/chapter16/#example-1653 'Example 16.53.'), the existence is only within the inner bridi, which is a mere event that need not necessarily come to pass. So [Example 16.55](/chapter16/#example-1655 'Example 16.55.') means
 
 ##### Example 16.56.
 
 There's a box, bigger than this one, that I need
 
-which is what [Example 16.52](/chapter16/#example-1652 "Example 16.52.") says, whereas [Example 16.53](/chapter16/#example-1653 "Example 16.53.") turns out to be an effective translation of our original [Example 16.47](/chapter16/#example-1647 "Example 16.47."). So uses of “any” that aren't universal end up being reflected by variables bound in the prenex of a subordinate bridi.
+which is what [Example 16.52](/chapter16/#example-1652 'Example 16.52.') says, whereas [Example 16.53](/chapter16/#example-1653 'Example 16.53.') turns out to be an effective translation of our original [Example 16.47](/chapter16/#example-1647 'Example 16.47.'). So uses of “any” that aren't universal end up being reflected by variables bound in the prenex of a subordinate bridi.
 
 ## 16.9. Negation boundaries
 
-This section, as well as [Section 16.10](/chapter16/#1610-bridi-negation-and-logical-connectives "16.10. bridi negation and logical connectives") through [Section 16.12](/chapter16/#1612-logical-connectives-and-demorgans-law "16.12. Logical Connectives and DeMorgan's Law"), are in effect a continuation of [Chapter 15](/chapter15/ "Chapter 15. “No” Problems: On Lojban Negation"), introducing features of Lojban negation that require an understanding of prenexes and variables. In the examples below, “there is a Y” and the like must be understood as “there is at least one Y, possibly more”.
+This section, as well as [Section 16.10](/chapter16/#1610-bridi-negation-and-logical-connectives '16.10. bridi negation and logical connectives') through [Section 16.12](/chapter16/#1612-logical-connectives-and-demorgans-law "16.12. Logical Connectives and DeMorgan's Law"), are in effect a continuation of [Chapter 15](/chapter15/ 'Chapter 15. “No” Problems: On Lojban Negation'), introducing features of Lojban negation that require an understanding of prenexes and variables. In the examples below, “there is a Y” and the like must be understood as “there is at least one Y, possibly more”.
 
-As explained in [Section 15.2](/chapter15/#152-bridi-negation "15.2. bridi negation"), the negation of a bridi is usually accomplished by inserting *[na](/glossary/?mode=exact&word=na)* at the beginning of the selbri:
+As explained in [Section 15.2](/chapter15/#152-bridi-negation '15.2. bridi negation'), the negation of a bridi is usually accomplished by inserting _[na](/glossary/?mode=exact&word=na)_ at the beginning of the selbri:
 
 ##### Example 16.57.
 
@@ -793,9 +793,9 @@ As explained in [Section 15.2](/chapter15/#152-bridi-negation "15.2. bridi negat
 It is false that I go to the store.  
 I don't go to the store.
 
-The other form of bridi negation is expressed by using the compound cmavo *naku* in the prenex, which is identified and compounded by the lexer before looking at the sentence grammar. In Lojban grammar, *naku* is then treated like a sumti. In a prenex, *naku* means precisely the same thing as the logician's “it is not the case that” in a similar English context. (Outside of a prenex, *naku* is also grammatically treated as a single entity – the equivalent of a sumti – but does not have this exact meaning; we'll discuss these other situations in [Section 16.11](/chapter16/#1611-using-naku-outside-a-prenex "16.11. Using naku outside a prenex").)
+The other form of bridi negation is expressed by using the compound cmavo _naku_ in the prenex, which is identified and compounded by the lexer before looking at the sentence grammar. In Lojban grammar, _naku_ is then treated like a sumti. In a prenex, _naku_ means precisely the same thing as the logician's “it is not the case that” in a similar English context. (Outside of a prenex, _naku_ is also grammatically treated as a single entity – the equivalent of a sumti – but does not have this exact meaning; we'll discuss these other situations in [Section 16.11](/chapter16/#1611-using-naku-outside-a-prenex '16.11. Using naku outside a prenex').)
 
-To represent a bridi negation using a prenex, remove the *[na](/glossary/?mode=exact&word=na)* from before the selbri and place *naku* at the left end of the prenex. This form is called “external bridi negation”, as opposed to “internal bridi negation” using *[na](/glossary/?mode=exact&word=na)*. The prenex version of [Example 16.57](/chapter16/#example-1657 "Example 16.57.") is
+To represent a bridi negation using a prenex, remove the _[na](/glossary/?mode=exact&word=na)_ from before the selbri and place _naku_ at the left end of the prenex. This form is called “external bridi negation”, as opposed to “internal bridi negation” using _[na](/glossary/?mode=exact&word=na)_. The prenex version of [Example 16.57](/chapter16/#example-1657 'Example 16.57.') is
 
 ##### Example 16.58.
 
@@ -810,7 +810,7 @@ To represent a bridi negation using a prenex, remove the *[na](/glossary/?mode=e
 
 It is false that: John comes.
 
-However, *naku* can appear at other points in the prenex as well. Compare
+However, _naku_ can appear at other points in the prenex as well. Compare
 
 ##### Example 16.59.
 
@@ -888,7 +888,7 @@ The simplest form of bridi negation to interpret is one where the negation term 
 It is false that: everybody loves at least one thing.  
 (At least) someone doesn't love anything.
 
-the negation of [Example 16.61](/chapter16/#example-1661 "Example 16.61."), and
+the negation of [Example 16.61](/chapter16/#example-1661 'Example 16.61.'), and
 
 ##### Example 16.64.
 
@@ -904,9 +904,9 @@ the negation of [Example 16.61](/chapter16/#example-1661 "Example 16.61."), and
 It is false that: there is at least one thing that is loved by everybody.  
 There isn't any one thing that everybody loves.
 
-the negation of [Example 16.62](/chapter16/#example-1662 "Example 16.62.").
+the negation of [Example 16.62](/chapter16/#example-1662 'Example 16.62.').
 
-The rules of formal logic require that, to move a negation boundary within a prenex, you must “invert any quantifier” that the negation boundary passes across. Inverting a quantifier means that any *[ro](/glossary/?mode=exact&word=ro)* (all) is changed to *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one) and vice versa. Thus, [Example 16.63](/chapter16/#example-1663 "Example 16.63.") and [Example 16.64](/chapter16/#example-1664 "Example 16.64.") can be restated as, respectively:
+The rules of formal logic require that, to move a negation boundary within a prenex, you must “invert any quantifier” that the negation boundary passes across. Inverting a quantifier means that any _[ro](/glossary/?mode=exact&word=ro)_ (all) is changed to _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one) and vice versa. Thus, [Example 16.63](/chapter16/#example-1663 'Example 16.63.') and [Example 16.64](/chapter16/#example-1664 'Example 16.64.') can be restated as, respectively:
 
 ##### Example 16.65.
 
@@ -966,9 +966,9 @@ and
 
 For each thing there is someone who doesn't love it.
 
-Investigation will show that, indeed, each transformation preserves the meanings of [Example 16.63](/chapter16/#example-1663 "Example 16.63.") and [Example 16.64](/chapter16/#example-1664 "Example 16.64.").
+Investigation will show that, indeed, each transformation preserves the meanings of [Example 16.63](/chapter16/#example-1663 'Example 16.63.') and [Example 16.64](/chapter16/#example-1664 'Example 16.64.').
 
-The quantifier *[no](/glossary/?mode=exact&word=no)* (meaning “zero of”) also involves a negation boundary. To transform a bridi containing a variable quantified with *[no](/glossary/?mode=exact&word=no)*, we must first expand it. Consider
+The quantifier _[no](/glossary/?mode=exact&word=no)_ (meaning “zero of”) also involves a negation boundary. To transform a bridi containing a variable quantified with _[no](/glossary/?mode=exact&word=no)_, we must first expand it. Consider
 
 ##### Example 16.69.
 
@@ -998,7 +998,7 @@ which is negated by:
 
 It is false that there is nobody who loves everything.
 
-We can simplify [Example 16.70](/chapter16/#example-1670 "Example 16.70.") by transforming the prenex. To move the negation phrase within the prenex, we must first expand the *[no](/glossary/?mode=exact&word=no)* quantifier. Thus “for no x” means the same thing as “it is false for some x”, and the corresponding Lojban *[noda](/glossary/?mode=exact&word=noda)* can be replaced by *naku su'oda*. Making this substitution, we get:
+We can simplify [Example 16.70](/chapter16/#example-1670 'Example 16.70.') by transforming the prenex. To move the negation phrase within the prenex, we must first expand the _[no](/glossary/?mode=exact&word=no)_ quantifier. Thus “for no x” means the same thing as “it is false for some x”, and the corresponding Lojban _[noda](/glossary/?mode=exact&word=noda)_ can be replaced by _naku su'oda_. Making this substitution, we get:
 
 ##### Example 16.71.
 
@@ -1028,27 +1028,27 @@ Adjacent pairs of negation boundaries in the prenex can be dropped, so this mean
 
 At least one person loves everything.
 
-which is clearly the desired contradiction of [Example 16.69](/chapter16/#example-1669 "Example 16.69.").
+which is clearly the desired contradiction of [Example 16.69](/chapter16/#example-1669 'Example 16.69.').
 
 The interactions between quantifiers and negation mean that you cannot eliminate double negatives that are not adjacent. You must first move the negation phrases so that they are adjacent, inverting any quantifiers they cross, and then the double negative can be eliminated.
 
 ## 16.10. bridi negation and logical connectives
 
-A complete discussion of logical connectives appears in [Chapter 14](/chapter14/ "Chapter 14. If Wishes Were Horses: The Lojban Connective System"). What is said here is intentionally quite incomplete and makes several oversimplifications.
+A complete discussion of logical connectives appears in [Chapter 14](/chapter14/ 'Chapter 14. If Wishes Were Horses: The Lojban Connective System'). What is said here is intentionally quite incomplete and makes several oversimplifications.
 
 A logical connective is a cmavo or compound cmavo. In this chapter, we will make use of the logical connectives “and” and “or” (where “or” really means “and/or”, “either or both”). The following simplified recipes explain how to make some logical connectives:
 
-- To logically connect two Lojban sumti with “and”, put them both in the bridi and separate them with the cmavo *[e](/glossary/?mode=exact&word=e)*.
+- To logically connect two Lojban sumti with “and”, put them both in the bridi and separate them with the cmavo _[e](/glossary/?mode=exact&word=e)_.
 
-- To logically connect two Lojban bridi with “and”, replace the regular separator cmavo *[i](/glossary/?mode=exact&word=i)* with the compound cmavo *[.ije](/glossary/?mode=exact&word=ije)*.
+- To logically connect two Lojban bridi with “and”, replace the regular separator cmavo _[i](/glossary/?mode=exact&word=i)_ with the compound cmavo _[.ije](/glossary/?mode=exact&word=ije)_.
 
-- To logically connect two Lojban sumti with “or”, put them both in the bridi and separate them with the cmavo *[a](/glossary/?mode=exact&word=a)*.
+- To logically connect two Lojban sumti with “or”, put them both in the bridi and separate them with the cmavo _[a](/glossary/?mode=exact&word=a)_.
 
-- To logically connect two Lojban bridi with “or”, replace the regular separator cmavo *[i](/glossary/?mode=exact&word=i)* with the compound cmavo *[.ija](/glossary/?mode=exact&word=ija)*.
+- To logically connect two Lojban bridi with “or”, replace the regular separator cmavo _[i](/glossary/?mode=exact&word=i)_ with the compound cmavo _[.ija](/glossary/?mode=exact&word=ija)_.
 
-More complex logical connectives also exist; in particular, one may place *[na](/glossary/?mode=exact&word=na)* before *[e](/glossary/?mode=exact&word=e)* or *[a](/glossary/?mode=exact&word=a)*, or between *[i](/glossary/?mode=exact&word=i)* and *[je](/glossary/?mode=exact&word=je)* or *[ja](/glossary/?mode=exact&word=ja)*; likewise, one may place *[nai](/glossary/?mode=exact&word=nai)* at the end of a connective. Both *[na](/glossary/?mode=exact&word=na)* and *[nai](/glossary/?mode=exact&word=nai)* have negative effects on the sumti or bridi being connected. Specifically, *[na](/glossary/?mode=exact&word=na)* negates the first or left-hand sumti or bridi, and *[nai](/glossary/?mode=exact&word=nai)* negates the second or right-hand one.
+More complex logical connectives also exist; in particular, one may place _[na](/glossary/?mode=exact&word=na)_ before _[e](/glossary/?mode=exact&word=e)_ or _[a](/glossary/?mode=exact&word=a)_, or between _[i](/glossary/?mode=exact&word=i)_ and _[je](/glossary/?mode=exact&word=je)_ or _[ja](/glossary/?mode=exact&word=ja)_; likewise, one may place _[nai](/glossary/?mode=exact&word=nai)_ at the end of a connective. Both _[na](/glossary/?mode=exact&word=na)_ and _[nai](/glossary/?mode=exact&word=nai)_ have negative effects on the sumti or bridi being connected. Specifically, _[na](/glossary/?mode=exact&word=na)_ negates the first or left-hand sumti or bridi, and _[nai](/glossary/?mode=exact&word=nai)_ negates the second or right-hand one.
 
-Whenever a logical connective occurs in a sentence, that sentence can be expanded into two sentences by repeating the common terms and joining the sentences by a logical connective beginning with *[i](/glossary/?mode=exact&word=i)*. Thus the following sentence:
+Whenever a logical connective occurs in a sentence, that sentence can be expanded into two sentences by repeating the common terms and joining the sentences by a logical connective beginning with _[i](/glossary/?mode=exact&word=i)_. Thus the following sentence:
 
 ##### Example 16.73.
 
@@ -1078,7 +1078,7 @@ can be expanded to:
 
 I come here, and, you come here.
 
-The same type of expansion can be performed for any logical connective, with any valid combination of *[na](/glossary/?mode=exact&word=na)* or *[nai](/glossary/?mode=exact&word=nai)* attached. No change in meaning occurs under such a transformation.
+The same type of expansion can be performed for any logical connective, with any valid combination of _[na](/glossary/?mode=exact&word=na)_ or _[nai](/glossary/?mode=exact&word=nai)_ attached. No change in meaning occurs under such a transformation.
 
 Clearly, if we know what negation means in the expanded sentence forms, then we know what it means in all of the other forms. But what does negation mean between sentences?
 
@@ -1125,7 +1125,7 @@ and then into prenex form as:
 
 For each thing: I love it, and it is false that you love (the same) it.
 
-By the rules of predicate logic, the *[ro](/glossary/?mode=exact&word=ro)* quantifier on *[da](/glossary/?mode=exact&word=da)* has scope over both sentences. That is, once you've picked a value for *[da](/glossary/?mode=exact&word=da)* for the first sentence, it stays the same for both sentences. (The *[da](/glossary/?mode=exact&word=da)* continues with the same fixed value until a new paragraph or a new prenex resets the meaning.)
+By the rules of predicate logic, the _[ro](/glossary/?mode=exact&word=ro)_ quantifier on _[da](/glossary/?mode=exact&word=da)_ has scope over both sentences. That is, once you've picked a value for _[da](/glossary/?mode=exact&word=da)_ for the first sentence, it stays the same for both sentences. (The _[da](/glossary/?mode=exact&word=da)_ continues with the same fixed value until a new paragraph or a new prenex resets the meaning.)
 
 Thus the following example has the indicated translation:
 
@@ -1144,10 +1144,10 @@ There is something that I love that you don't.
 
 If you remember only two rules for prenex manipulation of negations, you won't go wrong:
 
-- Within a prenex, whenever you move *naku* past a bound variable (da, de, di, etc.), you must invert the quantifier.
-- A *[na](/glossary/?mode=exact&word=na)* before the selbri is always transformed into a *naku* at the left-hand end of the prenex, and vice versa.
+- Within a prenex, whenever you move _naku_ past a bound variable (da, de, di, etc.), you must invert the quantifier.
+- A _[na](/glossary/?mode=exact&word=na)_ before the selbri is always transformed into a _naku_ at the left-hand end of the prenex, and vice versa.
 
-## 16.11. Using *naku* outside a prenex
+## 16.11. Using _naku_ outside a prenex
 
 Let us consider the English sentence
 
@@ -1155,7 +1155,7 @@ Let us consider the English sentence
 
 Some children do not go to school.
 
-We cannot express this directly with *[na](/glossary/?mode=exact&word=na)*; the apparently obvious translation
+We cannot express this directly with _[na](/glossary/?mode=exact&word=na)_; the apparently obvious translation
 
 ##### Example 16.80.
 
@@ -1183,7 +1183,7 @@ when converted to the external negation form produces:
 
 All children don't go to some school (not just some children).
 
-Lojban provides a negation form which more closely emulates natural language negation. This involves putting *naku* before the selbri, instead of a *[na](/glossary/?mode=exact&word=na)*. *naku* is clearly a contradictory negation, given its parallel with prenex bridi negation. Using *naku*, [Example 16.79](/chapter16/#example-1679 "Example 16.79.") can be expressed as:
+Lojban provides a negation form which more closely emulates natural language negation. This involves putting _naku_ before the selbri, instead of a _[na](/glossary/?mode=exact&word=na)_. _naku_ is clearly a contradictory negation, given its parallel with prenex bridi negation. Using _naku_, [Example 16.79](/chapter16/#example-1679 'Example 16.79.') can be expressed as:
 
 ##### Example 16.82.
 
@@ -1198,9 +1198,9 @@ Lojban provides a negation form which more closely emulates natural language neg
 
 Some children don't go to a school.
 
-Although it is not technically a sumti, *naku* can be used in most of the places where a sumti may appear. We'll see what this means in a moment.
+Although it is not technically a sumti, _naku_ can be used in most of the places where a sumti may appear. We'll see what this means in a moment.
 
-When you use *naku* within a bridi, you are explicitly creating a negation boundary. As explained in [Section 16.9](/chapter16/#169-negation-boundaries "16.9. Negation boundaries"), when a prenex negation boundary expressed by *naku* moves past a quantifier, the quantifier has to be inverted. The same is true for *naku* in the bridi proper. We can move *naku* to any place in the sentence where a sumti can go, inverting any quantifiers that the negation boundary crosses. Thus, the following are equivalent to [Example 16.82](/chapter16/#example-1682 "Example 16.82.") (no good English translations exist):
+When you use _naku_ within a bridi, you are explicitly creating a negation boundary. As explained in [Section 16.9](/chapter16/#169-negation-boundaries '16.9. Negation boundaries'), when a prenex negation boundary expressed by _naku_ moves past a quantifier, the quantifier has to be inverted. The same is true for _naku_ in the bridi proper. We can move _naku_ to any place in the sentence where a sumti can go, inverting any quantifiers that the negation boundary crosses. Thus, the following are equivalent to [Example 16.82](/chapter16/#example-1682 'Example 16.82.') (no good English translations exist):
 
 ##### Example 16.83.
 
@@ -1238,9 +1238,9 @@ Some children don't go to (some) school(s).
 
 It is false that all children go to some school(s).
 
-In [Example 16.83](/chapter16/#example-1683 "Example 16.83."), we moved the negation boundary rightward across the quantifier of *[de](/glossary/?mode=exact&word=de)*, forcing us to invert it. In [Example 16.85](/chapter16/#example-1685 "Example 16.85.") we moved the negation boundary across the quantifier of *[da](/glossary/?mode=exact&word=da)*, forcing us to invert it instead. [Example 16.84](/chapter16/#example-1684 "Example 16.84.") merely switched the selbri and the negation boundary, with no effect on the quantifiers.
+In [Example 16.83](/chapter16/#example-1683 'Example 16.83.'), we moved the negation boundary rightward across the quantifier of _[de](/glossary/?mode=exact&word=de)_, forcing us to invert it. In [Example 16.85](/chapter16/#example-1685 'Example 16.85.') we moved the negation boundary across the quantifier of _[da](/glossary/?mode=exact&word=da)_, forcing us to invert it instead. [Example 16.84](/chapter16/#example-1684 'Example 16.84.') merely switched the selbri and the negation boundary, with no effect on the quantifiers.
 
-The same rules apply if you rearrange the sentence so that the quantifier crosses an otherwise fixed negation. You can't just convert the selbri of [Example 16.82](/chapter16/#example-1682 "Example 16.82.") and rearrange the sumti to produce
+The same rules apply if you rearrange the sentence so that the quantifier crosses an otherwise fixed negation. You can't just convert the selbri of [Example 16.82](/chapter16/#example-1682 'Example 16.82.') and rearrange the sumti to produce
 
 ##### Example 16.86.
 
@@ -1254,9 +1254,9 @@ The same rules apply if you rearrange the sentence so that the quantifier crosse
 
 Some schools aren't gone-to-by every child.
 
-or rather, [Example 16.86](/chapter16/#example-1686 "Example 16.86.") means something completely different from [Example 16.82](/chapter16/#example-1682 "Example 16.82."). Conversion with *[se](/glossary/?mode=exact&word=se)* under *naku* negation is not symmetric; not all sumti are treated identically, and some sumti are not invariant under conversion. Thus, internal negation with *naku* is considered an advanced technique, used to achieve stylistic compatibility with natural languages.
+or rather, [Example 16.86](/chapter16/#example-1686 'Example 16.86.') means something completely different from [Example 16.82](/chapter16/#example-1682 'Example 16.82.'). Conversion with _[se](/glossary/?mode=exact&word=se)_ under _naku_ negation is not symmetric; not all sumti are treated identically, and some sumti are not invariant under conversion. Thus, internal negation with _naku_ is considered an advanced technique, used to achieve stylistic compatibility with natural languages.
 
-It isn't always easy to see which quantifiers have to be inverted in a sentence. [Example 16.82](/chapter16/#example-1682 "Example 16.82.") is identical in meaning to:
+It isn't always easy to see which quantifiers have to be inverted in a sentence. [Example 16.82](/chapter16/#example-1682 'Example 16.82.') is identical in meaning to:
 
 ##### Example 16.87.
 
@@ -1269,9 +1269,9 @@ It isn't always easy to see which quantifiers have to be inverted in a sentence.
 
 :::
 
-but in [Example 16.87](/chapter16/#example-1687 "Example 16.87."), the bound variables *[da](/glossary/?mode=exact&word=da)* and *[de](/glossary/?mode=exact&word=de)* have been hidden.
+but in [Example 16.87](/chapter16/#example-1687 'Example 16.87.'), the bound variables _[da](/glossary/?mode=exact&word=da)_ and _[de](/glossary/?mode=exact&word=de)_ have been hidden.
 
-It is trivial to export an internal bridi negation expressed with *[na](/glossary/?mode=exact&word=na)* to the prenex, as we saw in [Section 16.9](/chapter16/#169-negation-boundaries "16.9. Negation boundaries"); you just move it to the left end of the prenex. In comparison, it is non-trivial to export a *naku* to the prenex because of the quantifiers. The rules for exporting *naku* require that you export all of the quantified variables (implicit or explicit) along with *naku*, and you must export them from left to right, in the same order that they appear in the sentence. Thus [Example 16.82](/chapter16/#example-1682 "Example 16.82.") goes into prenex form as:
+It is trivial to export an internal bridi negation expressed with _[na](/glossary/?mode=exact&word=na)_ to the prenex, as we saw in [Section 16.9](/chapter16/#169-negation-boundaries '16.9. Negation boundaries'); you just move it to the left end of the prenex. In comparison, it is non-trivial to export a _naku_ to the prenex because of the quantifiers. The rules for exporting _naku_ require that you export all of the quantified variables (implicit or explicit) along with _naku_, and you must export them from left to right, in the same order that they appear in the sentence. Thus [Example 16.82](/chapter16/#example-1682 'Example 16.82.') goes into prenex form as:
 
 ##### Example 16.88.
 
@@ -1284,7 +1284,7 @@ It is trivial to export an internal bridi negation expressed with *[na](/glossar
 
 :::
 
-We can now move the *naku* to the left end of the prenex, getting a contradictory negation that can be expressed with *[na](/glossary/?mode=exact&word=na)*:
+We can now move the _naku_ to the left end of the prenex, getting a contradictory negation that can be expressed with _[na](/glossary/?mode=exact&word=na)_:
 
 ##### Example 16.89.
 
@@ -1324,7 +1324,7 @@ or more briefly
 
 :::
 
-As noted in [Section 16.5](/chapter16/#165-dropping-the-prenex "16.5. Dropping the prenex"), a sentence with two different quantified variables, such as [Example 16.91](/chapter16/#example-1691 "Example 16.91."), cannot always be converted with *[se](/glossary/?mode=exact&word=se)* without first exporting the quantified variables. When the variables have been exported, the sentence proper can be converted, but the quantifier order in the prenex must remain unchanged:
+As noted in [Section 16.5](/chapter16/#165-dropping-the-prenex '16.5. Dropping the prenex'), a sentence with two different quantified variables, such as [Example 16.91](/chapter16/#example-1691 'Example 16.91.'), cannot always be converted with _[se](/glossary/?mode=exact&word=se)_ without first exporting the quantified variables. When the variables have been exported, the sentence proper can be converted, but the quantifier order in the prenex must remain unchanged:
 
 ##### Example 16.92.
 
@@ -1337,33 +1337,33 @@ As noted in [Section 16.5](/chapter16/#165-dropping-the-prenex "16.5. Dropping t
 
 :::
 
-While you can't freely convert with *[se](/glossary/?mode=exact&word=se)* when you have two quantified variables in a sentence, you can still freely move sumti to either side of the selbri, as long as the order isn't changed. If you use *[na](/glossary/?mode=exact&word=na)* negation in such a sentence, nothing special need be done. If you use *naku* negation, then quantified variables that cross the negation boundary must be inverted.
+While you can't freely convert with _[se](/glossary/?mode=exact&word=se)_ when you have two quantified variables in a sentence, you can still freely move sumti to either side of the selbri, as long as the order isn't changed. If you use _[na](/glossary/?mode=exact&word=na)_ negation in such a sentence, nothing special need be done. If you use _naku_ negation, then quantified variables that cross the negation boundary must be inverted.
 
-Clearly, if all of Lojban negation was built on *naku* negation instead of *[na](/glossary/?mode=exact&word=na)* negation, logical manipulation in Lojban would be as difficult as in natural languages. In [Section 16.12](/chapter16/#1612-logical-connectives-and-demorgans-law "16.12. Logical Connectives and DeMorgan's Law"), for example, we'll discuss DeMorgan's Law, which must be used whenever a sumti with a logical connection is moved across a negation boundary.
+Clearly, if all of Lojban negation was built on _naku_ negation instead of _[na](/glossary/?mode=exact&word=na)_ negation, logical manipulation in Lojban would be as difficult as in natural languages. In [Section 16.12](/chapter16/#1612-logical-connectives-and-demorgans-law "16.12. Logical Connectives and DeMorgan's Law"), for example, we'll discuss DeMorgan's Law, which must be used whenever a sumti with a logical connection is moved across a negation boundary.
 
-Since *naku* has the grammar of a sumti, it can be placed almost anywhere a sumti can go, including *[be](/glossary/?mode=exact&word=be)* and *[bei](/glossary/?mode=exact&word=bei)* clauses; it isn't clear what these mean, and we recommend avoiding such constructs.
+Since _naku_ has the grammar of a sumti, it can be placed almost anywhere a sumti can go, including _[be](/glossary/?mode=exact&word=be)_ and _[bei](/glossary/?mode=exact&word=bei)_ clauses; it isn't clear what these mean, and we recommend avoiding such constructs.
 
-You can put multiple *naku* compounds in a sentence, each forming a separate negation boundary. Two adjacent *naku* compounds in a bridi are a double negative and cancel out:
+You can put multiple _naku_ compounds in a sentence, each forming a separate negation boundary. Two adjacent _naku_ compounds in a bridi are a double negative and cancel out:
 
 ##### Example 16.93.
 
 mi naku naku le zarci cu klama
 
-Other expressions using two *naku* compounds may or may not cancel out. If there is no quantified variable between them, then the *naku* compounds cancel.
+Other expressions using two _naku_ compounds may or may not cancel out. If there is no quantified variable between them, then the _naku_ compounds cancel.
 
-Negation with internal *naku* is clumsy and non-intuitive for logical manipulations, but then, so are the natural language features it is emulating.
+Negation with internal _naku_ is clumsy and non-intuitive for logical manipulations, but then, so are the natural language features it is emulating.
 
 ## 16.12. Logical Connectives and DeMorgan's Law
 
-DeMorgan's Law states that when a logical connective between terms falls within a negation, then expanding the negation requires a change in the connective. Thus (where “p” and “q” stand for terms or sentences) “not (p or q)” is identical to “not p and not q”, and “not (p and q)” is identical to “not p or not q”. The corresponding changes for the other two basic Lojban connectives are: “not (p equivalent to q)” is identical to “not p exclusive-or not q”, and “not (p whether-or-not q)” is identical to both “not p whether-or-not q” and “not p whether-or-not not q”. In any Lojban sentence having one of the basic connectives, you can substitute in either direction from these identities. (These basic connectives are explained in [Chapter 14](/chapter14/ "Chapter 14. If Wishes Were Horses: The Lojban Connective System").)
+DeMorgan's Law states that when a logical connective between terms falls within a negation, then expanding the negation requires a change in the connective. Thus (where “p” and “q” stand for terms or sentences) “not (p or q)” is identical to “not p and not q”, and “not (p and q)” is identical to “not p or not q”. The corresponding changes for the other two basic Lojban connectives are: “not (p equivalent to q)” is identical to “not p exclusive-or not q”, and “not (p whether-or-not q)” is identical to both “not p whether-or-not q” and “not p whether-or-not not q”. In any Lojban sentence having one of the basic connectives, you can substitute in either direction from these identities. (These basic connectives are explained in [Chapter 14](/chapter14/ 'Chapter 14. If Wishes Were Horses: The Lojban Connective System').)
 
-The effects of DeMorgan's Law on the logical connectives made by modifying the basic connectives with *[nai](/glossary/?mode=exact&word=nai)*, *[na](/glossary/?mode=exact&word=na)* and *[se](/glossary/?mode=exact&word=se)* can be derived directly from these rules; modify the basic connective for DeMorgan's Law by substituting from the above identities, and then, apply each *[nai](/glossary/?mode=exact&word=nai)*, *[na](/glossary/?mode=exact&word=na)* and *[se](/glossary/?mode=exact&word=se)* modifier of the original connectives. Cancel any double negatives that result.
+The effects of DeMorgan's Law on the logical connectives made by modifying the basic connectives with _[nai](/glossary/?mode=exact&word=nai)_, _[na](/glossary/?mode=exact&word=na)_ and _[se](/glossary/?mode=exact&word=se)_ can be derived directly from these rules; modify the basic connective for DeMorgan's Law by substituting from the above identities, and then, apply each _[nai](/glossary/?mode=exact&word=nai)_, _[na](/glossary/?mode=exact&word=na)_ and _[se](/glossary/?mode=exact&word=se)_ modifier of the original connectives. Cancel any double negatives that result.
 
-When do we apply DeMorgan's Law? Whenever we wish to “distribute” a negation over a logical connective; and, for internal *naku* negation, whenever a logical connective moves in to, or out of, the scope of a negation – when it crosses a negation boundary.
+When do we apply DeMorgan's Law? Whenever we wish to “distribute” a negation over a logical connective; and, for internal _naku_ negation, whenever a logical connective moves in to, or out of, the scope of a negation – when it crosses a negation boundary.
 
-Let us apply DeMorgan's Law to some sample sentences. These sentences make use of forethought logical connectives, which are explained in [Section 14.5](/chapter14/#145-forethought-bridi-connection "14.5. Forethought bridi connection"). It suffices to know that *[ga](/glossary/?mode=exact&word=ga)* and *[gi](/glossary/?mode=exact&word=gi)*, used before each of a pair of sumti or bridi, mean “either” and “or” respectively, and that *[ge](/glossary/?mode=exact&word=ge)* and *[gi](/glossary/?mode=exact&word=gi)* used similarly mean “both” and “and”. Furthermore, *[ga](/glossary/?mode=exact&word=ga)*, *[ge](/glossary/?mode=exact&word=ge)*, and *[gi](/glossary/?mode=exact&word=gi)* can all be suffixed with *[nai](/glossary/?mode=exact&word=nai)* to negate the bridi or sumti that follows.
+Let us apply DeMorgan's Law to some sample sentences. These sentences make use of forethought logical connectives, which are explained in [Section 14.5](/chapter14/#145-forethought-bridi-connection '14.5. Forethought bridi connection'). It suffices to know that _[ga](/glossary/?mode=exact&word=ga)_ and _[gi](/glossary/?mode=exact&word=gi)_, used before each of a pair of sumti or bridi, mean “either” and “or” respectively, and that _[ge](/glossary/?mode=exact&word=ge)_ and _[gi](/glossary/?mode=exact&word=gi)_ used similarly mean “both” and “and”. Furthermore, _[ga](/glossary/?mode=exact&word=ga)_, _[ge](/glossary/?mode=exact&word=ge)_, and _[gi](/glossary/?mode=exact&word=gi)_ can all be suffixed with _[nai](/glossary/?mode=exact&word=nai)_ to negate the bridi or sumti that follows.
 
-We have defined *[na](/glossary/?mode=exact&word=na)* and *naku zo'u* as, respectively, internal and external bridi negation. These forms being identical, the negation boundary always remains at the left end of the prenex. Thus, exporting or importing negation between external and internal bridi negation forms never requires DeMorgan's Law to be applied. [Example 16.94](/chapter16/#example-1694 "Example 16.94.") and [Example 16.95](/chapter16/#example-1695 "Example 16.95.") are exactly equivalent:
+We have defined _[na](/glossary/?mode=exact&word=na)_ and _naku zo'u_ as, respectively, internal and external bridi negation. These forms being identical, the negation boundary always remains at the left end of the prenex. Thus, exporting or importing negation between external and internal bridi negation forms never requires DeMorgan's Law to be applied. [Example 16.94](/chapter16/#example-1694 'Example 16.94.') and [Example 16.95](/chapter16/#example-1695 'Example 16.95.') are exactly equivalent:
 
 ##### Example 16.94.
 
@@ -1387,7 +1387,7 @@ We have defined *[na](/glossary/?mode=exact&word=na)* and *naku zo'u* as, respec
 
 :::
 
-It is not an acceptable logical manipulation to move a negator from the bridi level to one or more sumti. However, [Example 16.94](/chapter16/#example-1694 "Example 16.94.") and related examples are not sumti negations, but rather expand to form two logically connected sentences. In such a situation, DeMorgan's Law must be applied. For instance, [Example 16.95](/chapter16/#example-1695 "Example 16.95.") expands to:
+It is not an acceptable logical manipulation to move a negator from the bridi level to one or more sumti. However, [Example 16.94](/chapter16/#example-1694 'Example 16.94.') and related examples are not sumti negations, but rather expand to form two logically connected sentences. In such a situation, DeMorgan's Law must be applied. For instance, [Example 16.95](/chapter16/#example-1695 'Example 16.95.') expands to:
 
 ##### Example 16.96.
 
@@ -1400,9 +1400,9 @@ It is not an acceptable logical manipulation to move a negator from the bridi le
 
 :::
 
-The *[ga](/glossary/?mode=exact&word=ga)* and *[gi](/glossary/?mode=exact&word=gi)*, meaning “either-or”, have become *[ge](/glossary/?mode=exact&word=ge)* and *[gi](/glossary/?mode=exact&word=gi)*, meaning “both-and”, as a consequence of moving the negators into the individual bridi.
+The _[ga](/glossary/?mode=exact&word=ga)_ and _[gi](/glossary/?mode=exact&word=gi)_, meaning “either-or”, have become _[ge](/glossary/?mode=exact&word=ge)_ and _[gi](/glossary/?mode=exact&word=gi)_, meaning “both-and”, as a consequence of moving the negators into the individual bridi.
 
-Here is another example of DeMorgan's Law in action, involving bridi-tail logical connection (explained in [Section 14.9](/chapter14/#149-compound-bridi "14.9. Compound bridi")):
+Here is another example of DeMorgan's Law in action, involving bridi-tail logical connection (explained in [Section 14.9](/chapter14/#149-compound-bridi '14.9. Compound bridi')):
 
 ##### Example 16.97.
 
@@ -1427,9 +1427,9 @@ Here is another example of DeMorgan's Law in action, involving bridi-tail logica
 
 :::
 
-(Placing *le zarci* before the selbri makes sure that it is properly associated with both parts of the logical connection. Otherwise, it is easy to erroneously leave it off one of the two sentences.)
+(Placing _le zarci_ before the selbri makes sure that it is properly associated with both parts of the logical connection. Otherwise, it is easy to erroneously leave it off one of the two sentences.)
 
-It is wise, before freely doing transformations such as the one from [Example 16.97](/chapter16/#example-1697 "Example 16.97.") to [Example 16.98](/chapter16/#example-1698 "Example 16.98."), that you become familiar with expanding logical connectives to separate sentences, transforming the sentences, and then recondensing. Thus, you would prove the transformation correct by the following steps. By moving its *[na](/glossary/?mode=exact&word=na)* to the beginning of the prenex as a *naku*, [Example 16.97](/chapter16/#example-1697 "Example 16.97.") becomes:
+It is wise, before freely doing transformations such as the one from [Example 16.97](/chapter16/#example-1697 'Example 16.97.') to [Example 16.98](/chapter16/#example-1698 'Example 16.98.'), that you become familiar with expanding logical connectives to separate sentences, transforming the sentences, and then recondensing. Thus, you would prove the transformation correct by the following steps. By moving its _[na](/glossary/?mode=exact&word=na)_ to the beginning of the prenex as a _naku_, [Example 16.97](/chapter16/#example-1697 'Example 16.97.') becomes:
 
 ##### Example 16.99.
 
@@ -1485,9 +1485,9 @@ which is the same as
 
 If Jane walks to the market, then she doesn't run.
 
-which then condenses down to [Example 16.98](/chapter16/#example-1698 "Example 16.98.").
+which then condenses down to [Example 16.98](/chapter16/#example-1698 'Example 16.98.').
 
-DeMorgan's Law must also be applied to internal *naku* negations:
+DeMorgan's Law must also be applied to internal _naku_ negations:
 
 ##### Example 16.103.
 
@@ -1511,11 +1511,11 @@ DeMorgan's Law must also be applied to internal *naku* negations:
 
 :::
 
-That [Example 16.103](/chapter16/#example-16103 "Example 16.103.") and [Example 16.104](/chapter16/#example-16104 "Example 16.104.") mean the same should become evident by studying the English. It is a good exercise to work through the Lojban and prove that they are the same.
+That [Example 16.103](/chapter16/#example-16103 'Example 16.103.') and [Example 16.104](/chapter16/#example-16104 'Example 16.104.') mean the same should become evident by studying the English. It is a good exercise to work through the Lojban and prove that they are the same.
 
 ## 16.13. selbri variables
 
-In addition to the variables *[da](/glossary/?mode=exact&word=da)*, *[de](/glossary/?mode=exact&word=de)*, and *[di](/glossary/?mode=exact&word=di)* that we have seen so far, which function as sumti and belong to selma'o KOhA, there are three corresponding variables *[bu'a](/glossary/?mode=exact&word=bu%27a)*, *[bu'e](/glossary/?mode=exact&word=bu%27e)*, and *[bu'i](/glossary/?mode=exact&word=bu%27i)* which function as selbri and belong to selma'o GOhA. These new variables allow existential or universal claims which are about the relationships between objects rather than the objects themselves. We will start with the usual silly examples; the literal translation will represent *[bu'a](/glossary/?mode=exact&word=bu%27a)*, *[bu'e](/glossary/?mode=exact&word=bu%27e)* and *[bu'i](/glossary/?mode=exact&word=bu%27i)* with F, G, and H respectively.
+In addition to the variables _[da](/glossary/?mode=exact&word=da)_, _[de](/glossary/?mode=exact&word=de)_, and _[di](/glossary/?mode=exact&word=di)_ that we have seen so far, which function as sumti and belong to selma'o KOhA, there are three corresponding variables _[bu'a](/glossary/?mode=exact&word=bu%27a)_, _[bu'e](/glossary/?mode=exact&word=bu%27e)_, and _[bu'i](/glossary/?mode=exact&word=bu%27i)_ which function as selbri and belong to selma'o GOhA. These new variables allow existential or universal claims which are about the relationships between objects rather than the objects themselves. We will start with the usual silly examples; the literal translation will represent _[bu'a](/glossary/?mode=exact&word=bu%27a)_, _[bu'e](/glossary/?mode=exact&word=bu%27e)_ and _[bu'i](/glossary/?mode=exact&word=bu%27i)_ with F, G, and H respectively.
 
 ##### Example 16.105.
 
@@ -1530,7 +1530,7 @@ In addition to the variables *[da](/glossary/?mode=exact&word=da)*, *[de](/gloss
 
 There's some relationship between Jim and John.
 
-The translations of [Example 16.105](/chapter16/#example-16105 "Example 16.105.") show how unidiomatic selbri variables are in English; Lojban sentences like [Example 16.105](/chapter16/#example-16105 "Example 16.105.") need to be totally reworded in English. Furthermore, when a selbri variable appears in the prenex, it is necessary to precede it with a quantifier such as *[su'o](/glossary/?mode=exact&word=su%27o)*; it is ungrammatical to just say *bu'a zo'u*. This rule is necessary because only sumti can appear in the prenex, and *su'o bu'a* is technically a sumti – in fact, it is an indefinite description like *re nanmu*, since *[bu'a](/glossary/?mode=exact&word=bu%27a)* is grammatically equivalent to a brivla like *[nanmu](/glossary/?mode=exact&word=nanmu)*. However, indefinite descriptions involving the bu'a-series cannot be imported from the prenex.
+The translations of [Example 16.105](/chapter16/#example-16105 'Example 16.105.') show how unidiomatic selbri variables are in English; Lojban sentences like [Example 16.105](/chapter16/#example-16105 'Example 16.105.') need to be totally reworded in English. Furthermore, when a selbri variable appears in the prenex, it is necessary to precede it with a quantifier such as _[su'o](/glossary/?mode=exact&word=su%27o)_; it is ungrammatical to just say _bu'a zo'u_. This rule is necessary because only sumti can appear in the prenex, and _su'o bu'a_ is technically a sumti – in fact, it is an indefinite description like _re nanmu_, since _[bu'a](/glossary/?mode=exact&word=bu%27a)_ is grammatically equivalent to a brivla like _[nanmu](/glossary/?mode=exact&word=nanmu)_. However, indefinite descriptions involving the bu'a-series cannot be imported from the prenex.
 
 When the prenex is omitted, the preceding number has to be omitted too:
 
@@ -1545,7 +1545,7 @@ When the prenex is omitted, the preceding number has to be omitted too:
 
 :::
 
-As a result, if the number before the variable is anything but *[su'o](/glossary/?mode=exact&word=su%27o)*, the prenex is required:
+As a result, if the number before the variable is anything but _[su'o](/glossary/?mode=exact&word=su%27o)_, the prenex is required:
 
 ##### Example 16.107.
 
@@ -1560,7 +1560,7 @@ As a result, if the number before the variable is anything but *[su'o](/glossary
 
 Every relationship exists between Jim and John.
 
-[Example 16.105](/chapter16/#example-16105 "Example 16.105.") and [Example 16.106](/chapter16/#example-16106 "Example 16.106.") are almost certainly true: Jim and John might be brothers, or might live in the same city, or at least have the property of being jointly human. [Example 16.107](/chapter16/#example-16107 "Example 16.107.") is palpably false, however; if Jim and John were related by every possible relationship, then they would have to be both brothers and father-and-son, which is impossible.
+[Example 16.105](/chapter16/#example-16105 'Example 16.105.') and [Example 16.106](/chapter16/#example-16106 'Example 16.106.') are almost certainly true: Jim and John might be brothers, or might live in the same city, or at least have the property of being jointly human. [Example 16.107](/chapter16/#example-16107 'Example 16.107.') is palpably false, however; if Jim and John were related by every possible relationship, then they would have to be both brothers and father-and-son, which is impossible.
 
 ## 16.14. A few notes on variables
 
@@ -1577,11 +1577,11 @@ A variable may have a quantifier placed in front of it even though it has alread
 
 :::
 
-What does [Example 16.108](/chapter16/#example-16108 "Example 16.108.") mean? The appearance of *ci da* quantifies *[da](/glossary/?mode=exact&word=da)* as referring to three things, which are restricted by the relative clause to be cats. When *re da* appears later, it refers to two of those three things – there is no saying which ones. Further uses of *[da](/glossary/?mode=exact&word=da)* alone, if there were any, would refer once more to the three cats, so the requantification of *[da](/glossary/?mode=exact&word=da)* is purely local.
+What does [Example 16.108](/chapter16/#example-16108 'Example 16.108.') mean? The appearance of _ci da_ quantifies _[da](/glossary/?mode=exact&word=da)_ as referring to three things, which are restricted by the relative clause to be cats. When _re da_ appears later, it refers to two of those three things – there is no saying which ones. Further uses of _[da](/glossary/?mode=exact&word=da)_ alone, if there were any, would refer once more to the three cats, so the requantification of _[da](/glossary/?mode=exact&word=da)_ is purely local.
 
-In general, the scope of a prenex that precedes a sentence extends to following sentences that are joined by ijeks (explained in [Section 14.4](/chapter14/#144-logical-connection-of-bridi "14.4. Logical connection of bridi")) such as the *[.ije](/glossary/?mode=exact&word=ije)* in [Example 16.108](/chapter16/#example-16108 "Example 16.108."). Theoretically, a bare *[i](/glossary/?mode=exact&word=i)* terminates the scope of the prenex. Informally, however, variables may persist for a while even after an *[i](/glossary/?mode=exact&word=i)*, as if it were an *[.ije](/glossary/?mode=exact&word=ije)*. Prenexes that precede embedded bridi such as relative clauses and abstractions extend only to the end of the clause, as explained in [Section 16.8](/chapter16/#168-the-problem-of-any "16.8. The problem of “any”"). A prenex preceding *[tu'u](/glossary/?mode=exact&word=tu%27u)* long-scope brackets persists until the *[tu'u](/glossary/?mode=exact&word=tu%27u)*, which may be many sentences or even paragraphs later.
+In general, the scope of a prenex that precedes a sentence extends to following sentences that are joined by ijeks (explained in [Section 14.4](/chapter14/#144-logical-connection-of-bridi '14.4. Logical connection of bridi')) such as the _[.ije](/glossary/?mode=exact&word=ije)_ in [Example 16.108](/chapter16/#example-16108 'Example 16.108.'). Theoretically, a bare _[i](/glossary/?mode=exact&word=i)_ terminates the scope of the prenex. Informally, however, variables may persist for a while even after an _[i](/glossary/?mode=exact&word=i)_, as if it were an _[.ije](/glossary/?mode=exact&word=ije)_. Prenexes that precede embedded bridi such as relative clauses and abstractions extend only to the end of the clause, as explained in [Section 16.8](/chapter16/#168-the-problem-of-any '16.8. The problem of “any”'). A prenex preceding _[tu'u](/glossary/?mode=exact&word=tu%27u)_ long-scope brackets persists until the _[tu'u](/glossary/?mode=exact&word=tu%27u)_, which may be many sentences or even paragraphs later.
 
-If the variables *[da](/glossary/?mode=exact&word=da)*, *[de](/glossary/?mode=exact&word=de)*, and *[di](/glossary/?mode=exact&word=di)* (or the selbri variables *[bu'a](/glossary/?mode=exact&word=bu%27a)*, *[bu'e](/glossary/?mode=exact&word=bu%27e)*, and *[bu'i](/glossary/?mode=exact&word=bu%27i)*) are insufficient in number for handling a particular problem, the Lojban approach is to add a subscript to any of them. Each possible different combination of a subscript and a variable cmavo counts as a distinct variable in Lojban. Subscripts are explained in full in [Section 19.6](/chapter19/#196-subscripts-xi "19.6. Subscripts: XI"), but in general consist of the cmavo *[xi](/glossary/?mode=exact&word=xi)* (of selma'o XI) followed by a number, one or more lerfu words forming a single string, or a general mathematical expression enclosed in parentheses.
+If the variables _[da](/glossary/?mode=exact&word=da)_, _[de](/glossary/?mode=exact&word=de)_, and _[di](/glossary/?mode=exact&word=di)_ (or the selbri variables _[bu'a](/glossary/?mode=exact&word=bu%27a)_, _[bu'e](/glossary/?mode=exact&word=bu%27e)_, and _[bu'i](/glossary/?mode=exact&word=bu%27i)_) are insufficient in number for handling a particular problem, the Lojban approach is to add a subscript to any of them. Each possible different combination of a subscript and a variable cmavo counts as a distinct variable in Lojban. Subscripts are explained in full in [Section 19.6](/chapter19/#196-subscripts-xi '19.6. Subscripts: XI'), but in general consist of the cmavo _[xi](/glossary/?mode=exact&word=xi)_ (of selma'o XI) followed by a number, one or more lerfu words forming a single string, or a general mathematical expression enclosed in parentheses.
 
 A quantifier can be prefixed to a variable that has already been bound either in a prenex or earlier in the bridi, thus:
 
@@ -1598,9 +1598,8 @@ A quantifier can be prefixed to a variable that has already been bound either in
 
 Three people are led by one of them.
 
-The *pa da* in [Example 16.109](/chapter16/#example-16109 "Example 16.109.") does not specify the number of things to which *[da](/glossary/?mode=exact&word=da)* refers, as the preceding *ci da* does. Instead, it selects one of them for use in this sumti only. The number of referents of *[da](/glossary/?mode=exact&word=da)* remains three, but a single one (there is no way of knowing which one) is selected to be the leader.
+The _pa da_ in [Example 16.109](/chapter16/#example-16109 'Example 16.109.') does not specify the number of things to which _[da](/glossary/?mode=exact&word=da)_ refers, as the preceding _ci da_ does. Instead, it selects one of them for use in this sumti only. The number of referents of _[da](/glossary/?mode=exact&word=da)_ remains three, but a single one (there is no way of knowing which one) is selected to be the leader.
 
 ## 16.15. Conclusion
 
 This chapter is incomplete. There are many more aspects of logic that I neither fully understand nor feel competent to explain, neither in abstract nor in their Lojban realization. Lojban was designed to be a language that makes predicate logic speakable, and achieving that goal completely will need to wait for someone who understands both logic and Lojban better than I do. I can only hope to have pointed out the areas that are well-understood (and by implication, those that are not).
-

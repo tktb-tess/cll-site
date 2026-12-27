@@ -1,4 +1,3 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import tailwindcss from '@tailwindcss/vite';
@@ -7,7 +6,7 @@ import rehypeKatex from 'rehype-katex';
 import remarkDirective from 'remark-directive';
 import * as H from './plugins/handlers';
 
-const processor = unified({
+const mdProcessor = unified({
   remarkPlugins: [remarkMath, remarkDirective],
   rehypePlugins: [rehypeKatex],
   remarkRehype: {
@@ -21,12 +20,11 @@ const processor = unified({
 });
 
 export default defineConfig({
+  site: 'https://cll.tktb-tess.dev',
   output: 'static',
-  vite: {
-    plugins: [tailwindcss()],
-  },
+  vite: { plugins: [tailwindcss()] },
   server: { port: 8000 },
   trailingSlash: 'always',
   build: { inlineStylesheets: 'never' },
-  markdown: { processor },
+  markdown: { processor: mdProcessor },
 });

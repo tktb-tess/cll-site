@@ -1,7 +1,7 @@
 export interface PageData {
   readonly title: string;
-  readonly longTitle?: string;
-  readonly description?: string;
+  readonly longTitle?: string | undefined;
+  readonly description?: string | undefined;
 }
 
 const pageData: ReadonlyMap<string, PageData> = new Map([
@@ -10,8 +10,7 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter01/',
     {
       title: 'Chapter 1',
-      longTitle:
-        'Chapter 1. Lojban As We Mangle It In Lojbanistan: About This Book',
+      longTitle: 'Chapter 1. Lojban As We Mangle It In Lojbanistan: About This Book',
     },
   ],
   [
@@ -39,8 +38,7 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter05/',
     {
       title: 'Chapter 5',
-      longTitle:
-        'Chapter 5. “Pretty Little Girls’ School”: The Structure Of Lojban selbri',
+      longTitle: 'Chapter 5. “Pretty Little Girls’ School”: The Structure Of Lojban selbri',
     },
   ],
   [
@@ -54,16 +52,14 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter07/',
     {
       title: 'Chapter 7',
-      longTitle:
-        'Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi',
+      longTitle: 'Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi',
     },
   ],
   [
     '/chapter08/',
     {
       title: 'Chapter 8',
-      longTitle:
-        'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated',
+      longTitle: 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated',
     },
   ],
   [
@@ -78,8 +74,7 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter10/',
     {
       title: 'Chapter 10',
-      longTitle:
-        'Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System',
+      longTitle: 'Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System',
     },
   ],
   [
@@ -94,24 +89,21 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter12/',
     {
       title: 'Chapter 12',
-      longTitle:
-        'Chapter 12. Dog House And White House: Determining lujvo Place Structures',
+      longTitle: 'Chapter 12. Dog House And White House: Determining lujvo Place Structures',
     },
   ],
   [
     '/chapter13/',
     {
       title: 'Chapter 13',
-      longTitle:
-        'Chapter 13. Oooh! Arrgh! Ugh! Yecch! Attitudinal and Emotional Indicators',
+      longTitle: 'Chapter 13. Oooh! Arrgh! Ugh! Yecch! Attitudinal and Emotional Indicators',
     },
   ],
   [
     '/chapter14/',
     {
       title: 'Chapter 14',
-      longTitle:
-        'Chapter 14. If Wishes Were Horses: The Lojban Connective System',
+      longTitle: 'Chapter 14. If Wishes Were Horses: The Lojban Connective System',
     },
   ],
   [
@@ -125,16 +117,14 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter16/',
     {
       title: 'Chapter 16',
-      longTitle:
-        'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic',
+      longTitle: 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic',
     },
   ],
   [
     '/chapter17/',
     {
       title: 'Chapter 17',
-      longTitle:
-        'Chapter 17. As Easy As A-B-C? The Lojban Letteral System And Its Uses',
+      longTitle: 'Chapter 17. As Easy As A-B-C? The Lojban Letteral System And Its Uses',
     },
   ],
   [
@@ -148,8 +138,7 @@ const pageData: ReadonlyMap<string, PageData> = new Map([
     '/chapter19/',
     {
       title: 'Chapter 19',
-      longTitle:
-        'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts',
+      longTitle: 'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts',
     },
   ],
   [

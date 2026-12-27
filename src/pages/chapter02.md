@@ -21,7 +21,7 @@ Let us consider John and Sam and three statements about them:
 
 **John is taller than Sam.**
 
-These examples all describe relationships between John and Sam. However, in English, we use the noun “father” to describe a static relationship in [Example 2.1](/chapter02/#example-21 "Example 2.1."), the verb “hits” to describe an active relationship in [Example 2.2](/chapter02/#example-22 "Example 2.2."), and the adjective “taller” to describe an attributive relationship in [Example 2.3](/chapter02/#example-23 "Example 2.3."). In Lojban we make no such grammatical distinctions; these three sentences, when expressed in Lojban, are structurally identical. The same part of speech is used to represent the relationship. In formal logic this whole structure is called a “predication”; in Lojban it is called a *[bridi](/glossary/?mode=exact&word=bridi)*, and the central part of speech is the *[selbri](/glossary/?mode=exact&word=selbri)*. Logicians refer to the things thus related as “arguments”, while Lojbanists call them *[sumti](/glossary/?mode=exact&word=sumti)*. These Lojban terms will be used for the rest of the book.
+These examples all describe relationships between John and Sam. However, in English, we use the noun “father” to describe a static relationship in [Example 2.1](/chapter02/#example-21 'Example 2.1.'), the verb “hits” to describe an active relationship in [Example 2.2](/chapter02/#example-22 'Example 2.2.'), and the adjective “taller” to describe an attributive relationship in [Example 2.3](/chapter02/#example-23 'Example 2.3.'). In Lojban we make no such grammatical distinctions; these three sentences, when expressed in Lojban, are structurally identical. The same part of speech is used to represent the relationship. In formal logic this whole structure is called a “predication”; in Lojban it is called a _[bridi](/glossary/?mode=exact&word=bridi)_, and the central part of speech is the _[selbri](/glossary/?mode=exact&word=selbri)_. Logicians refer to the things thus related as “arguments”, while Lojbanists call them _[sumti](/glossary/?mode=exact&word=sumti)_. These Lojban terms will be used for the rest of the book.
 
 <div class="contents [&_img]:dark:bg-slate-200 [&_img]:p-4">
 
@@ -49,82 +49,82 @@ mean two different things because the relative positions of “John” and “Sa
 
 seems strange to us merely because the places are being filled by unorthodox arguments. The relationship expressed by “give” has not changed.
 
-In Lojban, each selbri has a specified number and type of arguments, known collectively as its “place structure”. The simplest kind of selbri consists of a single root word, called a *[gismu](/glossary/?mode=exact&word=gismu)*, and the definition in a dictionary gives the place structure explicitly. The primary task of constructing a Lojban sentence, after choosing the relationship itself, is deciding what you will use to fill in the sumti places.
+In Lojban, each selbri has a specified number and type of arguments, known collectively as its “place structure”. The simplest kind of selbri consists of a single root word, called a _[gismu](/glossary/?mode=exact&word=gismu)_, and the definition in a dictionary gives the place structure explicitly. The primary task of constructing a Lojban sentence, after choosing the relationship itself, is deciding what you will use to fill in the sumti places.
 
-This book uses the Lojban terms *[bridi](/glossary/?mode=exact&word=bridi)*, *[sumti](/glossary/?mode=exact&word=sumti)*, and *[selbri](/glossary/?mode=exact&word=selbri)*, because it is best to come to understand them independently of the English associations of the corresponding words, which are only roughly similar in meaning anyhow.
+This book uses the Lojban terms _[bridi](/glossary/?mode=exact&word=bridi)_, _[sumti](/glossary/?mode=exact&word=sumti)_, and _[selbri](/glossary/?mode=exact&word=selbri)_, because it is best to come to understand them independently of the English associations of the corresponding words, which are only roughly similar in meaning anyhow.
 
 The Lojban examples in this chapter (but not in the rest of the book) use boldface (as well as the usual italics) for selbri, to help you to tell them apart.
 
 ## 2.2. Pronunciation
 
-Detailed pronunciation and spelling rules are given in [Chapter 3](/chapter03/ "Chapter 3. The Hills Are Alive With The Sounds Of Lojban"), but what follows will keep the reader from going too far astray while digesting this chapter.
+Detailed pronunciation and spelling rules are given in [Chapter 3](/chapter03/ 'Chapter 3. The Hills Are Alive With The Sounds Of Lojban'), but what follows will keep the reader from going too far astray while digesting this chapter.
 
-Lojban has six recognized vowels: *a*, *e*, *i*, *o*, *u* and *y*. The first five are roughly pronounced as “a” as in “father”, *e* as in “let”, *i* as in “machine”, *o* as in “dome” and *u* as in “flute”. *y* is pronounced as the sound called “schwa”, that is, as the unstressed “a” as in “about” or “around”.
+Lojban has six recognized vowels: _a_, _e_, _i_, _o_, _u_ and _y_. The first five are roughly pronounced as “a” as in “father”, _e_ as in “let”, _i_ as in “machine”, _o_ as in “dome” and _u_ as in “flute”. _y_ is pronounced as the sound called “schwa”, that is, as the unstressed “a” as in “about” or “around”.
 
-Twelve consonants in Lojban are pronounced more or less as their counterparts are in English: *b*, *d*, *f*, *k*, *l*, *m*, *n*, *p*, *r*, *t*, *v* and *z*. The letter *c*, on the other hand is pronounced as the “sh” in “hush”, while *j* is its voiced counterpart, the sound of the “s” in “pleasure”. *g* is always pronounced as it is in “gift”, never as in “giant”. *s* is as in “sell”, never as in “rose”. The sound of *x* is not found in English in normal words. It is found as “ch” in Scottish “loch”, as “j” in Spanish “junta”, and as „ch“ in German „Bach“; it also appears in the English interjection “yecchh!”. It gets easier to say as you practice it. The letter *r* can be trilled, but doesn't have to be.
+Twelve consonants in Lojban are pronounced more or less as their counterparts are in English: _b_, _d_, _f_, _k_, _l_, _m_, _n_, _p_, _r_, _t_, _v_ and _z_. The letter _c_, on the other hand is pronounced as the “sh” in “hush”, while _j_ is its voiced counterpart, the sound of the “s” in “pleasure”. _g_ is always pronounced as it is in “gift”, never as in “giant”. _s_ is as in “sell”, never as in “rose”. The sound of _x_ is not found in English in normal words. It is found as “ch” in Scottish “loch”, as “j” in Spanish “junta”, and as „ch“ in German „Bach“; it also appears in the English interjection “yecchh!”. It gets easier to say as you practice it. The letter _r_ can be trilled, but doesn't have to be.
 
-The Lojban diphthongs *ai*, *ei*, *oi*, and *au* are pronounced much as in the English words “sigh”, “say”, “boy”, and “how”. Other Lojban diphthongs begin with an *i* pronounced like English “y” (for example, *io* is pronounced “yo”) or else with a *u* pronounced like English “w” (for example, *ua* is pronounced “wa”).
+The Lojban diphthongs _ai_, _ei_, _oi_, and _au_ are pronounced much as in the English words “sigh”, “say”, “boy”, and “how”. Other Lojban diphthongs begin with an _i_ pronounced like English “y” (for example, _io_ is pronounced “yo”) or else with a _u_ pronounced like English “w” (for example, _ua_ is pronounced “wa”).
 
 Lojban also has three “semi-letters”: the period, the comma and the apostrophe. The period represents a glottal stop or a pause; it is a required stoppage of the flow of air in the speech stream. The apostrophe sounds just like the English letter “h”. Unlike a regular consonant, it is not found at the beginning or end of a word, nor is it found adjacent to a consonant; it is only found between two vowels. The comma has no sound associated with it, and is used to separate syllables that might ordinarily run together. It is not used in this chapter.
 
-Stress falls on the next to the last syllable of all words, unless that vowel is *y*, which is never stressed; in such words the third-to-last syllable is stressed. If a word only has one syllable, then that syllable is not stressed.
+Stress falls on the next to the last syllable of all words, unless that vowel is _y_, which is never stressed; in such words the third-to-last syllable is stressed. If a word only has one syllable, then that syllable is not stressed.
 
 All Lojban words are pronounced as they are spelled: there are no silent letters.
 
 ## 2.3. Words that can act as sumti
 
-Here is a short table of single words used as sumti. This table provides examples only, not the entire set of such words, which may be found in [Section 7.16](/chapter07/#716-koha-cmavo-by-series "7.16. KOhA cmavo by series").
+Here is a short table of single words used as sumti. This table provides examples only, not the entire set of such words, which may be found in [Section 7.16](/chapter07/#716-koha-cmavo-by-series '7.16. KOhA cmavo by series').
 
 |        |                                                                 |
 | ------ | --------------------------------------------------------------- |
-| *mi*   | I/me, we/us                                                     |
-| *do*   | you                                                             |
-| *ti*   | this, these                                                     |
-| *ta*   | that, those                                                     |
-| *tu*   | that far away, those far away                                   |
-| *zo'e* | unspecified value (used when a sumti is unimportant or obvious) |
+| _mi_   | I/me, we/us                                                     |
+| _do_   | you                                                             |
+| _ti_   | this, these                                                     |
+| _ta_   | that, those                                                     |
+| _tu_   | that far away, those far away                                   |
+| _zo'e_ | unspecified value (used when a sumti is unimportant or obvious) |
 
 Lojban sumti are not specific as to number (singular or plural), nor gender (masculine/feminine/neutral). Such distinctions can be optionally added by methods that are beyond the scope of this chapter.
 
-The cmavo *[ti](/glossary/?mode=exact&word=ti)*, *[ta](/glossary/?mode=exact&word=ta)*, and *[tu](/glossary/?mode=exact&word=tu)* refer to whatever the speaker is pointing at, and should not be used to refer to things that cannot in principle be pointed at.
+The cmavo _[ti](/glossary/?mode=exact&word=ti)_, _[ta](/glossary/?mode=exact&word=ta)_, and _[tu](/glossary/?mode=exact&word=tu)_ refer to whatever the speaker is pointing at, and should not be used to refer to things that cannot in principle be pointed at.
 
-Names may also be used as sumti, provided they are preceded with the word *[la](/glossary/?mode=exact&word=la)*:
+Names may also be used as sumti, provided they are preceded with the word _[la](/glossary/?mode=exact&word=la)_:
 
 |             |                         |
 | ----------- | ----------------------- |
-| *la meris.* | the one/ones named Mary |
-| *la djan.*  | the one/ones named John |
+| _la meris._ | the one/ones named Mary |
+| _la djan._  | the one/ones named John |
 
-Other Lojban spelling versions are possible for names from other languages, and there are restrictions on which letters may appear in Lojban names: see [Section 6.12](/chapter06/#612-number-summary "6.12. Number summary") for more information.
+Other Lojban spelling versions are possible for names from other languages, and there are restrictions on which letters may appear in Lojban names: see [Section 6.12](/chapter06/#612-number-summary '6.12. Number summary') for more information.
 
 ## 2.4. Some words used to indicate selbri relations
 
 Here is a short table of some words used as Lojban selbri in this chapter:
 
-|                                |                                                                                                            |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------- |
-| *[vecnu](/glossary/?mode=exact&word=vecnu)*    | x1 (seller) sells x2 (goods) to x3 (buyer) for x4 (price)                                                  |
-| *[tavla](/glossary/?mode=exact&word=tavla)*    | x1 (talker) talks to x2 (audience) about x3 (topic) in language x4                                         |
-| *[sutra](/glossary/?mode=exact&word=sutra)*    | x1 (agent) is fast at doing x2 (action)                                                                    |
-| *[blari'o](/glossary/?mode=exact&word=blari%27o)* | x1 (object/light source) is blue-green                                                                     |
-| *[melbi](/glossary/?mode=exact&word=melbi)*    | x1 (object/idea) is beautiful to x2 (observer) by standard x3                                              |
-| *[cutci](/glossary/?mode=exact&word=cutci)*    | x1 is a shoe/boot for x2 (foot) made of x3 (material)                                                      |
-| *[bajra](/glossary/?mode=exact&word=bajra)*    | x1 runs on x2 (surface) using x3 (limbs) in manner x4 (gait)                                               |
-| *[klama](/glossary/?mode=exact&word=klama)*    | x1 goes/comes to x2 (destination) from x3 (origin point) via x4 (route) using x5 (means of transportation) |
-| *[pluka](/glossary/?mode=exact&word=pluka)*    | x1 pleases/is pleasing to x2 (experiencer) under conditions x3                                             |
-| *[gerku](/glossary/?mode=exact&word=gerku)*    | x1 is a dog of breed x2                                                                                    |
-| *[kurji](/glossary/?mode=exact&word=kurji)*    | x1 takes care of x2                                                                                        |
-| *[kanro](/glossary/?mode=exact&word=kanro)*    | x1 is healthy by standard x2                                                                               |
-| *[stali](/glossary/?mode=exact&word=stali)*    | x1 stays/remains with x2                                                                                   |
-| *[zarci](/glossary/?mode=exact&word=zarci)*    | x1 is a market/store/shop selling x2 (products) operated by x3 (storekeeper)                               |
+|                                                   |                                                                                                            |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| _[vecnu](/glossary/?mode=exact&word=vecnu)_       | x1 (seller) sells x2 (goods) to x3 (buyer) for x4 (price)                                                  |
+| _[tavla](/glossary/?mode=exact&word=tavla)_       | x1 (talker) talks to x2 (audience) about x3 (topic) in language x4                                         |
+| _[sutra](/glossary/?mode=exact&word=sutra)_       | x1 (agent) is fast at doing x2 (action)                                                                    |
+| _[blari'o](/glossary/?mode=exact&word=blari%27o)_ | x1 (object/light source) is blue-green                                                                     |
+| _[melbi](/glossary/?mode=exact&word=melbi)_       | x1 (object/idea) is beautiful to x2 (observer) by standard x3                                              |
+| _[cutci](/glossary/?mode=exact&word=cutci)_       | x1 is a shoe/boot for x2 (foot) made of x3 (material)                                                      |
+| _[bajra](/glossary/?mode=exact&word=bajra)_       | x1 runs on x2 (surface) using x3 (limbs) in manner x4 (gait)                                               |
+| _[klama](/glossary/?mode=exact&word=klama)_       | x1 goes/comes to x2 (destination) from x3 (origin point) via x4 (route) using x5 (means of transportation) |
+| _[pluka](/glossary/?mode=exact&word=pluka)_       | x1 pleases/is pleasing to x2 (experiencer) under conditions x3                                             |
+| _[gerku](/glossary/?mode=exact&word=gerku)_       | x1 is a dog of breed x2                                                                                    |
+| _[kurji](/glossary/?mode=exact&word=kurji)_       | x1 takes care of x2                                                                                        |
+| _[kanro](/glossary/?mode=exact&word=kanro)_       | x1 is healthy by standard x2                                                                               |
+| _[stali](/glossary/?mode=exact&word=stali)_       | x1 stays/remains with x2                                                                                   |
+| _[zarci](/glossary/?mode=exact&word=zarci)_       | x1 is a market/store/shop selling x2 (products) operated by x3 (storekeeper)                               |
 
 Each selbri (relation) has a specific rule that defines the role of each sumti in the bridi, based on its position. In the table above, that order was expressed by labeling the sumti positions as x1, x2, x3, x4, and x5.
 
-Like the table in [Section 2.3](/chapter02/#23-words-that-can-act-as-sumti "2.3. Words that can act as sumti"), this table is far from complete: in fact, no complete table can exist, because Lojban allows new words to be created (in specified ways) whenever a speaker or writer finds the existing supply of words inadequate. This notion is a basic difference between Lojban (and some other languages such as German and Chinese) and English; in English, most people are very leery of using words that “aren't in the dictionary”. Lojbanists are encouraged to invent new words; doing so is a major way of participating in the development of the language. [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology") explains how to make new words, and [Chapter 12](/chapter12/ "Chapter 12. Dog House And White House: Determining lujvo Place Structures") explains how to give them appropriate meanings.
+Like the table in [Section 2.3](/chapter02/#23-words-that-can-act-as-sumti '2.3. Words that can act as sumti'), this table is far from complete: in fact, no complete table can exist, because Lojban allows new words to be created (in specified ways) whenever a speaker or writer finds the existing supply of words inadequate. This notion is a basic difference between Lojban (and some other languages such as German and Chinese) and English; in English, most people are very leery of using words that “aren't in the dictionary”. Lojbanists are encouraged to invent new words; doing so is a major way of participating in the development of the language. [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology') explains how to make new words, and [Chapter 12](/chapter12/ 'Chapter 12. Dog House And White House: Determining lujvo Place Structures') explains how to give them appropriate meanings.
 
 ## 2.5. Some simple Lojban bridi
 
-Let's look at a simple Lojban bridi. The place structure of the gismu *[tavla](/glossary/?mode=exact&word=tavla)* is
+Let's look at a simple Lojban bridi. The place structure of the gismu _[tavla](/glossary/?mode=exact&word=tavla)_ is
 
 ##### Example 2.7.
 
@@ -142,7 +142,7 @@ has “John” in the x1 place, “Sam” in the x2 place, “engineering” in 
 
 **Talking is going on, with speaker John and listener Sam and subject matter engineering and language Lojban.**
 
-The Lojban bridi corresponding to [Example 2.7](/chapter02/#example-27 "Example 2.7.") will have the form
+The Lojban bridi corresponding to [Example 2.7](/chapter02/#example-27 'Example 2.7.') will have the form
 
 ##### Example 2.10.
 
@@ -154,7 +154,7 @@ The Lojban bridi corresponding to [Example 2.7](/chapter02/#example-27 "Example 
 
 :::
 
-The word *[cu](/glossary/?mode=exact&word=cu)* serves as a separator between any preceding sumti and the selbri. It can often be omitted, as in the following examples.
+The word _[cu](/glossary/?mode=exact&word=cu)_ serves as a separator between any preceding sumti and the selbri. It can often be omitted, as in the following examples.
 
 ##### Example 2.11.
 
@@ -192,9 +192,9 @@ You talk to me about that thing in a language.
 
 I talk to someone about that thing yonder in this language.
 
-([Example 2.13](/chapter02/#example-213 "Example 2.13.") is a bit unusual, as there is no easy way to point to a language; one might point to a copy of this book, and hope the meaning gets across!)
+([Example 2.13](/chapter02/#example-213 'Example 2.13.') is a bit unusual, as there is no easy way to point to a language; one might point to a copy of this book, and hope the meaning gets across!)
 
-When there are one or more occurrences of the cmavo *[zo'e](/glossary/?mode=exact&word=zo%27e)* at the end of a bridi, they may be omitted, a process called “ellipsis”. [Example 2.11](/chapter02/#example-211 "Example 2.11.") and [Example 2.12](/chapter02/#example-212 "Example 2.12.") may be expressed thus:
+When there are one or more occurrences of the cmavo _[zo'e](/glossary/?mode=exact&word=zo%27e)_ at the end of a bridi, they may be omitted, a process called “ellipsis”. [Example 2.11](/chapter02/#example-211 'Example 2.11.') and [Example 2.12](/chapter02/#example-212 'Example 2.12.') may be expressed thus:
 
 ##### Example 2.14.
 
@@ -220,7 +220,7 @@ I talk to you (about something in some language).
 
 You talk to me about that thing (in some language).
 
-Note that [Example 2.13](/chapter02/#example-213 "Example 2.13.") is not subject to ellipsis by this direct method, as the *[zo'e](/glossary/?mode=exact&word=zo%27e)* in it is not at the end of the bridi.
+Note that [Example 2.13](/chapter02/#example-213 'Example 2.13.') is not subject to ellipsis by this direct method, as the _[zo'e](/glossary/?mode=exact&word=zo%27e)_ in it is not at the end of the bridi.
 
 ## 2.6. Variant bridi structure
 
@@ -240,7 +240,7 @@ Consider the sentence
 
 I sell this-thing/these-things to that-buyer/those-buyers. (the price is obvious or unimportant)
 
-[Example 2.16](/chapter02/#example-216 "Example 2.16.") has one sumti (the x1) before the selbri. It is also possible to put more than one sumti before the selbri, without changing the order of sumti:
+[Example 2.16](/chapter02/#example-216 'Example 2.16.') has one sumti (the x1) before the selbri. It is also possible to put more than one sumti before the selbri, without changing the order of sumti:
 
 ##### Example 2.17.
 
@@ -270,9 +270,9 @@ I sell this-thing/these-things to that-buyer/those-buyers. (the price is obvious
 
 (translates as stilted or poetic English) I this thing to that buyer do sell.
 
-[Example 2.16](/chapter02/#example-216 "Example 2.16.") through [Example 2.18](/chapter02/#example-218 "Example 2.18.") mean the same thing. Usually, placing more than one sumti before the selbri is done for style or for emphasis on the sumti that are out-of-place from their normal position. (Native speakers of languages other than English may prefer such orders.)
+[Example 2.16](/chapter02/#example-216 'Example 2.16.') through [Example 2.18](/chapter02/#example-218 'Example 2.18.') mean the same thing. Usually, placing more than one sumti before the selbri is done for style or for emphasis on the sumti that are out-of-place from their normal position. (Native speakers of languages other than English may prefer such orders.)
 
-If there are no sumti before the selbri, then it is understood that the x1 sumti value is equivalent to *[zo'e](/glossary/?mode=exact&word=zo%27e)*; i.e. unimportant or obvious, and therefore not given. Any sumti after the selbri start counting from x2.
+If there are no sumti before the selbri, then it is understood that the x1 sumti value is equivalent to _[zo'e](/glossary/?mode=exact&word=zo%27e)_; i.e. unimportant or obvious, and therefore not given. Any sumti after the selbri start counting from x2.
 
 ##### Example 2.19.
 
@@ -307,11 +307,11 @@ It's beautiful!
 
 Omitting the x1 adds emphasis to the selbri relation, which has become first in the sentence. This kind of sentence is termed an observative, because it is often used when someone first observes or takes note of the relationship, and wishes to quickly communicate it to someone else. Commonly understood English observatives include “Smoke!” upon seeing smoke or smelling the odor, or “Car!” to a person crossing the street who might be in danger. Any Lojban selbri can be used as an observative if no sumti appear before the selbri.
 
-The word *[cu](/glossary/?mode=exact&word=cu)* does not occur in an observative; *[cu](/glossary/?mode=exact&word=cu)* is a separator, and there must be a sumti before the selbri that needs to be kept separate for *[cu](/glossary/?mode=exact&word=cu)* to be used. With no sumti preceding the selbri, *[cu](/glossary/?mode=exact&word=cu)* is not permitted. Short words like *[cu](/glossary/?mode=exact&word=cu)* which serve grammatical functions are called *[cmavo](/glossary/?mode=exact&word=cmavo)* in Lojban.
+The word _[cu](/glossary/?mode=exact&word=cu)_ does not occur in an observative; _[cu](/glossary/?mode=exact&word=cu)_ is a separator, and there must be a sumti before the selbri that needs to be kept separate for _[cu](/glossary/?mode=exact&word=cu)_ to be used. With no sumti preceding the selbri, _[cu](/glossary/?mode=exact&word=cu)_ is not permitted. Short words like _[cu](/glossary/?mode=exact&word=cu)_ which serve grammatical functions are called _[cmavo](/glossary/?mode=exact&word=cmavo)_ in Lojban.
 
 ## 2.7. Varying the order of sumti
 
-For one reason or another you may want to change the order, placing one particular sumti at the front of the bridi. The cmavo *[se](/glossary/?mode=exact&word=se)*, when placed before the last word of the selbri, will switch the meanings of the first and second sumti places. So
+For one reason or another you may want to change the order, placing one particular sumti at the front of the bridi. The cmavo _[se](/glossary/?mode=exact&word=se)_, when placed before the last word of the selbri, will switch the meanings of the first and second sumti places. So
 
 ##### Example 2.21.
 
@@ -339,7 +339,7 @@ has the same meaning as
 
 You are talked to by me about this.
 
-The cmavo *[te](/glossary/?mode=exact&word=te)*, when used in the same location, switches the meanings of the first and the third sumti places.
+The cmavo _[te](/glossary/?mode=exact&word=te)_, when used in the same location, switches the meanings of the first and the third sumti places.
 
 ##### Example 2.23.
 
@@ -369,25 +369,25 @@ This is talked about to you by me.
 
 Note that only the first and third sumti have switched places; the second sumti has remained in the second place.
 
-The cmavo *[ve](/glossary/?mode=exact&word=ve)* and *[xe](/glossary/?mode=exact&word=xe)* switch the first and fourth sumti places, and the first and fifth sumti places, respectively. These changes in the order of places are known as “conversions”, and the *[se](/glossary/?mode=exact&word=se)*, *[te](/glossary/?mode=exact&word=te)*, *[ve](/glossary/?mode=exact&word=ve)*, and *[xe](/glossary/?mode=exact&word=xe)* cmavo are said to convert the selbri.
+The cmavo _[ve](/glossary/?mode=exact&word=ve)_ and _[xe](/glossary/?mode=exact&word=xe)_ switch the first and fourth sumti places, and the first and fifth sumti places, respectively. These changes in the order of places are known as “conversions”, and the _[se](/glossary/?mode=exact&word=se)_, _[te](/glossary/?mode=exact&word=te)_, _[ve](/glossary/?mode=exact&word=ve)_, and _[xe](/glossary/?mode=exact&word=xe)_ cmavo are said to convert the selbri.
 
-More than one of these operators may be used on a given selbri at one time, and in such a case they are evaluated from left to right. However, in practice they are used one at a time, as there are better tools for complex manipulation of the sumti places. See [Section 9.4](/chapter09/#94-conversion-se "9.4. Conversion: SE") for details.
+More than one of these operators may be used on a given selbri at one time, and in such a case they are evaluated from left to right. However, in practice they are used one at a time, as there are better tools for complex manipulation of the sumti places. See [Section 9.4](/chapter09/#94-conversion-se '9.4. Conversion: SE') for details.
 
-The effect is similar to what in English is called the “passive voice”. In Lojban, the converted selbri has a new place structure that is renumbered to reflect the place reversal, thus having effects when such a conversion is used in combination with other constructs such as *le selbri \[ku\]* (see [Section 2.10](/chapter02/#210-description-sumti "2.10. Description sumti")).
+The effect is similar to what in English is called the “passive voice”. In Lojban, the converted selbri has a new place structure that is renumbered to reflect the place reversal, thus having effects when such a conversion is used in combination with other constructs such as _le selbri \[ku\]_ (see [Section 2.10](/chapter02/#210-description-sumti '2.10. Description sumti')).
 
 ## 2.8. The basic structure of longer utterances
 
-People don't always say just one sentence. Lojban has a specific structure for talk or writing that is longer than one sentence. The entirety of a given speech event or written text is called an utterance. The sentences (usually, but not always, bridi) in an utterance are separated by the cmavo *[ni'o](/glossary/?mode=exact&word=ni%27o)* and *[i](/glossary/?mode=exact&word=i)*. These correspond to a brief pause (or nothing at all) in spoken English, and the various punctuation marks like period, question mark, and exclamation mark in written English. These separators prevent the sumti at the beginning of the next sentence from being mistaken for a trailing sumti of the previous sentence.
+People don't always say just one sentence. Lojban has a specific structure for talk or writing that is longer than one sentence. The entirety of a given speech event or written text is called an utterance. The sentences (usually, but not always, bridi) in an utterance are separated by the cmavo _[ni'o](/glossary/?mode=exact&word=ni%27o)_ and _[i](/glossary/?mode=exact&word=i)_. These correspond to a brief pause (or nothing at all) in spoken English, and the various punctuation marks like period, question mark, and exclamation mark in written English. These separators prevent the sumti at the beginning of the next sentence from being mistaken for a trailing sumti of the previous sentence.
 
-The cmavo *[ni'o](/glossary/?mode=exact&word=ni%27o)* separates paragraphs (covering different topics of discussion). In a long text or utterance, the topical structure of the text may be indicated by multiple *[ni'o](/glossary/?mode=exact&word=ni%27o)* s, with perhaps *ni'oni'oni'o* used to indicate a chapter, *ni'oni'o* to indicate a section, and a single *[ni'o](/glossary/?mode=exact&word=ni%27o)* to indicate a subtopic corresponding to a single English paragraph.
+The cmavo _[ni'o](/glossary/?mode=exact&word=ni%27o)_ separates paragraphs (covering different topics of discussion). In a long text or utterance, the topical structure of the text may be indicated by multiple _[ni'o](/glossary/?mode=exact&word=ni%27o)_ s, with perhaps _ni'oni'oni'o_ used to indicate a chapter, _ni'oni'o_ to indicate a section, and a single _[ni'o](/glossary/?mode=exact&word=ni%27o)_ to indicate a subtopic corresponding to a single English paragraph.
 
-The cmavo *[i](/glossary/?mode=exact&word=i)* separates sentences. It is sometimes compounded with words that modify the exact meaning (the semantics) of the sentence in the context of the utterance. (The cmavo *[xu](/glossary/?mode=exact&word=xu)*, discussed in [Section 2.15](/chapter02/#215-questions "2.15. Questions"), is one such word – it turns the sentence from a statement to a question about truth.) When more than one person is talking, a new speaker will usually omit the *[i](/glossary/?mode=exact&word=i)* even though she/he may be continuing on the same topic.
+The cmavo _[i](/glossary/?mode=exact&word=i)_ separates sentences. It is sometimes compounded with words that modify the exact meaning (the semantics) of the sentence in the context of the utterance. (The cmavo _[xu](/glossary/?mode=exact&word=xu)_, discussed in [Section 2.15](/chapter02/#215-questions '2.15. Questions'), is one such word – it turns the sentence from a statement to a question about truth.) When more than one person is talking, a new speaker will usually omit the _[i](/glossary/?mode=exact&word=i)_ even though she/he may be continuing on the same topic.
 
-It is still O.K. for a new speaker to say the *[i](/glossary/?mode=exact&word=i)* before continuing; indeed, it is encouraged for maximum clarity (since it is possible that the second speaker might merely be adding words onto the end of the first speaker's sentence). A good translation for *[i](/glossary/?mode=exact&word=i)* is the “and” used in run-on sentences when people are talking informally: “I did this, and then I did that, and ..., and ...”.
+It is still O.K. for a new speaker to say the _[i](/glossary/?mode=exact&word=i)_ before continuing; indeed, it is encouraged for maximum clarity (since it is possible that the second speaker might merely be adding words onto the end of the first speaker's sentence). A good translation for _[i](/glossary/?mode=exact&word=i)_ is the “and” used in run-on sentences when people are talking informally: “I did this, and then I did that, and ..., and ...”.
 
 ## 2.9. tanru
 
-When two gismu are adjacent, the first one modifies the second, and the selbri takes its place structure from the rightmost word. Such combinations of gismu are called *[tanru](/glossary/?mode=exact&word=tanru)*. For example,
+When two gismu are adjacent, the first one modifies the second, and the selbri takes its place structure from the rightmost word. Such combinations of gismu are called _[tanru](/glossary/?mode=exact&word=tanru)_. For example,
 
 ##### Example 2.25.
 
@@ -465,9 +465,9 @@ would not necessarily imply any trickery or deception, unlike the English idiom,
 
 :::
 
-must always be an insect with large brightly-colored wings, of the family *Lepidoptera*.
+must always be an insect with large brightly-colored wings, of the family _Lepidoptera_.
 
-The place structure of a tanru is always that of the final component of the tanru. Thus, the following has the place structure of *[klama](/glossary/?mode=exact&word=klama)*:
+The place structure of a tanru is always that of the final component of the tanru. Thus, the following has the place structure of _[klama](/glossary/?mode=exact&word=klama)_:
 
 ##### Example 2.32.
 
@@ -480,7 +480,7 @@ The place structure of a tanru is always that of the final component of the tanr
 
 :::
 
-With the conversion *se klama* as the final component of the tanru, the place structure of the entire selbri is that of *se klama*: the x1 place is the destination, and the x2 place is the one who goes:
+With the conversion _se klama_ as the final component of the tanru, the place structure of the entire selbri is that of _se klama_: the x1 place is the destination, and the x2 place is the one who goes:
 
 ##### Example 2.33.
 
@@ -507,7 +507,7 @@ The following example shows that there is more to conversion than merely switchi
 
 :::
 
-has the place structure of *[tavla](/glossary/?mode=exact&word=tavla)*, but note the two distinct interpretations.
+has the place structure of _[tavla](/glossary/?mode=exact&word=tavla)_, but note the two distinct interpretations.
 
 Now, using conversion, we can modify the place structure order:
 
@@ -553,7 +553,7 @@ and we see that the manner in which Tom is seen as beautiful by Mary changes, bu
 
 ## 2.10. Description sumti
 
-Often we wish to talk about things other than the speaker, the listener and things we can point to. Let's say I want to talk about a talker other than *[mi](/glossary/?mode=exact&word=mi)*. What I want to talk about would naturally fit into the first place of *[tavla](/glossary/?mode=exact&word=tavla)*. Lojban, it turns out, has an operator that pulls this first place out of a selbri and converts it to a sumti called a “description sumti”. The description sumti *le tavla ku* means “the talker”, and may be used wherever any sumti may be used.
+Often we wish to talk about things other than the speaker, the listener and things we can point to. Let's say I want to talk about a talker other than _[mi](/glossary/?mode=exact&word=mi)_. What I want to talk about would naturally fit into the first place of _[tavla](/glossary/?mode=exact&word=tavla)_. Lojban, it turns out, has an operator that pulls this first place out of a selbri and converts it to a sumti called a “description sumti”. The description sumti _le tavla ku_ means “the talker”, and may be used wherever any sumti may be used.
 
 For example,
 
@@ -575,9 +575,9 @@ I talk to you about the talker
 
 where “the talker” is presumably someone other than me, though not necessarily.
 
-Similarly *le sutra tavla ku* is “the fast talker”, and *le sutra te tavla ku* is “the fast subject of talk” or “the subject of fast talk”. Which of these related meanings is understood will depend on the context in which the expression is used. The most plausible interpretation within the context will generally be assumed by a listener to be the intended one.
+Similarly _le sutra tavla ku_ is “the fast talker”, and _le sutra te tavla ku_ is “the fast subject of talk” or “the subject of fast talk”. Which of these related meanings is understood will depend on the context in which the expression is used. The most plausible interpretation within the context will generally be assumed by a listener to be the intended one.
 
-In many cases the word *[ku](/glossary/?mode=exact&word=ku)* may be omitted. In particular, it is never necessary in a description at the end of a sentence, so:
+In many cases the word _[ku](/glossary/?mode=exact&word=ku)_ may be omitted. In particular, it is never necessary in a description at the end of a sentence, so:
 
 ##### Example 2.40.
 
@@ -590,11 +590,11 @@ In many cases the word *[ku](/glossary/?mode=exact&word=ku)* may be omitted. In 
 
 :::
 
-means exactly the same thing as [Example 2.38](/chapter02/#example-238 "Example 2.38.").
+means exactly the same thing as [Example 2.38](/chapter02/#example-238 'Example 2.38.').
 
-There is a problem when we want to say “The fast one is talking.” The “obvious” translation *le sutra tavla* turns out to mean “the fast talker”, and has no selbri at all. To solve this problem we can use the word *[cu](/glossary/?mode=exact&word=cu)*, which so far has always been optional, in front of the selbri.
+There is a problem when we want to say “The fast one is talking.” The “obvious” translation _le sutra tavla_ turns out to mean “the fast talker”, and has no selbri at all. To solve this problem we can use the word _[cu](/glossary/?mode=exact&word=cu)_, which so far has always been optional, in front of the selbri.
 
-The word *[cu](/glossary/?mode=exact&word=cu)* has no meaning, and exists only to mark the beginning of the selbri within the bridi, separating it from a previous sumti. It comes before any other part of the selbri, including other cmavo like *[se](/glossary/?mode=exact&word=se)* or *[te](/glossary/?mode=exact&word=te)*. Thus:
+The word _[cu](/glossary/?mode=exact&word=cu)_ has no meaning, and exists only to mark the beginning of the selbri within the bridi, separating it from a previous sumti. It comes before any other part of the selbri, including other cmavo like _[se](/glossary/?mode=exact&word=se)_ or _[te](/glossary/?mode=exact&word=te)_. Thus:
 
 ##### Example 2.41.
 
@@ -653,13 +653,13 @@ Consider the following more complex example, with two description sumti.
 
 :::
 
-The sumti *le vecnu* contains the selbri *[vecnu](/glossary/?mode=exact&word=vecnu)*, which has the “seller” in the x1 place, and uses it in this sentence to describe a particular “seller” that the speaker has in mind (one that he or she probably expects the listener will also know about). Similarly, the speaker has a particular blue-green thing in mind, which is described using *[le](/glossary/?mode=exact&word=le)* to mark *[blari'o](/glossary/?mode=exact&word=blari%27o)*, a selbri whose first sumti is something blue-green.
+The sumti _le vecnu_ contains the selbri _[vecnu](/glossary/?mode=exact&word=vecnu)_, which has the “seller” in the x1 place, and uses it in this sentence to describe a particular “seller” that the speaker has in mind (one that he or she probably expects the listener will also know about). Similarly, the speaker has a particular blue-green thing in mind, which is described using _[le](/glossary/?mode=exact&word=le)_ to mark _[blari'o](/glossary/?mode=exact&word=blari%27o)_, a selbri whose first sumti is something blue-green.
 
-It is safe to omit both occurrences of *[ku](/glossary/?mode=exact&word=ku)* in [Example 2.45](/chapter02/#example-245 "Example 2.45."), and it is also safe to omit the *[cu](/glossary/?mode=exact&word=cu)*.
+It is safe to omit both occurrences of _[ku](/glossary/?mode=exact&word=ku)_ in [Example 2.45](/chapter02/#example-245 'Example 2.45.'), and it is also safe to omit the _[cu](/glossary/?mode=exact&word=cu)_.
 
 ## 2.11. Examples of brivla
 
-The simplest form of selbri is an individual word. A word which may by itself express a selbri relation is called a *[brivla](/glossary/?mode=exact&word=brivla)*. The three types of brivla are gismu (root words), lujvo (compounds), and fu'ivla (borrowings from other languages). All have identical grammatical uses. So far, most of our selbri have been gismu or tanru built from gismu.
+The simplest form of selbri is an individual word. A word which may by itself express a selbri relation is called a _[brivla](/glossary/?mode=exact&word=brivla)_. The three types of brivla are gismu (root words), lujvo (compounds), and fu'ivla (borrowings from other languages). All have identical grammatical uses. So far, most of our selbri have been gismu or tanru built from gismu.
 
 gismu:
 
@@ -702,7 +702,7 @@ fu'ivla:
 
 :::
 
-Some cmavo may also serve as selbri, acting as variables that stand for another selbri. The most commonly used of these is *[go'i](/glossary/?mode=exact&word=go%27i)*, which represents the main bridi of the previous Lojban sentence, with any new sumti or other sentence features being expressed replacing the previously expressed ones. Thus, in this context:
+Some cmavo may also serve as selbri, acting as variables that stand for another selbri. The most commonly used of these is _[go'i](/glossary/?mode=exact&word=go%27i)_, which represents the main bridi of the previous Lojban sentence, with any new sumti or other sentence features being expressed replacing the previously expressed ones. Thus, in this context:
 
 ##### Example 2.49.
 
@@ -717,7 +717,7 @@ Some cmavo may also serve as selbri, acting as variables that stand for another 
 
 That (is spaghetti), too.
 
-## 2.12. The sumti *di'u* and *la'e di'u*
+## 2.12. The sumti _di'u_ and _la'e di'u_
 
 In English, I might say “The dog is beautiful”, and you might reply “This pleases me.” How do you know what “this” refers to? Lojban uses different expressions to convey the possible meanings of the English:
 
@@ -771,11 +771,11 @@ This (the last sentence) pleases me (perhaps because it is grammatical or sounds
 
 This (the meaning of the last sentence; i.e. that the dog is beautiful) pleases me.
 
-[Example 2.53](/chapter02/#example-253 "Example 2.53.") uses one sumti to point to or refer to another by inference. It is common to write *[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)* as a single word; it is used more often than *[di'u](/glossary/?mode=exact&word=di%27u)* by itself.
+[Example 2.53](/chapter02/#example-253 'Example 2.53.') uses one sumti to point to or refer to another by inference. It is common to write _[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)_ as a single word; it is used more often than _[di'u](/glossary/?mode=exact&word=di%27u)_ by itself.
 
 ## 2.13. Possession
 
-“Possession” refers to the concept of specifying an object by saying who it belongs to (or with). A full explanation of Lojban possession is given in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated"). A simple means of expressing possession, however, is to place a sumti representing the possessor of an object within the description sumti that refers to the object: specifically, between the *[le](/glossary/?mode=exact&word=le)* and the selbri of the description:
+“Possession” refers to the concept of specifying an object by saying who it belongs to (or with). A full explanation of Lojban possession is given in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated'). A simple means of expressing possession, however, is to place a sumti representing the possessor of an object within the description sumti that refers to the object: specifically, between the _[le](/glossary/?mode=exact&word=le)_ and the selbri of the description:
 
 ##### Example 2.54.
 
@@ -794,7 +794,7 @@ In Lojban, possession doesn't necessarily mean ownership: one may “possess” 
 
 ## 2.14. Vocatives and commands
 
-You may call someone's attention to the fact that you are addressing them by using *[doi](/glossary/?mode=exact&word=doi)* followed by their name. The sentence
+You may call someone's attention to the fact that you are addressing them by using _[doi](/glossary/?mode=exact&word=doi)_ followed by their name. The sentence
 
 ##### Example 2.55.
 
@@ -806,9 +806,9 @@ You may call someone's attention to the fact that you are addressing them by usi
 
 :::
 
-means “Oh, John, I'm talking to you”. It also has the effect of setting the value of *[do](/glossary/?mode=exact&word=do)*; *[do](/glossary/?mode=exact&word=do)* now refers to “John” until it is changed in some way in the conversation. Note that [Example 2.55](/chapter02/#example-255 "Example 2.55.") is not a bridi, but it is a legitimate Lojban sentence nevertheless; it is known as a “vocative phrase”.
+means “Oh, John, I'm talking to you”. It also has the effect of setting the value of _[do](/glossary/?mode=exact&word=do)_; _[do](/glossary/?mode=exact&word=do)_ now refers to “John” until it is changed in some way in the conversation. Note that [Example 2.55](/chapter02/#example-255 'Example 2.55.') is not a bridi, but it is a legitimate Lojban sentence nevertheless; it is known as a “vocative phrase”.
 
-Other cmavo can be used instead of *[doi](/glossary/?mode=exact&word=doi)* in a vocative phrase, with a different significance. For example, the cmavo *[coi](/glossary/?mode=exact&word=coi)* means “hello” and *[co'o](/glossary/?mode=exact&word=co%27o)* means “good-bye”. Either word may stand alone, they may follow one another, or either may be followed by a pause and a name. (Vocative phrases with *[doi](/glossary/?mode=exact&word=doi)* do not need a pause before the name.)
+Other cmavo can be used instead of _[doi](/glossary/?mode=exact&word=doi)_ in a vocative phrase, with a different significance. For example, the cmavo _[coi](/glossary/?mode=exact&word=coi)_ means “hello” and _[co'o](/glossary/?mode=exact&word=co%27o)_ means “good-bye”. Either word may stand alone, they may follow one another, or either may be followed by a pause and a name. (Vocative phrases with _[doi](/glossary/?mode=exact&word=doi)_ do not need a pause before the name.)
 
 ##### Example 2.56.
 
@@ -845,7 +845,7 @@ Commands are expressed in Lojban by a simple variation of the main bridi structu
 
 :::
 
-you are simply making a statement of fact. In order to issue a command in Lojban, substitute the word *[ko](/glossary/?mode=exact&word=ko)* for *[do](/glossary/?mode=exact&word=do)*. The bridi
+you are simply making a statement of fact. In order to issue a command in Lojban, substitute the word _[ko](/glossary/?mode=exact&word=ko)_ for _[do](/glossary/?mode=exact&word=do)_. The bridi
 
 ##### Example 2.59.
 
@@ -857,7 +857,7 @@ you are simply making a statement of fact. In order to issue a command in Lojban
 
 :::
 
-instructs the listener to do whatever is necessary to make [Example 2.58](/chapter02/#example-258 "Example 2.58.") true; it means “Talk!” Other examples:
+instructs the listener to do whatever is necessary to make [Example 2.58](/chapter02/#example-258 'Example 2.58.') true; it means “Talk!” Other examples:
 
 ##### Example 2.60.
 
@@ -871,7 +871,7 @@ instructs the listener to do whatever is necessary to make [Example 2.58](/chapt
 
 Be fast!
 
-The *[ko](/glossary/?mode=exact&word=ko)* need not be in the x1 place, but rather can occur anywhere a sumti is allowed, leading to possible Lojban commands that are very unlike English commands:
+The _[ko](/glossary/?mode=exact&word=ko)_ need not be in the x1 place, but rather can occur anywhere a sumti is allowed, leading to possible Lojban commands that are very unlike English commands:
 
 ##### Example 2.61.
 
@@ -886,7 +886,7 @@ The *[ko](/glossary/?mode=exact&word=ko)* need not be in the x1 place, but rathe
 Be talked to by me.
 Let me talk to you.
 
-The cmavo *[ko](/glossary/?mode=exact&word=ko)* can fill any appropriate sumti place, and can be used as often as is appropriate for the selbri:
+The cmavo _[ko](/glossary/?mode=exact&word=ko)_ can fill any appropriate sumti place, and can be used as often as is appropriate for the selbri:
 
 ##### Example 2.62.
 
@@ -914,9 +914,9 @@ both mean “You take care of you” and “Be taken care of by you”, or to pu
 
 ## 2.15. Questions
 
-There are many kinds of questions in Lojban: full explanations appear in [Section 19.5](/chapter19/#195-questions-and-answers "19.5. Questions and answers") and in various other chapters throughout the book. In this chapter, we will introduce three kinds: sumti questions, selbri questions, and yes/no questions.
+There are many kinds of questions in Lojban: full explanations appear in [Section 19.5](/chapter19/#195-questions-and-answers '19.5. Questions and answers') and in various other chapters throughout the book. In this chapter, we will introduce three kinds: sumti questions, selbri questions, and yes/no questions.
 
-The cmavo *[ma](/glossary/?mode=exact&word=ma)* is used to create a sumti question: it indicates that the speaker wishes to know the sumti which should be placed at the location of the *[ma](/glossary/?mode=exact&word=ma)* to make the bridi true. It can be translated as “Who?” or “What?” in most cases, but also serves for “When?”, “Where?”, and “Why?” when used in sumti places that express time, location, or cause. For example:
+The cmavo _[ma](/glossary/?mode=exact&word=ma)_ is used to create a sumti question: it indicates that the speaker wishes to know the sumti which should be placed at the location of the _[ma](/glossary/?mode=exact&word=ma)_ to make the bridi true. It can be translated as “Who?” or “What?” in most cases, but also serves for “When?”, “Where?”, and “Why?” when used in sumti places that express time, location, or cause. For example:
 
 ##### Example 2.64.
 
@@ -945,7 +945,7 @@ The listener can reply by simply stating a sumti:
 
 John (is talking to you about me).
 
-Like *[ko](/glossary/?mode=exact&word=ko)*, *[ma](/glossary/?mode=exact&word=ma)* can occur in any position where a sumti is allowed, not just in the first position:
+Like _[ko](/glossary/?mode=exact&word=ko)_, _[ma](/glossary/?mode=exact&word=ma)_ can occur in any position where a sumti is allowed, not just in the first position:
 
 ##### Example 2.66.
 
@@ -958,7 +958,7 @@ Like *[ko](/glossary/?mode=exact&word=ko)*, *[ma](/glossary/?mode=exact&word=ma)
 
 :::
 
-A *[ma](/glossary/?mode=exact&word=ma)* can also appear in multiple sumti positions in one sentence, in effect asking several questions at once.
+A _[ma](/glossary/?mode=exact&word=ma)_ can also appear in multiple sumti positions in one sentence, in effect asking several questions at once.
 
 ##### Example 2.67.
 
@@ -971,9 +971,9 @@ A *[ma](/glossary/?mode=exact&word=ma)* can also appear in multiple sumti positi
 
 :::
 
-The two separate *[ma](/glossary/?mode=exact&word=ma)* positions ask two separate questions, and can therefore be answered with different values in each sumti place.
+The two separate _[ma](/glossary/?mode=exact&word=ma)_ positions ask two separate questions, and can therefore be answered with different values in each sumti place.
 
-The cmavo *[mo](/glossary/?mode=exact&word=mo)* is the selbri analogue of *[ma](/glossary/?mode=exact&word=ma)*. It asks the respondent to provide a selbri that would be a true relation if inserted in place of the *[mo](/glossary/?mode=exact&word=mo)*:
+The cmavo _[mo](/glossary/?mode=exact&word=mo)_ is the selbri analogue of _[ma](/glossary/?mode=exact&word=ma)_. It asks the respondent to provide a selbri that would be a true relation if inserted in place of the _[mo](/glossary/?mode=exact&word=mo)_:
 
 ##### Example 2.68.
 
@@ -986,7 +986,7 @@ The cmavo *[mo](/glossary/?mode=exact&word=mo)* is the selbri analogue of *[ma](
 
 :::
 
-A *[mo](/glossary/?mode=exact&word=mo)* may be used anywhere a brivla or other selbri might. Keep this in mind for later examples. Unfortunately, by itself, *[mo](/glossary/?mode=exact&word=mo)* is a very non-specific question. The response to the question in [Example 2.68](/chapter02/#example-268 "Example 2.68.") could be:
+A _[mo](/glossary/?mode=exact&word=mo)_ may be used anywhere a brivla or other selbri might. Keep this in mind for later examples. Unfortunately, by itself, _[mo](/glossary/?mode=exact&word=mo)_ is a very non-specific question. The response to the question in [Example 2.68](/chapter02/#example-268 'Example 2.68.') could be:
 
 ##### Example 2.69.
 
@@ -1014,9 +1014,9 @@ or:
 
 I talk.
 
-Clearly, *[mo](/glossary/?mode=exact&word=mo)* requires some cooperation between the speaker and the respondent to ensure that the right question is being answered. If context doesn't make the question specific enough, the speaker must ask the question more specifically using a more complex construction such as a tanru (see [Section 2.9](/chapter02/#29-tanru "2.9. tanru")).
+Clearly, _[mo](/glossary/?mode=exact&word=mo)_ requires some cooperation between the speaker and the respondent to ensure that the right question is being answered. If context doesn't make the question specific enough, the speaker must ask the question more specifically using a more complex construction such as a tanru (see [Section 2.9](/chapter02/#29-tanru '2.9. tanru')).
 
-It is perfectly permissible for the respondent to fill in other unspecified places in responding to a *[mo](/glossary/?mode=exact&word=mo)* question. Thus, the respondent in [Example 2.70](/chapter02/#example-270 "Example 2.70.") could have also specified an audience, a topic, and/or a language in the response.
+It is perfectly permissible for the respondent to fill in other unspecified places in responding to a _[mo](/glossary/?mode=exact&word=mo)_ question. Thus, the respondent in [Example 2.70](/chapter02/#example-270 'Example 2.70.') could have also specified an audience, a topic, and/or a language in the response.
 
 Finally, we must consider questions that can be answered “Yes” or “No”, such as
 
@@ -1024,13 +1024,13 @@ Finally, we must consider questions that can be answered “Yes” or “No”, 
 
 Are you talking to me?
 
-Like all yes-or-no questions in English, [Example 2.71](/chapter02/#example-271 "Example 2.71.") may be reformulated as
+Like all yes-or-no questions in English, [Example 2.71](/chapter02/#example-271 'Example 2.71.') may be reformulated as
 
 ##### Example 2.72.
 
 Is it true that you are talking to me?
 
-In Lojban we have a word that asks precisely that question in precisely the same way. The cmavo *[xu](/glossary/?mode=exact&word=xu)*, when placed in front of a bridi, asks whether that bridi is true as stated. So
+In Lojban we have a word that asks precisely that question in precisely the same way. The cmavo _[xu](/glossary/?mode=exact&word=xu)_, when placed in front of a bridi, asks whether that bridi is true as stated. So
 
 ##### Example 2.73.
 
@@ -1043,9 +1043,9 @@ In Lojban we have a word that asks precisely that question in precisely the same
 
 :::
 
-is the Lojban translation of [Example 2.71](/chapter02/#example-271 "Example 2.71.").
+is the Lojban translation of [Example 2.71](/chapter02/#example-271 'Example 2.71.').
 
-The answer “Yes” may be given by simply restating the bridi without the *[xu](/glossary/?mode=exact&word=xu)* question word. Lojban has a shorthand for doing this with the word *[go'i](/glossary/?mode=exact&word=go%27i)*, mentioned in [Section 2.11](/chapter02/#211-examples-of-brivla "2.11. Examples of brivla"). Instead of a negative answer, the bridi may be restated in such a way as to make it true. If this can be done by substituting sumti, it may be done with *[go'i](/glossary/?mode=exact&word=go%27i)* as well. For example:
+The answer “Yes” may be given by simply restating the bridi without the _[xu](/glossary/?mode=exact&word=xu)_ question word. Lojban has a shorthand for doing this with the word _[go'i](/glossary/?mode=exact&word=go%27i)_, mentioned in [Section 2.11](/chapter02/#211-examples-of-brivla '2.11. Examples of brivla'). Instead of a negative answer, the bridi may be restated in such a way as to make it true. If this can be done by substituting sumti, it may be done with _[go'i](/glossary/?mode=exact&word=go%27i)_ as well. For example:
 
 ##### Example 2.74.
 
@@ -1087,7 +1087,7 @@ or
 
 I am healthy.
 
-(Note that *[do](/glossary/?mode=exact&word=do)* to the questioner is *[mi](/glossary/?mode=exact&word=mi)* to the respondent.)
+(Note that _[do](/glossary/?mode=exact&word=do)_ to the questioner is _[mi](/glossary/?mode=exact&word=mi)_ to the respondent.)
 
 or
 
@@ -1117,7 +1117,7 @@ or
 
 The talker is healthy.
 
-A general negative answer may be given by *na go'i*. *[na](/glossary/?mode=exact&word=na)* may be placed before any selbri (but after the *[cu](/glossary/?mode=exact&word=cu)*). It is equivalent to stating “It is not true that ...” before the bridi. It does not imply that anything else is true or untrue, only that that specific bridi is not true. More details on negative statements are available in [Chapter 15](/chapter15/ "Chapter 15. “No” Problems: On Lojban Negation").
+A general negative answer may be given by _na go'i_. _[na](/glossary/?mode=exact&word=na)_ may be placed before any selbri (but after the _[cu](/glossary/?mode=exact&word=cu)_). It is equivalent to stating “It is not true that ...” before the bridi. It does not imply that anything else is true or untrue, only that that specific bridi is not true. More details on negative statements are available in [Chapter 15](/chapter15/ 'Chapter 15. “No” Problems: On Lojban Negation').
 
 ## 2.16. Indicators
 
@@ -1206,7 +1206,7 @@ Not all indicators indicate attitudes. Discursives, another group of cmavo with 
 
 :::
 
-Another group of indicators are called “evidentials”. Evidentials show the speaker's relationship to the statement, specifically how the speaker came to make the statement. These include *[za'a](/glossary/?mode=exact&word=za%27a)* (I directly observe the relationship), *[pe'i](/glossary/?mode=exact&word=pe%27i)* (I believe that the relationship holds), *[ru'a](/glossary/?mode=exact&word=ru%27a)* (I postulate the relationship), and others. Many American Indian languages use this kind of words.
+Another group of indicators are called “evidentials”. Evidentials show the speaker's relationship to the statement, specifically how the speaker came to make the statement. These include _[za'a](/glossary/?mode=exact&word=za%27a)_ (I directly observe the relationship), _[pe'i](/glossary/?mode=exact&word=pe%27i)_ (I believe that the relationship holds), _[ru'a](/glossary/?mode=exact&word=ru%27a)_ (I postulate the relationship), and others. Many American Indian languages use this kind of words.
 
 ##### Example 2.85.
 
@@ -1259,7 +1259,7 @@ The Lojban sentence
 
 :::
 
-serves as a translation of either [Example 2.87](/chapter02/#example-287 "Example 2.87.") or [Example 2.88](/chapter02/#example-288 "Example 2.88."), and of many other possible English sentences as well. It is not marked for tense, and can refer to an event in the past, the present or the future. This rule does not mean that Lojban has no way of representing the time of an event. A close translation of [Example 2.87](/chapter02/#example-287 "Example 2.87.") would be:
+serves as a translation of either [Example 2.87](/chapter02/#example-287 'Example 2.87.') or [Example 2.88](/chapter02/#example-288 'Example 2.88.'), and of many other possible English sentences as well. It is not marked for tense, and can refer to an event in the past, the present or the future. This rule does not mean that Lojban has no way of representing the time of an event. A close translation of [Example 2.87](/chapter02/#example-287 'Example 2.87.') would be:
 
 ##### Example 2.90.
 
@@ -1272,7 +1272,7 @@ serves as a translation of either [Example 2.87](/chapter02/#example-287 "Exampl
 
 :::
 
-where the tag *[pu](/glossary/?mode=exact&word=pu)* forces the sentence to refer to a time in the past. Similarly,
+where the tag _[pu](/glossary/?mode=exact&word=pu)_ forces the sentence to refer to a time in the past. Similarly,
 
 ##### Example 2.91.
 
@@ -1285,9 +1285,9 @@ where the tag *[pu](/glossary/?mode=exact&word=pu)* forces the sentence to refer
 
 :::
 
-necessarily refers to the present, because of the tag *[ca](/glossary/?mode=exact&word=ca)*. Tags used in this way always appear at the very beginning of the selbri, just after the *[cu](/glossary/?mode=exact&word=cu)*, and they may make a *[cu](/glossary/?mode=exact&word=cu)* unnecessary, since tags cannot be absorbed into tanru. Such tags serve as an equivalent to English tenses and adverbs. In Lojban, tense information is completely optional. If unspecified, the appropriate tense is picked up from context.
+necessarily refers to the present, because of the tag _[ca](/glossary/?mode=exact&word=ca)_. Tags used in this way always appear at the very beginning of the selbri, just after the _[cu](/glossary/?mode=exact&word=cu)_, and they may make a _[cu](/glossary/?mode=exact&word=cu)_ unnecessary, since tags cannot be absorbed into tanru. Such tags serve as an equivalent to English tenses and adverbs. In Lojban, tense information is completely optional. If unspecified, the appropriate tense is picked up from context.
 
-Lojban also extends the notion of “tense” to refer not only to time but to space. The following example uses the tag *[vu](/glossary/?mode=exact&word=vu)* to specify that the event it describes happens far away from the speaker:
+Lojban also extends the notion of “tense” to refer not only to time but to space. The following example uses the tag _[vu](/glossary/?mode=exact&word=vu)_ to specify that the event it describes happens far away from the speaker:
 
 ##### Example 2.92.
 
@@ -1315,7 +1315,7 @@ In addition, tense tags (either for time or space) can be prefixed to the selbri
 
 (Since Lojban tense is optional, we don't know when he or she talks.)
 
-Tensed sumti with space tags correspond roughly to the English use of “this” or “that” as adjectives, as in the following example, which uses the tag *[vi](/glossary/?mode=exact&word=vi)* meaning “nearby”:
+Tensed sumti with space tags correspond roughly to the English use of “this” or “that” as adjectives, as in the following example, which uses the tag _[vi](/glossary/?mode=exact&word=vi)_ meaning “nearby”:
 
 ##### Example 2.94.
 
@@ -1330,9 +1330,9 @@ Tensed sumti with space tags correspond roughly to the English use of “this”
 
 This runner talks.
 
-Do not confuse the use of *[vi](/glossary/?mode=exact&word=vi)* in [Example 2.94](/chapter02/#example-294 "Example 2.94.") with the cmavo *[ti](/glossary/?mode=exact&word=ti)*, which also means “this”, but in the sense of “this thing”.
+Do not confuse the use of _[vi](/glossary/?mode=exact&word=vi)_ in [Example 2.94](/chapter02/#example-294 'Example 2.94.') with the cmavo _[ti](/glossary/?mode=exact&word=ti)_, which also means “this”, but in the sense of “this thing”.
 
-Furthermore, a tense tag can appear both on the selbri and within a description, as in the following example (where *[ba](/glossary/?mode=exact&word=ba)* is the tag for future time):
+Furthermore, a tense tag can appear both on the selbri and within a description, as in the following example (where _[ba](/glossary/?mode=exact&word=ba)_ is the tag for future time):
 
 ##### Example 2.95.
 
@@ -1350,19 +1350,18 @@ This talker will go.
 
 ## 2.18. Lojban grammatical terms
 
-Here is a review of the Lojban grammatical terms used in this chapter, plus some others used throughout this book. Only terms that are themselves Lojban words are included: there are of course many expressions like “indicator” in [Chapter 16](/chapter16/ "Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic") that are not explained here. See the Index for further help with these.
+Here is a review of the Lojban grammatical terms used in this chapter, plus some others used throughout this book. Only terms that are themselves Lojban words are included: there are of course many expressions like “indicator” in [Chapter 16](/chapter16/ 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic') that are not explained here. See the Index for further help with these.
 
-|                                |                                                                                                                                                                                                                                                                                                                            |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| *[bridi](/glossary/?mode=exact&word=bridi)*    | predication; the basic unit of Lojban expression; the main kind of Lojban sentence; a claim that some objects stand in some relationship, or that some single object has some property.                                                                                                                                    |
-| *[sumti](/glossary/?mode=exact&word=sumti)*    | argument; words identifying something which stands in a specified relationship to something else, or which has a specified property. See [Chapter 6](/chapter06/ "Chapter 6. To Speak Of Many Things: The Lojban sumti").                                                                                                  |
-| *[selbri](/glossary/?mode=exact&word=selbri)*  | logical predicate; the core of a bridi; the word or words specifying the relationship between the objects referred to by the sumti. See [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").                                                                               |
-| *[cmavo](/glossary/?mode=exact&word=cmavo)*    | one of the Lojban parts of speech; a short word; a structural word; a word used for its grammatical function.                                                                                                                                                                                                              |
-| *[brivla](/glossary/?mode=exact&word=brivla)*  | one of the Lojban parts of speech; a content word; a predicate word; can function as a selbri; is a gismu, a lujvo, or a fu'ivla. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology").                                                                                                 |
-| *[gismu](/glossary/?mode=exact&word=gismu)*    | a root word; a kind of brivla; has associated rafsi. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology").                                                                                                                                                                              |
-| *[lujvo](/glossary/?mode=exact&word=lujvo)*    | a compound word; a kind of brivla; may or may not appear in a dictionary; does not have associated rafsi. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology") and [Chapter 12](/chapter12/ "Chapter 12. Dog House And White House: Determining lujvo Place Structures").               |
-| *[fu'ivla](/glossary/?mode=exact&word=fu%27ivla)* | a borrowed word; a kind of brivla; may or may not appear in a dictionary; copied in a modified form from some non-Lojban language; usually refers to some aspect of culture or the natural world; does not have associated rafsi. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology"). |
-| *[rafsi](/glossary/?mode=exact&word=rafsi)*    | a word fragment; one or more is associated with each gismu; can be assembled according to rules in order to make lujvo; not a valid word by itself. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology").                                                                               |
-| *[tanru](/glossary/?mode=exact&word=tanru)*    | a group of two or more brivla, possibly with associated cmavo, that form a selbri; always divisible into two parts, with the first part modifying the meaning of the second part (which is taken to be basic). See [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").    |
-| *[selma'o](/glossary/?mode=exact&word=selma%27o)* | a group of cmavo that have the same grammatical use (can appear interchangeably in sentences, as far as the grammar is concerned) but differ in meaning or other usage. See [Chapter 20](/chapter20/ "Chapter 20. A Catalogue of selma'o").                                                                                |
-
+|                                                   |                                                                                                                                                                                                                                                                                                                            |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _[bridi](/glossary/?mode=exact&word=bridi)_       | predication; the basic unit of Lojban expression; the main kind of Lojban sentence; a claim that some objects stand in some relationship, or that some single object has some property.                                                                                                                                    |
+| _[sumti](/glossary/?mode=exact&word=sumti)_       | argument; words identifying something which stands in a specified relationship to something else, or which has a specified property. See [Chapter 6](/chapter06/ 'Chapter 6. To Speak Of Many Things: The Lojban sumti').                                                                                                  |
+| _[selbri](/glossary/?mode=exact&word=selbri)_     | logical predicate; the core of a bridi; the word or words specifying the relationship between the objects referred to by the sumti. See [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").                                                                               |
+| _[cmavo](/glossary/?mode=exact&word=cmavo)_       | one of the Lojban parts of speech; a short word; a structural word; a word used for its grammatical function.                                                                                                                                                                                                              |
+| _[brivla](/glossary/?mode=exact&word=brivla)_     | one of the Lojban parts of speech; a content word; a predicate word; can function as a selbri; is a gismu, a lujvo, or a fu'ivla. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology').                                                                                                 |
+| _[gismu](/glossary/?mode=exact&word=gismu)_       | a root word; a kind of brivla; has associated rafsi. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology').                                                                                                                                                                              |
+| _[lujvo](/glossary/?mode=exact&word=lujvo)_       | a compound word; a kind of brivla; may or may not appear in a dictionary; does not have associated rafsi. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology') and [Chapter 12](/chapter12/ 'Chapter 12. Dog House And White House: Determining lujvo Place Structures').               |
+| _[fu'ivla](/glossary/?mode=exact&word=fu%27ivla)_ | a borrowed word; a kind of brivla; may or may not appear in a dictionary; copied in a modified form from some non-Lojban language; usually refers to some aspect of culture or the natural world; does not have associated rafsi. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology'). |
+| _[rafsi](/glossary/?mode=exact&word=rafsi)_       | a word fragment; one or more is associated with each gismu; can be assembled according to rules in order to make lujvo; not a valid word by itself. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology').                                                                               |
+| _[tanru](/glossary/?mode=exact&word=tanru)_       | a group of two or more brivla, possibly with associated cmavo, that form a selbri; always divisible into two parts, with the first part modifying the meaning of the second part (which is taken to be basic). See [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").    |
+| _[selma'o](/glossary/?mode=exact&word=selma%27o)_ | a group of cmavo that have the same grammatical use (can appear interchangeably in sentences, as far as the grammar is concerned) but differ in meaning or other usage. See [Chapter 20](/chapter20/ "Chapter 20. A Catalogue of selma'o").                                                                                |

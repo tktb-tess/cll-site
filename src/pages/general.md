@@ -3683,16 +3683,16 @@ title: 'General Index'
   of bridi-tail as opposed to tanru: [Logical connection within tanru](/chapter14/#idm47077884256432)
   of bridi-tails
 
-    forethought: [Multiple compound bridi](/chapter14/#idm47077884613312)
-    restriction on ke: [Multiple compound bridi](/chapter14/#idm47077884701056)
+  forethought: [Multiple compound bridi](/chapter14/#idm47077884613312)
+  restriction on ke: [Multiple compound bridi](/chapter14/#idm47077884701056)
 
   of forethought termsets: [Termset logical connection](/chapter14/#idm47077884419392)
   of modals: [Logical and non-logical connection of modals](/chapter09/#idm47077897588368)
   of more than 2 sentences
 
-    all or none: [More than two propositions](/chapter14/#idm47077885238016)
-    forethought: [More than two propositions](/chapter14/#idm47077885211968)
-    things to avoid: [More than two propositions](/chapter14/#idm47077885240544)
+  all or none: [More than two propositions](/chapter14/#idm47077885238016)
+  forethought: [More than two propositions](/chapter14/#idm47077885211968)
+  things to avoid: [More than two propositions](/chapter14/#idm47077885240544)
 
   of observatives
 
@@ -3701,8 +3701,8 @@ title: 'General Index'
   of selbri: [Compound bridi](/chapter14/#idm47077884935536)
   of sumti
 
-    grouping with parentheses: [Grouping of afterthought connectives](/chapter14/#idm47077884986880)
-    restriction on ke: [Grouping of afterthought connectives](/chapter14/#idm47077884988144)
+  grouping with parentheses: [Grouping of afterthought connectives](/chapter14/#idm47077884986880)
+  restriction on ke: [Grouping of afterthought connectives](/chapter14/#idm47077884988144)
 
   of tanru
 

@@ -23,9 +23,9 @@ and
 
 John picked up a stick and shook a stick.
 
-[Example 7.3](/chapter07/#example-73 "Example 7.3.") does not imply that the two sticks are necessarily the same, whereas [Example 7.2](/chapter07/#example-72 "Example 7.2.") requires that they are.
+[Example 7.3](/chapter07/#example-73 'Example 7.3.') does not imply that the two sticks are necessarily the same, whereas [Example 7.2](/chapter07/#example-72 'Example 7.2.') requires that they are.
 
-In Lojban, we have sumti rather than nouns, so our equivalent of pronouns are called by the hybrid term “pro-sumti”. A purely Lojban term would be *sumti cmavo*: all of the pro-sumti are cmavo belonging to selma'o KOhA. In exactly the same way, Lojban has a group of cmavo (belonging to selma'o GOhA) which serve as selbri or full bridi. These may be called “pro-bridi” or *bridi cmavo*. This chapter explains the uses of all the members of selma'o KOhA and GOhA. They fall into a number of groups, known as series: thus, in selma'o KOhA, we have among others the mi-series, the ko'a-series, the da-series, and so on. In each section, a series of pro-sumti is explained, and if there is a corresponding series of pro-bridi, it is explained and contrasted. Many pro-sumti series don't have pro-bridi analogues, however.
+In Lojban, we have sumti rather than nouns, so our equivalent of pronouns are called by the hybrid term “pro-sumti”. A purely Lojban term would be _sumti cmavo_: all of the pro-sumti are cmavo belonging to selma'o KOhA. In exactly the same way, Lojban has a group of cmavo (belonging to selma'o GOhA) which serve as selbri or full bridi. These may be called “pro-bridi” or _bridi cmavo_. This chapter explains the uses of all the members of selma'o KOhA and GOhA. They fall into a number of groups, known as series: thus, in selma'o KOhA, we have among others the mi-series, the ko'a-series, the da-series, and so on. In each section, a series of pro-sumti is explained, and if there is a corresponding series of pro-bridi, it is explained and contrasted. Many pro-sumti series don't have pro-bridi analogues, however.
 
 A few technical terms: The term “referent” means the thing to which a pro-sumti (by extension, a pro-bridi) refers. If the speaker of a sentence is James, then the referent of the word “I” is James. On the other hand, the term “antecedent” refers to a piece of language which a pro-sumti (or pro-bridi) implicitly repeats. In
 
@@ -49,9 +49,9 @@ The following cmavo are discussed in this section:
 | do'o | KOhA | mi-series | you and others               |
 | ko   | KOhA | mi-series | you-imperative               |
 
-The mi-series of pro-sumti refer to the speaker, the listener, and others in various combinations. *[mi](/glossary/?mode=exact&word=mi)* refers to the speaker and perhaps others for whom the speaker speaks; it may be a Lojbanic mass. *[do](/glossary/?mode=exact&word=do)* refers to the listener or listeners. Neither *[mi](/glossary/?mode=exact&word=mi)* nor *[do](/glossary/?mode=exact&word=do)* is specific about the number of persons referred to; for example, the foreman of a jury may refer to the members of the jury as *[mi](/glossary/?mode=exact&word=mi)*, since in speaking officially he represents all of them.
+The mi-series of pro-sumti refer to the speaker, the listener, and others in various combinations. _[mi](/glossary/?mode=exact&word=mi)_ refers to the speaker and perhaps others for whom the speaker speaks; it may be a Lojbanic mass. _[do](/glossary/?mode=exact&word=do)_ refers to the listener or listeners. Neither _[mi](/glossary/?mode=exact&word=mi)_ nor _[do](/glossary/?mode=exact&word=do)_ is specific about the number of persons referred to; for example, the foreman of a jury may refer to the members of the jury as _[mi](/glossary/?mode=exact&word=mi)_, since in speaking officially he represents all of them.
 
-The referents of *[mi](/glossary/?mode=exact&word=mi)* and *[do](/glossary/?mode=exact&word=do)* are usually obvious from the context, but may be assigned by the vocative words of selma'o COI, explained in [Section 13.14](/chapter13/#1314-vocative-scales "13.14. Vocative scales"). The vocative *[mi'e](/glossary/?mode=exact&word=mi%27e)* assigns *[mi](/glossary/?mode=exact&word=mi)*, whereas all of the other vocatives assign *[do](/glossary/?mode=exact&word=do)*.
+The referents of _[mi](/glossary/?mode=exact&word=mi)_ and _[do](/glossary/?mode=exact&word=do)_ are usually obvious from the context, but may be assigned by the vocative words of selma'o COI, explained in [Section 13.14](/chapter13/#1314-vocative-scales '13.14. Vocative scales'). The vocative _[mi'e](/glossary/?mode=exact&word=mi%27e)_ assigns _[mi](/glossary/?mode=exact&word=mi)_, whereas all of the other vocatives assign _[do](/glossary/?mode=exact&word=do)_.
 
 ##### Example 7.5.
 
@@ -66,19 +66,19 @@ The referents of *[mi](/glossary/?mode=exact&word=mi)* and *[do](/glossary/?mode
 
 I am John, Frank; I tell you “I run”.
 
-The cmavo *[mi'o](/glossary/?mode=exact&word=mi%27o)*, *[mi'a](/glossary/?mode=exact&word=mi%27a)*, *[ma'a](/glossary/?mode=exact&word=ma%27a)*, and *[do'o](/glossary/?mode=exact&word=do%27o)* express various combinations of the speaker and/or the listener and/or other people:
+The cmavo _[mi'o](/glossary/?mode=exact&word=mi%27o)_, _[mi'a](/glossary/?mode=exact&word=mi%27a)_, _[ma'a](/glossary/?mode=exact&word=ma%27a)_, and _[do'o](/glossary/?mode=exact&word=do%27o)_ express various combinations of the speaker and/or the listener and/or other people:
 
-- *[mi'o](/glossary/?mode=exact&word=mi%27o)* includes only the speaker and the listener but no one else;
+- _[mi'o](/glossary/?mode=exact&word=mi%27o)_ includes only the speaker and the listener but no one else;
 
-- *[mi'a](/glossary/?mode=exact&word=mi%27a)* includes the speaker and others but excludes the listener;
+- _[mi'a](/glossary/?mode=exact&word=mi%27a)_ includes the speaker and others but excludes the listener;
 
-- *[do'o](/glossary/?mode=exact&word=do%27o)* includes the listener and others but excludes the speaker;
+- _[do'o](/glossary/?mode=exact&word=do%27o)_ includes the listener and others but excludes the speaker;
 
-- *[ma'a](/glossary/?mode=exact&word=ma%27a)* includes all three: speaker, listener, others.
+- _[ma'a](/glossary/?mode=exact&word=ma%27a)_ includes all three: speaker, listener, others.
 
-All of these pro-sumti represent masses. For example, *[mi'o](/glossary/?mode=exact&word=mi%27o)* is the same as *mi joi do*, the mass of me and you considered jointly.
+All of these pro-sumti represent masses. For example, _[mi'o](/glossary/?mode=exact&word=mi%27o)_ is the same as _mi joi do_, the mass of me and you considered jointly.
 
-In English, “we” can mean *[mi](/glossary/?mode=exact&word=mi)* or *[mi'o](/glossary/?mode=exact&word=mi%27o)* or *[mi'a](/glossary/?mode=exact&word=mi%27a)* or even *[ma'a](/glossary/?mode=exact&word=ma%27a)*, and English-speakers often suffer because they cannot easily distinguish *[mi'o](/glossary/?mode=exact&word=mi%27o)* from *[mi'a](/glossary/?mode=exact&word=mi%27a)*:
+In English, “we” can mean _[mi](/glossary/?mode=exact&word=mi)_ or _[mi'o](/glossary/?mode=exact&word=mi%27o)_ or _[mi'a](/glossary/?mode=exact&word=mi%27a)_ or even _[ma'a](/glossary/?mode=exact&word=ma%27a)_, and English-speakers often suffer because they cannot easily distinguish _[mi'o](/glossary/?mode=exact&word=mi%27o)_ from _[mi'a](/glossary/?mode=exact&word=mi%27a)_:
 
 ##### Example 7.6.
 
@@ -86,7 +86,7 @@ We're going to the store.
 
 Does this include the listener or not? There's no way to be sure.
 
-Finally, the cmavo *[ko](/glossary/?mode=exact&word=ko)* is logically equivalent to *[do](/glossary/?mode=exact&word=do)*; its referent is the listener. However, its use alters an assertion about the listener into a command to the listener to make the assertion true:
+Finally, the cmavo _[ko](/glossary/?mode=exact&word=ko)_ is logically equivalent to _[do](/glossary/?mode=exact&word=do)_; its referent is the listener. However, its use alters an assertion about the listener into a command to the listener to make the assertion true:
 
 ##### Example 7.7.
 
@@ -115,7 +115,7 @@ becomes:
 Make “you go to the store” true!  
 Go to the store!
 
-In English, the subject of a command is omitted, but in Lojban, the word *[ko](/glossary/?mode=exact&word=ko)* must be used. However, *[ko](/glossary/?mode=exact&word=ko)* does not have to appear in the x1 place:
+In English, the subject of a command is omitted, but in Lojban, the word _[ko](/glossary/?mode=exact&word=ko)_ must be used. However, _[ko](/glossary/?mode=exact&word=ko)_ does not have to appear in the x1 place:
 
 ##### Example 7.9.
 
@@ -131,7 +131,7 @@ In English, the subject of a command is omitted, but in Lojban, the word *[ko](/
 Make “I see you” true!  
 Be seen by me!
 
-In [Example 7.9](/chapter07/#example-79 "Example 7.9."), it is necessary to make the verb passive in English in order to convey the effect of *[ko](/glossary/?mode=exact&word=ko)* in the x2 place. Indeed, *[ko](/glossary/?mode=exact&word=ko)* does not even have to be a sumti of the main bridi:
+In [Example 7.9](/chapter07/#example-79 'Example 7.9.'), it is necessary to make the verb passive in English in order to convey the effect of _[ko](/glossary/?mode=exact&word=ko)_ in the x2 place. Indeed, _[ko](/glossary/?mode=exact&word=ko)_ does not even have to be a sumti of the main bridi:
 
 ##### Example 7.10.
 
@@ -148,7 +148,7 @@ Make “I see the person that loves you” true!
 Be such that the person who loves you is seen by me!  
 Show me the person who loves you!
 
-As mentioned in [Section 7.1](/chapter07/#71-what-are-pro-sumti-and-pro-bridi-what-are-they-for "7.1. What are pro-sumti and pro-bridi? What are they for?"), some pro-sumti series have corresponding pro-bridi series. However, there is no equivalent of the mi-series among pro-bridi, since a person isn't a relationship.
+As mentioned in [Section 7.1](/chapter07/#71-what-are-pro-sumti-and-pro-bridi-what-are-they-for '7.1. What are pro-sumti and pro-bridi? What are they for?'), some pro-sumti series have corresponding pro-bridi series. However, there is no equivalent of the mi-series among pro-bridi, since a person isn't a relationship.
 
 ## 7.3. Demonstrative pro-sumti: the ti-series
 
@@ -160,13 +160,13 @@ The following cmavo are discussed in this section:
 | ta  | KOhA | ti-series | that there, a medium-distant object |
 | tu  | KOhA | ti-series | that yonder, a far-distant object   |
 
-It is often useful to refer to things by pointing to them or by some related non-linguistic mechanism. In English, the words “this” and “that” serve this function among others: “this” refers to something pointed at that is near the speaker, and “that” refers to something further away. The Lojban pro-sumti of the ti-series serve the same functions, but more narrowly. The cmavo *[ti](/glossary/?mode=exact&word=ti)*, *[ta](/glossary/?mode=exact&word=ta)*, and *[tu](/glossary/?mode=exact&word=tu)* provide only the pointing function of “this” and “that”; they are not used to refer to things that cannot be pointed at.
+It is often useful to refer to things by pointing to them or by some related non-linguistic mechanism. In English, the words “this” and “that” serve this function among others: “this” refers to something pointed at that is near the speaker, and “that” refers to something further away. The Lojban pro-sumti of the ti-series serve the same functions, but more narrowly. The cmavo _[ti](/glossary/?mode=exact&word=ti)_, _[ta](/glossary/?mode=exact&word=ta)_, and _[tu](/glossary/?mode=exact&word=tu)_ provide only the pointing function of “this” and “that”; they are not used to refer to things that cannot be pointed at.
 
 There are three pro-sumti of the ti-series rather than just two because it is often useful to distinguish between objects that are at more than two different distances. Japanese, among other languages, regularly does this. Until the 16th century, English did too; the pronoun “that” referred to something at a medium distance from the speaker, and the now-archaic pronoun “yon” to something far away.
 
-In conversation, there is a special rule about *[ta](/glossary/?mode=exact&word=ta)* and *[tu](/glossary/?mode=exact&word=tu)* that is often helpful in interpreting them. When used contrastingly, *[ta](/glossary/?mode=exact&word=ta)* refers to something that is near the listener, whereas *[tu](/glossary/?mode=exact&word=tu)* refers to something far from both speaker and listener. This makes for a parallelism between *[ti](/glossary/?mode=exact&word=ti)* and *[mi](/glossary/?mode=exact&word=mi)*, and *[ta](/glossary/?mode=exact&word=ta)* and *[do](/glossary/?mode=exact&word=do)*, that is convenient when pointing is not possible; for example, when talking by telephone. In written text, on the other hand, the meaning of the ti-series is inherently vague; is the writer to be taken as pointing to something, and if so, to what? In all cases, what counts as “near” and “far away” is relative to the current situation.
+In conversation, there is a special rule about _[ta](/glossary/?mode=exact&word=ta)_ and _[tu](/glossary/?mode=exact&word=tu)_ that is often helpful in interpreting them. When used contrastingly, _[ta](/glossary/?mode=exact&word=ta)_ refers to something that is near the listener, whereas _[tu](/glossary/?mode=exact&word=tu)_ refers to something far from both speaker and listener. This makes for a parallelism between _[ti](/glossary/?mode=exact&word=ti)_ and _[mi](/glossary/?mode=exact&word=mi)_, and _[ta](/glossary/?mode=exact&word=ta)_ and _[do](/glossary/?mode=exact&word=do)_, that is convenient when pointing is not possible; for example, when talking by telephone. In written text, on the other hand, the meaning of the ti-series is inherently vague; is the writer to be taken as pointing to something, and if so, to what? In all cases, what counts as “near” and “far away” is relative to the current situation.
 
-It is important to distinguish between the English pronoun “this” and the English adjective “this” as in “this boat”. The latter is not represented in Lojban by *[ti](/glossary/?mode=exact&word=ti)*:
+It is important to distinguish between the English pronoun “this” and the English adjective “this” as in “this boat”. The latter is not represented in Lojban by _[ti](/glossary/?mode=exact&word=ti)_:
 
 ##### Example 7.11.
 
@@ -179,7 +179,7 @@ It is important to distinguish between the English pronoun “this” and the En
 
 :::
 
-does not mean “this boat” but rather “this one's boat”, “the boat associated with this thing”, as explained in [Section 8.7](/chapter08/#87-possessive-sumti "8.7. Possessive sumti"). A correct Lojban translation of [Example 7.11](/chapter07/#example-711 "Example 7.11.") is
+does not mean “this boat” but rather “this one's boat”, “the boat associated with this thing”, as explained in [Section 8.7](/chapter08/#87-possessive-sumti '8.7. Possessive sumti'). A correct Lojban translation of [Example 7.11](/chapter07/#example-711 'Example 7.11.') is
 
 ##### Example 7.12.
 
@@ -194,7 +194,7 @@ does not mean “this boat” but rather “this one's boat”, “the boat asso
 
 the nearby boat
 
-using a spatial tense before the selbri *[bloti](/glossary/?mode=exact&word=bloti)* to express that the boat is near the speaker. (Tenses are explained in full in [Chapter 10](/chapter10/ "Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System").) Another correct translation would be:
+using a spatial tense before the selbri _[bloti](/glossary/?mode=exact&word=bloti)_ to express that the boat is near the speaker. (Tenses are explained in full in [Chapter 10](/chapter10/ 'Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System').) Another correct translation would be:
 
 ##### Example 7.13.
 
@@ -232,7 +232,7 @@ You don't like cats.
 
 That is untrue.
 
-Here “that” does not refer to something that can be pointed to, but to the preceding sentence “You don't like cats”. In Lojban, therefore, [Example 7.14](/chapter07/#example-714 "Example 7.14.") is rendered:
+Here “that” does not refer to something that can be pointed to, but to the preceding sentence “You don't like cats”. In Lojban, therefore, [Example 7.14](/chapter07/#example-714 'Example 7.14.') is rendered:
 
 ##### Example 7.15.
 
@@ -250,11 +250,11 @@ Here “that” does not refer to something that can be pointed to, but to the p
 
 :::
 
-Using *[ta](/glossary/?mode=exact&word=ta)* instead of *[di'u](/glossary/?mode=exact&word=di%27u)* would cause the listener to look around to see what the speaker of the second sentence was physically pointing to.
+Using _[ta](/glossary/?mode=exact&word=ta)_ instead of _[di'u](/glossary/?mode=exact&word=di%27u)_ would cause the listener to look around to see what the speaker of the second sentence was physically pointing to.
 
-As with *[ti](/glossary/?mode=exact&word=ti)*, *[ta](/glossary/?mode=exact&word=ta)*, and *[tu](/glossary/?mode=exact&word=tu)*, the cmavo of the di'u-series come in threes: a close utterance, a medium-distance utterance, and a distant utterance, either in the past or in the future. It turned out to be impossible to use the *i*/ *a*/ *u* vowel convention of the demonstratives in [Section 7.3](/chapter07/#73-demonstrative-pro-sumti-the-ti-series "7.3. Demonstrative pro-sumti: the ti-series") without causing collisions with other cmavo, and so the di'u-series has a unique *i*/ *e*/ *a* convention in the first vowel of the cmavo.
+As with _[ti](/glossary/?mode=exact&word=ti)_, _[ta](/glossary/?mode=exact&word=ta)_, and _[tu](/glossary/?mode=exact&word=tu)_, the cmavo of the di'u-series come in threes: a close utterance, a medium-distance utterance, and a distant utterance, either in the past or in the future. It turned out to be impossible to use the _i_/ _a_/ _u_ vowel convention of the demonstratives in [Section 7.3](/chapter07/#73-demonstrative-pro-sumti-the-ti-series '7.3. Demonstrative pro-sumti: the ti-series') without causing collisions with other cmavo, and so the di'u-series has a unique _i_/ _e_/ _a_ convention in the first vowel of the cmavo.
 
-Most references in speech are to the past (what has already been said), so *[di'e](/glossary/?mode=exact&word=di%27e)*, *[de'e](/glossary/?mode=exact&word=de%27e)*, and *[da'e](/glossary/?mode=exact&word=da%27e)* are not very useful when speaking. In writing, they are frequently handy:
+Most references in speech are to the past (what has already been said), so _[di'e](/glossary/?mode=exact&word=di%27e)_, _[de'e](/glossary/?mode=exact&word=de%27e)_, and _[da'e](/glossary/?mode=exact&word=da%27e)_ are not very useful when speaking. In writing, they are frequently handy:
 
 ##### Example 7.16.
 
@@ -269,9 +269,9 @@ Most references in speech are to the past (what has already been said), so *[di'
 
 Simon says:
 
-[Example 7.16](/chapter07/#example-716 "Example 7.16.") would typically be followed by a quotation. Note that although presumably the quotation is of something Simon has said in the past, the quotation utterance itself would appear after [Example 7.16](/chapter07/#example-716 "Example 7.16."), and so *[di'e](/glossary/?mode=exact&word=di%27e)* is appropriate.
+[Example 7.16](/chapter07/#example-716 'Example 7.16.') would typically be followed by a quotation. Note that although presumably the quotation is of something Simon has said in the past, the quotation utterance itself would appear after [Example 7.16](/chapter07/#example-716 'Example 7.16.'), and so _[di'e](/glossary/?mode=exact&word=di%27e)_ is appropriate.
 
-The remaining two cmavo, *[dei](/glossary/?mode=exact&word=dei)* and *[do'i](/glossary/?mode=exact&word=do%27i)*, refer respectively to the very utterance that the speaker is uttering, and to some vague or unspecified utterance uttered by someone at some time:
+The remaining two cmavo, _[dei](/glossary/?mode=exact&word=dei)_ and _[do'i](/glossary/?mode=exact&word=do%27i)_, refer respectively to the very utterance that the speaker is uttering, and to some vague or unspecified utterance uttered by someone at some time:
 
 ##### Example 7.17.
 
@@ -299,9 +299,9 @@ What I am saying (at this moment) is true.
 
 That's true (where “that” is not necessarily what was just said).
 
-The cmavo of the di'u-series have a meaning that is relative to the context. The referent of *[dei](/glossary/?mode=exact&word=dei)* in the current utterance is the same as the referent of *[di'u](/glossary/?mode=exact&word=di%27u)* in the next utterance. The term “utterance” is used rather than “sentence” because the amount of speech or written text referred to by any of these words is vague. Often, a single bridi is intended, but longer utterances may be thus referred to.
+The cmavo of the di'u-series have a meaning that is relative to the context. The referent of _[dei](/glossary/?mode=exact&word=dei)_ in the current utterance is the same as the referent of _[di'u](/glossary/?mode=exact&word=di%27u)_ in the next utterance. The term “utterance” is used rather than “sentence” because the amount of speech or written text referred to by any of these words is vague. Often, a single bridi is intended, but longer utterances may be thus referred to.
 
-Note one very common construction with *[di'u](/glossary/?mode=exact&word=di%27u)* and the cmavo *[la'e](/glossary/?mode=exact&word=la%27e)* (of selma'o LAhE; see [Section 6.10](/chapter06/#610-sumti-qualifiers "6.10. sumti qualifiers")) which precedes a sumti and means “the thing referred to by (the sumti)”:
+Note one very common construction with _[di'u](/glossary/?mode=exact&word=di%27u)_ and the cmavo _[la'e](/glossary/?mode=exact&word=la%27e)_ (of selma'o LAhE; see [Section 6.10](/chapter06/#610-sumti-qualifiers '6.10. sumti qualifiers')) which precedes a sumti and means “the thing referred to by (the sumti)”:
 
 ##### Example 7.19.
 
@@ -316,7 +316,7 @@ Note one very common construction with *[di'u](/glossary/?mode=exact&word=di%27u
 
 I love Jane, and I like that.
 
-The effect of *la'e di'u* in [Example 7.19](/chapter07/#example-719 "Example 7.19.") is that the speaker likes, not the previous sentence, but rather the state of affairs referred to by the previous sentence, namely his loving Jane. This cmavo compound is often written as a single word: *[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)*. It is important not to mix up *[di'u](/glossary/?mode=exact&word=di%27u)* and *[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)*, or the wrong meaning will generally result:
+The effect of _la'e di'u_ in [Example 7.19](/chapter07/#example-719 'Example 7.19.') is that the speaker likes, not the previous sentence, but rather the state of affairs referred to by the previous sentence, namely his loving Jane. This cmavo compound is often written as a single word: _[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)_. It is important not to mix up _[di'u](/glossary/?mode=exact&word=di%27u)_ and _[la'edi'u](/glossary/?mode=exact&word=la%27edi%27u)_, or the wrong meaning will generally result:
 
 ##### Example 7.20.
 
@@ -357,7 +357,7 @@ The following cmavo and gismu are discussed in this section:
 | goi   | GOI    |              | pro-sumti assignment |
 | cei   | CEI    |              | pro-bridi assignment |
 
-The discussion of personal pro-sumti in [Section 7.2](/chapter07/#72-personal-pro-sumti-the-mi-series "7.2. Personal pro-sumti: the mi-series") may have seemed incomplete. In English, the personal pronouns include not only “I” and “you” but also “he”, “she”, “it”, and “they”. Lojban does have equivalents of this latter group: in fact, it has more of them than English does. However, they are organized and used very differently.
+The discussion of personal pro-sumti in [Section 7.2](/chapter07/#72-personal-pro-sumti-the-mi-series '7.2. Personal pro-sumti: the mi-series') may have seemed incomplete. In English, the personal pronouns include not only “I” and “you” but also “he”, “she”, “it”, and “they”. Lojban does have equivalents of this latter group: in fact, it has more of them than English does. However, they are organized and used very differently.
 
 There are ten cmavo in the ko'a-series, and they may be assigned freely to any sumti whatsoever. The English word “he” can refer only to males, “she” only to females (and ships and a few other things), “it” only to inanimate things, and “they” only to plurals; the cmavo of the ko'a-series have no restrictions at all. Therefore, it is almost impossible to guess from the context what ko'a-series cmavo might refer to if they are just used freely:
 
@@ -372,9 +372,9 @@ There are ten cmavo in the ko'a-series, and they may be assigned freely to any s
 
 :::
 
-The English gloss “it-1”, plus knowledge about the real world, would tend to make English-speakers believe that *[ko'a](/glossary/?mode=exact&word=ko%27a)* refers to the store; in other words, that its antecedent is *le zarci*. To a Lojbanist, however, *la .alis.* is just as likely an antecedent, in which case [Example 7.21](/chapter07/#example-721 "Example 7.21.") means that Alice, not the store, is blue.
+The English gloss “it-1”, plus knowledge about the real world, would tend to make English-speakers believe that _[ko'a](/glossary/?mode=exact&word=ko%27a)_ refers to the store; in other words, that its antecedent is _le zarci_. To a Lojbanist, however, _la .alis._ is just as likely an antecedent, in which case [Example 7.21](/chapter07/#example-721 'Example 7.21.') means that Alice, not the store, is blue.
 
-To avoid this pitfall, Lojban employs special syntax, using the cmavo *[goi](/glossary/?mode=exact&word=goi)*:
+To avoid this pitfall, Lojban employs special syntax, using the cmavo _[goi](/glossary/?mode=exact&word=goi)_:
 
 ##### Example 7.22.
 
@@ -392,7 +392,7 @@ To avoid this pitfall, Lojban employs special syntax, using the cmavo *[goi](/gl
 
 :::
 
-Syntactically, *goi la .alis.* is a relative phrase (relative phrases are explained in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated")). Semantically, it says that *[ko'a](/glossary/?mode=exact&word=ko%27a)* and *la .alis.* refer to the same thing, and furthermore that this is true because *[ko'a](/glossary/?mode=exact&word=ko%27a)* is being defined as meaning *la .alis.*. It is equally correct to say:
+Syntactically, _goi la .alis._ is a relative phrase (relative phrases are explained in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated')). Semantically, it says that _[ko'a](/glossary/?mode=exact&word=ko%27a)_ and _la .alis._ refer to the same thing, and furthermore that this is true because _[ko'a](/glossary/?mode=exact&word=ko%27a)_ is being defined as meaning _la .alis._. It is equally correct to say:
 
 ##### Example 7.23.
 
@@ -410,9 +410,9 @@ Syntactically, *goi la .alis.* is a relative phrase (relative phrases are explai
 
 :::
 
-in other words, *[goi](/glossary/?mode=exact&word=goi)* is symmetrical. There is a terminator, *[ge'u](/glossary/?mode=exact&word=ge%27u)* (of selma'o GEhU), which is almost always elidable. The details are in [Section 8.3](/chapter08/#83-relative-phrases "8.3. Relative phrases").
+in other words, _[goi](/glossary/?mode=exact&word=goi)_ is symmetrical. There is a terminator, _[ge'u](/glossary/?mode=exact&word=ge%27u)_ (of selma'o GEhU), which is almost always elidable. The details are in [Section 8.3](/chapter08/#83-relative-phrases '8.3. Relative phrases').
 
-The afterthought form of *[goi](/glossary/?mode=exact&word=goi)* shown in [Example 7.22](/chapter07/#example-722 "Example 7.22.") and [Example 7.23](/chapter07/#example-723 "Example 7.23.") is probably most common in speech, where we do not know until part way through our utterance that we will want to refer to Alice again. In writing, though, *[ko'a](/glossary/?mode=exact&word=ko%27a)* may be assigned at the point where Alice is first mentioned. An example of this forethought form of *[goi](/glossary/?mode=exact&word=goi)* is:
+The afterthought form of _[goi](/glossary/?mode=exact&word=goi)_ shown in [Example 7.22](/chapter07/#example-722 'Example 7.22.') and [Example 7.23](/chapter07/#example-723 'Example 7.23.') is probably most common in speech, where we do not know until part way through our utterance that we will want to refer to Alice again. In writing, though, _[ko'a](/glossary/?mode=exact&word=ko%27a)_ may be assigned at the point where Alice is first mentioned. An example of this forethought form of _[goi](/glossary/?mode=exact&word=goi)_ is:
 
 ##### Example 7.24.
 
@@ -425,7 +425,7 @@ The afterthought form of *[goi](/glossary/?mode=exact&word=goi)* shown in [Examp
 
 :::
 
-Again, *ko'a goi la .alis.* would have been entirely acceptable in [Example 7.24](/chapter07/#example-724 "Example 7.24."). This last form is reminiscent of legal jargon: “The party of the first part, hereafter known as Buyer, ...”.
+Again, _ko'a goi la .alis._ would have been entirely acceptable in [Example 7.24](/chapter07/#example-724 'Example 7.24.'). This last form is reminiscent of legal jargon: “The party of the first part, hereafter known as Buyer, ...”.
 
 Just as the ko'a-series of pro-sumti allows a substitute for a sumti which is long or complex, or which for some other reason we do not want to repeat, so the broda-series of pro-bridi allows a substitute for a selbri or even a whole bridi:
 
@@ -436,9 +436,9 @@ Just as the ko'a-series of pro-sumti allows a substitute for a sumti which is lo
 | ti slasi je mlatu bo cidja lante gacri cei broda .i le crino broda cu barda .i le xunre broda cu cmalu |
 | These are plastic cat-food can covers or thingies. The green thingy is large. The red thingy is small. |
 
-The pro-bridi *[broda](/glossary/?mode=exact&word=broda)* has as its antecedent the selbri *slasi je mlatu bo cidja lante gacri*. The cmavo *[cei](/glossary/?mode=exact&word=cei)* performs the role of *[goi](/glossary/?mode=exact&word=goi)* in assigning *[broda](/glossary/?mode=exact&word=broda)* to this long phrase, and *[broda](/glossary/?mode=exact&word=broda)* can then be used just like any other brivla. (In fact, *[broda](/glossary/?mode=exact&word=broda)* and its relatives actually *are* brivla: they are gismu in morphology, although they behave exactly like the members of selma'o GOhA. The reasons for using gismu rather than cmavo are buried in the Loglan Project's history.)
+The pro-bridi _[broda](/glossary/?mode=exact&word=broda)_ has as its antecedent the selbri _slasi je mlatu bo cidja lante gacri_. The cmavo _[cei](/glossary/?mode=exact&word=cei)_ performs the role of _[goi](/glossary/?mode=exact&word=goi)_ in assigning _[broda](/glossary/?mode=exact&word=broda)_ to this long phrase, and _[broda](/glossary/?mode=exact&word=broda)_ can then be used just like any other brivla. (In fact, _[broda](/glossary/?mode=exact&word=broda)_ and its relatives actually _are_ brivla: they are gismu in morphology, although they behave exactly like the members of selma'o GOhA. The reasons for using gismu rather than cmavo are buried in the Loglan Project's history.)
 
-Note that pro-bridi are so called because, even though they have the grammar of selbri, their antecedents are whole bridi. In the following rather contrived example, the antecedent of *[brode](/glossary/?mode=exact&word=brode)* is the whole bridi *mi klama le zarci*:
+Note that pro-bridi are so called because, even though they have the grammar of selbri, their antecedents are whole bridi. In the following rather contrived example, the antecedent of _[brode](/glossary/?mode=exact&word=brode)_ is the whole bridi _mi klama le zarci_:
 
 ##### Example 7.26.
 
@@ -453,9 +453,9 @@ Note that pro-bridi are so called because, even though they have the grammar of 
 
 I go to the store. You, too.
 
-In the second bridi, *do brode* means *do klama le zarci*, because *[brode](/glossary/?mode=exact&word=brode)* carries the x2 sumti of *mi klama le zarci* along with it. It also potentially carries the x1 sumti as well, but the explicit x1 sumti *[do](/glossary/?mode=exact&word=do)* overrides the *[mi](/glossary/?mode=exact&word=mi)* of the antecedent bridi. Similarly, any tense or negation that is present in the antecedent is also carried, and can be overridden by explicit tense or negation cmavo on the pro-bridi. These rules hold for all pro-bridi that have antecedents.
+In the second bridi, _do brode_ means _do klama le zarci_, because _[brode](/glossary/?mode=exact&word=brode)_ carries the x2 sumti of _mi klama le zarci_ along with it. It also potentially carries the x1 sumti as well, but the explicit x1 sumti _[do](/glossary/?mode=exact&word=do)_ overrides the _[mi](/glossary/?mode=exact&word=mi)_ of the antecedent bridi. Similarly, any tense or negation that is present in the antecedent is also carried, and can be overridden by explicit tense or negation cmavo on the pro-bridi. These rules hold for all pro-bridi that have antecedents.
 
-Another use of *[broda](/glossary/?mode=exact&word=broda)* and its relatives, without assignment, is as “sample gismu”:
+Another use of _[broda](/glossary/?mode=exact&word=broda)_ and its relatives, without assignment, is as “sample gismu”:
 
 ##### Example 7.27.
 
@@ -470,7 +470,7 @@ Another use of *[broda](/glossary/?mode=exact&word=broda)* and its relatives, wi
 
 represents an abstract pattern, a certain kind of tanru. (Historically, this use was the original one.)
 
-As is explained in [Section 17.9](/chapter17/#179-lerfu-words-as-pro-sumti "17.9. lerfu words as pro-sumti"), the words for Lojban letters, belonging to selma'o BY and certain related selma'o, are also usable as assignable pro-sumti. The main difference between letter pro-sumti and ko'a-series pro-sumti is that, in the absence of an explicit assignment, letters are taken to refer to the most recent name or description sumti beginning with the same letter:
+As is explained in [Section 17.9](/chapter17/#179-lerfu-words-as-pro-sumti '17.9. lerfu words as pro-sumti'), the words for Lojban letters, belonging to selma'o BY and certain related selma'o, are also usable as assignable pro-sumti. The main difference between letter pro-sumti and ko'a-series pro-sumti is that, in the absence of an explicit assignment, letters are taken to refer to the most recent name or description sumti beginning with the same letter:
 
 ##### Example 7.28.
 
@@ -483,9 +483,9 @@ As is explained in [Section 17.9](/chapter17/#179-lerfu-words-as-pro-sumti "17.9
 
 :::
 
-The Lojban word *[gerku](/glossary/?mode=exact&word=gerku)* begins with *g*, so the antecedent of *[gy.](/glossary/?mode=exact&word=gy)*, the cmavo for the letter *g*, must be *le gerku*. In the English translation, we use the same principle to refer to the dog as “D”. Of course, in case of ambiguity, *[goi](/glossary/?mode=exact&word=goi)* can be used to make an explicit assignment.
+The Lojban word _[gerku](/glossary/?mode=exact&word=gerku)_ begins with _g_, so the antecedent of _[gy.](/glossary/?mode=exact&word=gy)_, the cmavo for the letter _g_, must be _le gerku_. In the English translation, we use the same principle to refer to the dog as “D”. Of course, in case of ambiguity, _[goi](/glossary/?mode=exact&word=goi)_ can be used to make an explicit assignment.
 
-Furthermore, *[goi](/glossary/?mode=exact&word=goi)* can even be used to assign a name:
+Furthermore, _[goi](/glossary/?mode=exact&word=goi)_ can even be used to assign a name:
 
 ##### Example 7.29.
 
@@ -520,9 +520,9 @@ The following cmavo are discussed in this section:
 | no'a | GOhA | go'i-series | (repeats outer bridi)        |
 | ra'o | RAhO |             | pro-cmavo update             |
 
-The term “anaphora” literally means “repetition”, but is used in linguistics to refer to pronouns whose significance is the repetition of earlier words, namely their antecedents. Lojban provides three pro-sumti anaphora, *[ri](/glossary/?mode=exact&word=ri)*, *[ra](/glossary/?mode=exact&word=ra)*, and *[ru](/glossary/?mode=exact&word=ru)*; and three corresponding pro-bridi anaphora, *[go'i](/glossary/?mode=exact&word=go%27i)*, *[go'a](/glossary/?mode=exact&word=go%27a)*, and *[go'u](/glossary/?mode=exact&word=go%27u)*. These cmavo reveal the same vowel pattern as the ti-series, but the “distances” referred to are not physical distances, but distances from the anaphoric cmavo to its antecedent.
+The term “anaphora” literally means “repetition”, but is used in linguistics to refer to pronouns whose significance is the repetition of earlier words, namely their antecedents. Lojban provides three pro-sumti anaphora, _[ri](/glossary/?mode=exact&word=ri)_, _[ra](/glossary/?mode=exact&word=ra)_, and _[ru](/glossary/?mode=exact&word=ru)_; and three corresponding pro-bridi anaphora, _[go'i](/glossary/?mode=exact&word=go%27i)_, _[go'a](/glossary/?mode=exact&word=go%27a)_, and _[go'u](/glossary/?mode=exact&word=go%27u)_. These cmavo reveal the same vowel pattern as the ti-series, but the “distances” referred to are not physical distances, but distances from the anaphoric cmavo to its antecedent.
 
-The cmavo *[ri](/glossary/?mode=exact&word=ri)* is the simplest of these; it has the same referent as the last complete sumti appearing before the *[ri](/glossary/?mode=exact&word=ri)*:
+The cmavo _[ri](/glossary/?mode=exact&word=ri)_ is the simplest of these; it has the same referent as the last complete sumti appearing before the _[ri](/glossary/?mode=exact&word=ri)_:
 
 ##### Example 7.30.
 
@@ -537,7 +537,7 @@ The cmavo *[ri](/glossary/?mode=exact&word=ri)* is the simplest of these; it has
 
 Alice sleeps in her room.
 
-The *[ri](/glossary/?mode=exact&word=ri)* in [Example 7.30](/chapter07/#example-730 "Example 7.30.") is equivalent to repeating the last sumti, which is *la .alis.*, so [Example 7.30](/chapter07/#example-730 "Example 7.30.") is equivalent to:
+The _[ri](/glossary/?mode=exact&word=ri)_ in [Example 7.30](/chapter07/#example-730 'Example 7.30.') is equivalent to repeating the last sumti, which is _la .alis._, so [Example 7.30](/chapter07/#example-730 'Example 7.30.') is equivalent to:
 
 ##### Example 7.31.
 
@@ -552,9 +552,9 @@ The *[ri](/glossary/?mode=exact&word=ri)* in [Example 7.30](/chapter07/#example-
 
 Alice sleeps in Alice's room.
 
-Note that *[ri](/glossary/?mode=exact&word=ri)* does not repeat *le ri kumfa*, because that sumti is not yet complete when *[ri](/glossary/?mode=exact&word=ri)* appears. This prevents *[ri](/glossary/?mode=exact&word=ri)* from getting entangled in paradoxes of self-reference. (There are plenty of other ways to do that!) Note also that sumti within other sumti, as in quotations, abstractions, and the like, are counted in the order of their beginnings; thus a lower level sumti like *la alis.* in [Example 7.31](/chapter07/#example-731 "Example 7.31.") is considered to be more recent than a higher level sumti that contains it.
+Note that _[ri](/glossary/?mode=exact&word=ri)_ does not repeat _le ri kumfa_, because that sumti is not yet complete when _[ri](/glossary/?mode=exact&word=ri)_ appears. This prevents _[ri](/glossary/?mode=exact&word=ri)_ from getting entangled in paradoxes of self-reference. (There are plenty of other ways to do that!) Note also that sumti within other sumti, as in quotations, abstractions, and the like, are counted in the order of their beginnings; thus a lower level sumti like _la alis._ in [Example 7.31](/chapter07/#example-731 'Example 7.31.') is considered to be more recent than a higher level sumti that contains it.
 
-Certain sumti are ignored by *[ri](/glossary/?mode=exact&word=ri)*; specifically, most of the other cmavo of KOhA, and the almost-grammatically-equivalent lerfu words of selma'o BY. It is simpler just to repeat these directly:
+Certain sumti are ignored by _[ri](/glossary/?mode=exact&word=ri)_; specifically, most of the other cmavo of KOhA, and the almost-grammatically-equivalent lerfu words of selma'o BY. It is simpler just to repeat these directly:
 
 ##### Example 7.32.
 
@@ -569,7 +569,7 @@ Certain sumti are ignored by *[ri](/glossary/?mode=exact&word=ri)*; specifically
 
 I love myself.
 
-However, the cmavo of the ti-series can be picked up by *[ri](/glossary/?mode=exact&word=ri)*, because you might have changed what you are pointing at, so repeating *[ti](/glossary/?mode=exact&word=ti)* may not be effective. Likewise, *[ri](/glossary/?mode=exact&word=ri)* itself (or rather its antecedent) can be repeated by a later *[ri](/glossary/?mode=exact&word=ri)*; in fact, a string of *[ri](/glossary/?mode=exact&word=ri)* cmavo with no other intervening sumti always all repeat the same sumti:
+However, the cmavo of the ti-series can be picked up by _[ri](/glossary/?mode=exact&word=ri)_, because you might have changed what you are pointing at, so repeating _[ti](/glossary/?mode=exact&word=ti)_ may not be effective. Likewise, _[ri](/glossary/?mode=exact&word=ri)_ itself (or rather its antecedent) can be repeated by a later _[ri](/glossary/?mode=exact&word=ri)_; in fact, a string of _[ri](/glossary/?mode=exact&word=ri)_ cmavo with no other intervening sumti always all repeat the same sumti:
 
 ##### Example 7.33.
 
@@ -584,9 +584,9 @@ However, the cmavo of the ti-series can be picked up by *[ri](/glossary/?mode=ex
 
 John sees the tree. It is adorned by its branches.
 
-Here the second *[ri](/glossary/?mode=exact&word=ri)* has as antecedent the first *[ri](/glossary/?mode=exact&word=ri)*, which has as antecedent *le tricu*. All three refer to the same thing: a tree.
+Here the second _[ri](/glossary/?mode=exact&word=ri)_ has as antecedent the first _[ri](/glossary/?mode=exact&word=ri)_, which has as antecedent _le tricu_. All three refer to the same thing: a tree.
 
-To refer to the next-to-last sumti, the third-from-last sumti, and so on, *[ri](/glossary/?mode=exact&word=ri)* may be subscripted (subscripts are explained in [Section 19.6](/chapter19/#196-subscripts-xi "19.6. Subscripts: XI")):
+To refer to the next-to-last sumti, the third-from-last sumti, and so on, _[ri](/glossary/?mode=exact&word=ri)_ may be subscripted (subscripts are explained in [Section 19.6](/chapter19/#196-subscripts-xi '19.6. Subscripts: XI')):
 
 ##### Example 7.34.
 
@@ -599,9 +599,9 @@ To refer to the next-to-last sumti, the third-from-last sumti, and so on, *[ri](
 
 :::
 
-Here *rixire*, or “ri-sub-2”, skips *la rik.* to reach *lo forca*. In the same way, *riximu*, or “ri-sub-5”, skips *la .alis.*, *rixire*, *la rik.*, and *lo forca* to reach *lo smuci*. As can clearly be seen, this procedure is barely practicable in writing, and would break down totally in speech.
+Here _rixire_, or “ri-sub-2”, skips _la rik._ to reach _lo forca_. In the same way, _riximu_, or “ri-sub-5”, skips _la .alis._, _rixire_, _la rik._, and _lo forca_ to reach _lo smuci_. As can clearly be seen, this procedure is barely practicable in writing, and would break down totally in speech.
 
-Therefore, the vaguer *[ra](/glossary/?mode=exact&word=ra)* and *[ru](/glossary/?mode=exact&word=ru)* are also provided. The cmavo *[ra](/glossary/?mode=exact&word=ra)* repeats a recently used sumti, and *[ru](/glossary/?mode=exact&word=ru)* one that was further back in the speech or text. The use of *[ra](/glossary/?mode=exact&word=ra)* and *[ru](/glossary/?mode=exact&word=ru)* forces the listener to guess at the referent, but makes life easier for the speaker. Can *[ra](/glossary/?mode=exact&word=ra)* refer to the last sumti, like *[ri](/glossary/?mode=exact&word=ri)*? The answer is no if *[ri](/glossary/?mode=exact&word=ri)* has also been used. If *[ri](/glossary/?mode=exact&word=ri)* has not been used, then *[ra](/glossary/?mode=exact&word=ra)* might be the last sumti. Likewise, if *[ra](/glossary/?mode=exact&word=ra)* has been used, then any use of *[ru](/glossary/?mode=exact&word=ru)* would repeat a sumti earlier than the one *[ra](/glossary/?mode=exact&word=ra)* is repeating. A more reasonable version of [Example 7.34](/chapter07/#example-734 "Example 7.34."), but one that depends more on context, is:
+Therefore, the vaguer _[ra](/glossary/?mode=exact&word=ra)_ and _[ru](/glossary/?mode=exact&word=ru)_ are also provided. The cmavo _[ra](/glossary/?mode=exact&word=ra)_ repeats a recently used sumti, and _[ru](/glossary/?mode=exact&word=ru)_ one that was further back in the speech or text. The use of _[ra](/glossary/?mode=exact&word=ra)_ and _[ru](/glossary/?mode=exact&word=ru)_ forces the listener to guess at the referent, but makes life easier for the speaker. Can _[ra](/glossary/?mode=exact&word=ra)_ refer to the last sumti, like _[ri](/glossary/?mode=exact&word=ri)_? The answer is no if _[ri](/glossary/?mode=exact&word=ri)_ has also been used. If _[ri](/glossary/?mode=exact&word=ri)_ has not been used, then _[ra](/glossary/?mode=exact&word=ra)_ might be the last sumti. Likewise, if _[ra](/glossary/?mode=exact&word=ra)_ has been used, then any use of _[ru](/glossary/?mode=exact&word=ru)_ would repeat a sumti earlier than the one _[ra](/glossary/?mode=exact&word=ra)_ is repeating. A more reasonable version of [Example 7.34](/chapter07/#example-734 'Example 7.34.'), but one that depends more on context, is:
 
 ##### Example 7.35.
 
@@ -614,9 +614,9 @@ Therefore, the vaguer *[ra](/glossary/?mode=exact&word=ra)* and *[ru](/glossary/
 
 :::
 
-In [Example 7.35](/chapter07/#example-735 "Example 7.35."), the use of *[ra](/glossary/?mode=exact&word=ra)* tells us that something other than *la rik.* is the antecedent; *lo forca* is the nearest sumti, so it is probably the antecedent. Similarly, the antecedent of *[ru](/glossary/?mode=exact&word=ru)* must be something even further back in the utterance than *lo forca*, and *lo smuci* is the obvious candidate.
+In [Example 7.35](/chapter07/#example-735 'Example 7.35.'), the use of _[ra](/glossary/?mode=exact&word=ra)_ tells us that something other than _la rik._ is the antecedent; _lo forca_ is the nearest sumti, so it is probably the antecedent. Similarly, the antecedent of _[ru](/glossary/?mode=exact&word=ru)_ must be something even further back in the utterance than _lo forca_, and _lo smuci_ is the obvious candidate.
 
-The meaning of *[ri](/glossary/?mode=exact&word=ri)* must be determined every time it is used. Since *[ra](/glossary/?mode=exact&word=ra)* and *[ru](/glossary/?mode=exact&word=ru)* are more vaguely defined, they may well retain the same meaning for a while, but the listener cannot count on this behavior. To make a permanent reference to something repeated by *[ri](/glossary/?mode=exact&word=ri)*, *[ra](/glossary/?mode=exact&word=ra)*, or *[ru](/glossary/?mode=exact&word=ru)*, use *[goi](/glossary/?mode=exact&word=goi)* and a ko'a-series cmavo:
+The meaning of _[ri](/glossary/?mode=exact&word=ri)_ must be determined every time it is used. Since _[ra](/glossary/?mode=exact&word=ra)_ and _[ru](/glossary/?mode=exact&word=ru)_ are more vaguely defined, they may well retain the same meaning for a while, but the listener cannot count on this behavior. To make a permanent reference to something repeated by _[ri](/glossary/?mode=exact&word=ri)_, _[ra](/glossary/?mode=exact&word=ra)_, or _[ru](/glossary/?mode=exact&word=ru)_, use _[goi](/glossary/?mode=exact&word=goi)_ and a ko'a-series cmavo:
 
 ##### Example 7.36.
 
@@ -629,9 +629,9 @@ The meaning of *[ri](/glossary/?mode=exact&word=ri)* must be determined every ti
 
 :::
 
-allows the store to be referred to henceforth as *[ko'a](/glossary/?mode=exact&word=ko%27a)* without ambiguity. [Example 7.36](/chapter07/#example-736 "Example 7.36.") is equivalent to [Example 7.21](/chapter07/#example-721 "Example 7.21.") and eliminates any possibility of *[ko'a](/glossary/?mode=exact&word=ko%27a)* being interpreted by the listener as referring to Alice.
+allows the store to be referred to henceforth as _[ko'a](/glossary/?mode=exact&word=ko%27a)_ without ambiguity. [Example 7.36](/chapter07/#example-736 'Example 7.36.') is equivalent to [Example 7.21](/chapter07/#example-721 'Example 7.21.') and eliminates any possibility of _[ko'a](/glossary/?mode=exact&word=ko%27a)_ being interpreted by the listener as referring to Alice.
 
-The cmavo *[go'i](/glossary/?mode=exact&word=go%27i)*, *[go'a](/glossary/?mode=exact&word=go%27a)*, and *[go'u](/glossary/?mode=exact&word=go%27u)* follow exactly the same rules as *[ri](/glossary/?mode=exact&word=ri)*, *[ra](/glossary/?mode=exact&word=ra)*, and *[ru](/glossary/?mode=exact&word=ru)*, except that they are pro-bridi, and therefore repeat bridi, not sumti – specifically, main sentence bridi. Any bridi that are embedded within other bridi, such as relative clauses or abstractions, are not counted. Like the cmavo of the broda-series, the cmavo of the go'i-series copy all sumti with them. This makes *[go'i](/glossary/?mode=exact&word=go%27i)* by itself convenient for answering a question affirmatively, or for repeating the last bridi, possibly with new sumti:
+The cmavo _[go'i](/glossary/?mode=exact&word=go%27i)_, _[go'a](/glossary/?mode=exact&word=go%27a)_, and _[go'u](/glossary/?mode=exact&word=go%27u)_ follow exactly the same rules as _[ri](/glossary/?mode=exact&word=ri)_, _[ra](/glossary/?mode=exact&word=ra)_, and _[ru](/glossary/?mode=exact&word=ru)_, except that they are pro-bridi, and therefore repeat bridi, not sumti – specifically, main sentence bridi. Any bridi that are embedded within other bridi, such as relative clauses or abstractions, are not counted. Like the cmavo of the broda-series, the cmavo of the go'i-series copy all sumti with them. This makes _[go'i](/glossary/?mode=exact&word=go%27i)_ by itself convenient for answering a question affirmatively, or for repeating the last bridi, possibly with new sumti:
 
 ##### Example 7.37.
 
@@ -659,9 +659,9 @@ Is John your name? Yes.
 
 I go to the store. You, too.
 
-Note that [Example 7.38](/chapter07/#example-738 "Example 7.38.") means the same as [Example 7.26](/chapter07/#example-726 "Example 7.26."), but without the bother of assigning an actual broda-series word to the first bridi. For long-term reference, use *go'i cei broda* or the like, analogously to *ri goi ko'a* in [Example 7.36](/chapter07/#example-736 "Example 7.36.").
+Note that [Example 7.38](/chapter07/#example-738 'Example 7.38.') means the same as [Example 7.26](/chapter07/#example-726 'Example 7.26.'), but without the bother of assigning an actual broda-series word to the first bridi. For long-term reference, use _go'i cei broda_ or the like, analogously to _ri goi ko'a_ in [Example 7.36](/chapter07/#example-736 'Example 7.36.').
 
-The remaining four cmavo of the go'i-series are provided for convenience or for achieving special effects. The cmavo *[go'e](/glossary/?mode=exact&word=go%27e)* means the same as *go'ixire*: it repeats the last bridi but one. This is useful in conversation:
+The remaining four cmavo of the go'i-series are provided for convenience or for achieving special effects. The cmavo _[go'e](/glossary/?mode=exact&word=go%27e)_ means the same as _go'ixire_: it repeats the last bridi but one. This is useful in conversation:
 
 ##### Example 7.39.
 
@@ -690,17 +690,17 @@ B: I like the idea of my going.
 
 A: You'll go, too.
 
-Here B's sentence repeats A's within an abstraction (explained in [Chapter 11](/chapter11/ "Chapter 11. Events, Qualities, Quantities, And Other Vague Words: On Lojban Abstraction")): *le si'o mi go'i* means *le si'o mi klama le zarci*. Why must B use the word *[mi](/glossary/?mode=exact&word=mi)* explicitly to replace the x1 of *mi klama le zarci*, even though it looks like *[mi](/glossary/?mode=exact&word=mi)* is replacing *[mi](/glossary/?mode=exact&word=mi)*? Because B's *[mi](/glossary/?mode=exact&word=mi)* refers to B, whereas A's *[mi](/glossary/?mode=exact&word=mi)* refers to A. If B said:
+Here B's sentence repeats A's within an abstraction (explained in [Chapter 11](/chapter11/ 'Chapter 11. Events, Qualities, Quantities, And Other Vague Words: On Lojban Abstraction')): _le si'o mi go'i_ means _le si'o mi klama le zarci_. Why must B use the word _[mi](/glossary/?mode=exact&word=mi)_ explicitly to replace the x1 of _mi klama le zarci_, even though it looks like _[mi](/glossary/?mode=exact&word=mi)_ is replacing _[mi](/glossary/?mode=exact&word=mi)_? Because B's _[mi](/glossary/?mode=exact&word=mi)_ refers to B, whereas A's _[mi](/glossary/?mode=exact&word=mi)_ refers to A. If B said:
 
 ##### Example 7.40.
 
-- *mi nelci le si'o go'i*
+- _mi nelci le si'o go'i_
 
 that would mean:
 
 > I like the idea of your going to the store.
 
-The repetition signalled by *[go'i](/glossary/?mode=exact&word=go%27i)* is not literally of words, but of concepts. Finally, A repeats her own sentence, but with the x1 changed to *[do](/glossary/?mode=exact&word=do)*, meaning B. Note that in [Example 7.39](/chapter07/#example-739 "Example 7.39."), the tense *[ba](/glossary/?mode=exact&word=ba)* (future time) is carried along by both *[go'i](/glossary/?mode=exact&word=go%27i)* and *[go'e](/glossary/?mode=exact&word=go%27e)*.
+The repetition signalled by _[go'i](/glossary/?mode=exact&word=go%27i)_ is not literally of words, but of concepts. Finally, A repeats her own sentence, but with the x1 changed to _[do](/glossary/?mode=exact&word=do)_, meaning B. Note that in [Example 7.39](/chapter07/#example-739 'Example 7.39.'), the tense _[ba](/glossary/?mode=exact&word=ba)_ (future time) is carried along by both _[go'i](/glossary/?mode=exact&word=go%27i)_ and _[go'e](/glossary/?mode=exact&word=go%27e)_.
 
 Descriptions based on go'i-series cmavo can be very useful for repeating specific sumti of previous bridi:
 
@@ -717,9 +717,9 @@ Descriptions based on go'i-series cmavo can be very useful for repeating specifi
 
 The black cat goes to the store. It walks on the ice.
 
-Here the *[go'i](/glossary/?mode=exact&word=go%27i)* repeats *le xekri mlatu cu klama le zarci*, and since *[le](/glossary/?mode=exact&word=le)* makes the x1 place into a description, and the x1 place of this bridi is *le xekri mlatu*, *le go'i* means *le xekri mlatu*.
+Here the _[go'i](/glossary/?mode=exact&word=go%27i)_ repeats _le xekri mlatu cu klama le zarci_, and since _[le](/glossary/?mode=exact&word=le)_ makes the x1 place into a description, and the x1 place of this bridi is _le xekri mlatu_, _le go'i_ means _le xekri mlatu_.
 
-The cmavo *[go'o](/glossary/?mode=exact&word=go%27o)*, *[nei](/glossary/?mode=exact&word=nei)*, and *[no'a](/glossary/?mode=exact&word=no%27a)*, unlike the other members of the go'i- series, can repeat non-sentence bridi). Here are a few examples:
+The cmavo _[go'o](/glossary/?mode=exact&word=go%27o)_, _[nei](/glossary/?mode=exact&word=nei)_, and _[no'a](/glossary/?mode=exact&word=no%27a)_, unlike the other members of the go'i- series, can repeat non-sentence bridi). Here are a few examples:
 
 ##### Example 7.42.
 
@@ -734,9 +734,9 @@ The cmavo *[go'o](/glossary/?mode=exact&word=go%27o)*, *[nei](/glossary/?mode=ex
 
 I promise to do the following: Give the money to my son. Give the house to my daughter.
 
-(Note: The Lojban does not contain an equivalent of the *[my](/glossary/?mode=exact&word=my)* in the colloquial English; it leaves the fact that it is the speaker's son and daughter that are referred to implicit. To make the fact explicit, use *tixnu be mi*.)
+(Note: The Lojban does not contain an equivalent of the _[my](/glossary/?mode=exact&word=my)_ in the colloquial English; it leaves the fact that it is the speaker's son and daughter that are referred to implicit. To make the fact explicit, use _tixnu be mi_.)
 
-For good examples of *[nei](/glossary/?mode=exact&word=nei)* and *[no'a](/glossary/?mode=exact&word=no%27a)*, we need nested bridi contexts:
+For good examples of _[nei](/glossary/?mode=exact&word=nei)_ and _[no'a](/glossary/?mode=exact&word=no%27a)_, we need nested bridi contexts:
 
 ##### Example 7.43.
 
@@ -764,7 +764,7 @@ I am pleased that you thought about whether I would be pleased (about ...) befor
 
 I will go when you do.
 
-Finally, *[ra'o](/glossary/?mode=exact&word=ra%27o)* is a cmavo that can be appended to any go'i-series cmavo, or indeed any cmavo of selma'o GOhA, to signal that pro-sumti or pro-bridi cmavo in the antecedent are to be repeated literally and reinterpreted in their new context. Normally, any pro-sumti used within the antecedent of the pro-bridi keep their meanings intact. In the presence of *[ra'o](/glossary/?mode=exact&word=ra%27o)*, however, their meanings must be reinterpreted with reference to the new environment. If someone says to you:
+Finally, _[ra'o](/glossary/?mode=exact&word=ra%27o)_ is a cmavo that can be appended to any go'i-series cmavo, or indeed any cmavo of selma'o GOhA, to signal that pro-sumti or pro-bridi cmavo in the antecedent are to be repeated literally and reinterpreted in their new context. Normally, any pro-sumti used within the antecedent of the pro-bridi keep their meanings intact. In the presence of _[ra'o](/glossary/?mode=exact&word=ra%27o)_, however, their meanings must be reinterpreted with reference to the new environment. If someone says to you:
 
 ##### Example 7.45.
 
@@ -791,11 +791,11 @@ or:
 | mi go'i ra'o        |
 | I will wash my car. |
 
-The *[ra'o](/glossary/?mode=exact&word=ra%27o)* forces the second *[mi](/glossary/?mode=exact&word=mi)* from the original bridi to mean the new speaker rather than the former speaker. This means that *go'e ra'o* would be an acceptable alternative to *do go'e* in B's statement in [Example 7.39](/chapter07/#example-739 "Example 7.39.").
+The _[ra'o](/glossary/?mode=exact&word=ra%27o)_ forces the second _[mi](/glossary/?mode=exact&word=mi)_ from the original bridi to mean the new speaker rather than the former speaker. This means that _go'e ra'o_ would be an acceptable alternative to _do go'e_ in B's statement in [Example 7.39](/chapter07/#example-739 'Example 7.39.').
 
 The anaphoric pro-sumti of this section can be used in quotations, but never refer to any of the supporting text outside the quotation, since speakers presumably do not know that they may be quoted by someone else.
 
-However, a *ri-*&#x73;eries or *go'a-*&#x73;eries reference within a quotation can refer to something mentioned in an earlier quotation if the two quotations are closely related in time and context. This allows a quotation to be broken up by narrative material without interfering with the pro-sumti within it. Here's an example:
+However, a _ri-_&#x73;eries or _go'a-_&#x73;eries reference within a quotation can refer to something mentioned in an earlier quotation if the two quotations are closely related in time and context. This allows a quotation to be broken up by narrative material without interfering with the pro-sumti within it. Here's an example:
 
 ##### Example 7.48.
 
@@ -823,9 +823,9 @@ The following cmavo are discussed in this section:
 | zi'o | KOhA | zo'e-series | the nonexistent value        |
 | co'e | GOhA | co'e-series | has the obvious relationship |
 
-The cmavo of the zo'e-series represent indefinite, unspecified sumti. The cmavo *[zo'e](/glossary/?mode=exact&word=zo%27e)* represents an elliptical value for this sumti place; it is the optional spoken place holder when a sumti is skipped without being specified. Note that the elliptical value is not always the typical value. The properties of ellipsis lead to an elliptical sumti being defined as “whatever I want it to mean but haven't bothered to figure out, or figure out how to express”.
+The cmavo of the zo'e-series represent indefinite, unspecified sumti. The cmavo _[zo'e](/glossary/?mode=exact&word=zo%27e)_ represents an elliptical value for this sumti place; it is the optional spoken place holder when a sumti is skipped without being specified. Note that the elliptical value is not always the typical value. The properties of ellipsis lead to an elliptical sumti being defined as “whatever I want it to mean but haven't bothered to figure out, or figure out how to express”.
 
-The cmavo *[zu'i](/glossary/?mode=exact&word=zu%27i)*, on the other hand, represents the typical value for this place of this bridi:
+The cmavo _[zu'i](/glossary/?mode=exact&word=zu%27i)_, on the other hand, represents the typical value for this place of this bridi:
 
 ##### Example 7.49.
 
@@ -838,9 +838,9 @@ The cmavo *[zu'i](/glossary/?mode=exact&word=zu%27i)*, on the other hand, repres
 
 :::
 
-In [Example 7.49](/chapter07/#example-749 "Example 7.49."), the first *[zu'i](/glossary/?mode=exact&word=zu%27i)* probably means something like “by the door”, and the second *[zu'i](/glossary/?mode=exact&word=zu%27i)* probably means something like “on foot”, those being the typical route and means for leaving a house. On the other hand, if you are at the top of a high rise during a fire, neither *[zu'i](/glossary/?mode=exact&word=zu%27i)* is appropriate. It's also common to use *[zu'i](/glossary/?mode=exact&word=zu%27i)* in “by standard” places.
+In [Example 7.49](/chapter07/#example-749 'Example 7.49.'), the first _[zu'i](/glossary/?mode=exact&word=zu%27i)_ probably means something like “by the door”, and the second _[zu'i](/glossary/?mode=exact&word=zu%27i)_ probably means something like “on foot”, those being the typical route and means for leaving a house. On the other hand, if you are at the top of a high rise during a fire, neither _[zu'i](/glossary/?mode=exact&word=zu%27i)_ is appropriate. It's also common to use _[zu'i](/glossary/?mode=exact&word=zu%27i)_ in “by standard” places.
 
-Finally, the cmavo *[zi'o](/glossary/?mode=exact&word=zi%27o)* represents a value which does not even exist. When a bridi fills one of its places with *[zi'o](/glossary/?mode=exact&word=zi%27o)*, what is really meant is that the selbri has a place which is irrelevant to the true relationship the speaker wishes to express. For example, the place structure of *[zbasu](/glossary/?mode=exact&word=zbasu)* is:
+Finally, the cmavo _[zi'o](/glossary/?mode=exact&word=zi%27o)_ represents a value which does not even exist. When a bridi fills one of its places with _[zi'o](/glossary/?mode=exact&word=zi%27o)_, what is really meant is that the selbri has a place which is irrelevant to the true relationship the speaker wishes to express. For example, the place structure of _[zbasu](/glossary/?mode=exact&word=zbasu)_ is:
 
 > actor x1 makes x2 from materials x3
 
@@ -861,7 +861,7 @@ This cannot be correctly expressed as:
 
 :::
 
-because the *[zo'e](/glossary/?mode=exact&word=zo%27e)*, expressed or understood, in [Example 7.50](/chapter07/#example-750 "Example 7.50.") indicates that there is still a “maker” in this relationship. We do not generally suppose, however, that someone “makes” living things from cells. The best answer is probably to find a different selbri, one which does not imply a “maker”: however, an alternative strategy is to use *[zi'o](/glossary/?mode=exact&word=zi%27o)* to eliminate the maker place:
+because the _[zo'e](/glossary/?mode=exact&word=zo%27e)_, expressed or understood, in [Example 7.50](/chapter07/#example-750 'Example 7.50.') indicates that there is still a “maker” in this relationship. We do not generally suppose, however, that someone “makes” living things from cells. The best answer is probably to find a different selbri, one which does not imply a “maker”: however, an alternative strategy is to use _[zi'o](/glossary/?mode=exact&word=zi%27o)_ to eliminate the maker place:
 
 ##### Example 7.51.
 
@@ -874,7 +874,7 @@ because the *[zo'e](/glossary/?mode=exact&word=zo%27e)*, expressed or understood
 
 :::
 
-Note: The use of *[zi'o](/glossary/?mode=exact&word=zi%27o)* to block up, as it were, one place of a selbri actually creates a new selbri with a different place structure. Consider the following examples:
+Note: The use of _[zi'o](/glossary/?mode=exact&word=zi%27o)_ to block up, as it were, one place of a selbri actually creates a new selbri with a different place structure. Consider the following examples:
 
 ##### Example 7.52.
 
@@ -928,9 +928,9 @@ I build using wood.
 
 I make the building.
 
-If [Example 7.52](/chapter07/#example-752 "Example 7.52.") is true, then [Example 7.53](/chapter07/#example-753 "Example 7.53.") through [Example 7.55](/chapter07/#example-755 "Example 7.55.") must be true also. However, [Example 7.51](/chapter07/#example-751 "Example 7.51.") does not correspond to any sentence with three regular (non- *[zi'o](/glossary/?mode=exact&word=zi%27o)*) sumti.
+If [Example 7.52](/chapter07/#example-752 'Example 7.52.') is true, then [Example 7.53](/chapter07/#example-753 'Example 7.53.') through [Example 7.55](/chapter07/#example-755 'Example 7.55.') must be true also. However, [Example 7.51](/chapter07/#example-751 'Example 7.51.') does not correspond to any sentence with three regular (non- _[zi'o](/glossary/?mode=exact&word=zi%27o)_) sumti.
 
-The pro-bridi *[co'e](/glossary/?mode=exact&word=co%27e)* (which by itself constitutes the co'e-series of selma'o GOhA) represents the elliptical selbri. Lojban grammar does not allow the speaker to merely omit a selbri from a bridi, although any or all sumti may be freely omitted. Being vague about a relationship requires the use of *[co'e](/glossary/?mode=exact&word=co%27e)* as a selbri place-holder:
+The pro-bridi _[co'e](/glossary/?mode=exact&word=co%27e)_ (which by itself constitutes the co'e-series of selma'o GOhA) represents the elliptical selbri. Lojban grammar does not allow the speaker to merely omit a selbri from a bridi, although any or all sumti may be freely omitted. Being vague about a relationship requires the use of _[co'e](/glossary/?mode=exact&word=co%27e)_ as a selbri place-holder:
 
 ##### Example 7.56.
 
@@ -947,9 +947,9 @@ I try the door.
 
 The English version means, and the Lojban version probably means, that I try to open the door, but the relationship of opening is not actually specified; the Lojbanic listener must guess it from context. Lojban, unlike English, makes it clear that there is an implicit action that is not being expressed.
 
-The form of *[co'e](/glossary/?mode=exact&word=co%27e)* was chosen to resemble *[zo'e](/glossary/?mode=exact&word=zo%27e)*; the cmavo *[do'e](/glossary/?mode=exact&word=do%27e)* of selma'o BAI (see [Section 9.6](/chapter09/#96-modal-tags-bai "9.6. Modal tags: BAI")) also belongs to the same group of cmavo.
+The form of _[co'e](/glossary/?mode=exact&word=co%27e)_ was chosen to resemble _[zo'e](/glossary/?mode=exact&word=zo%27e)_; the cmavo _[do'e](/glossary/?mode=exact&word=do%27e)_ of selma'o BAI (see [Section 9.6](/chapter09/#96-modal-tags-bai '9.6. Modal tags: BAI')) also belongs to the same group of cmavo.
 
-Note that *[do'i](/glossary/?mode=exact&word=do%27i)*, of the di'u-series, is also a kind of indefinite pro-sumti: it is indefinite in referent, but is restricted to referring only to an utterance.
+Note that _[do'i](/glossary/?mode=exact&word=do%27i)_, of the di'u-series, is also a kind of indefinite pro-sumti: it is indefinite in referent, but is restricted to referring only to an utterance.
 
 ## 7.8. Reflexive and reciprocal pro-sumti: the vo'a-series
 
@@ -981,9 +981,9 @@ The cmavo of the vo'a-series are pro-sumti anaphora, like those of the ri-series
 | mi klama le zarci vo'e                                       |
 | I go to the store from itself \[by some route unspecified\]. |
 
-To refer to places of neighboring bridi, constructions like *le se go'i ku* do the job: this refers to the 2nd place of the previous main bridi, as explained in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").
+To refer to places of neighboring bridi, constructions like _le se go'i ku_ do the job: this refers to the 2nd place of the previous main bridi, as explained in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").
 
-The cmavo of the vo'a-series are also used with *[soi](/glossary/?mode=exact&word=soi)* (of selma'o SOI) to precisely express reciprocity, which in English is imprecisely expressed with a discursive phrase like “vice versa”:
+The cmavo of the vo'a-series are also used with _[soi](/glossary/?mode=exact&word=soi)_ (of selma'o SOI) to precisely express reciprocity, which in English is imprecisely expressed with a discursive phrase like “vice versa”:
 
 ##### Example 7.59.
 
@@ -998,7 +998,7 @@ The cmavo of the vo'a-series are also used with *[soi](/glossary/?mode=exact&wor
 
 I love you and vice versa (swapping “I” and “you”).
 
-The significance of *soi vo'a vo'e* is that the bridi is still true even if the x1 (specified by *[vo'a](/glossary/?mode=exact&word=vo%27a)*) and the x2 (specified by *[vo'e](/glossary/?mode=exact&word=vo%27e)*) places are interchanged. If only a single sumti follows *[soi](/glossary/?mode=exact&word=soi)*, then the sumti immediately preceding *[soi](/glossary/?mode=exact&word=soi)* is understood to be one of those involved:
+The significance of _soi vo'a vo'e_ is that the bridi is still true even if the x1 (specified by _[vo'a](/glossary/?mode=exact&word=vo%27a)_) and the x2 (specified by _[vo'e](/glossary/?mode=exact&word=vo%27e)_) places are interchanged. If only a single sumti follows _[soi](/glossary/?mode=exact&word=soi)_, then the sumti immediately preceding _[soi](/glossary/?mode=exact&word=soi)_ is understood to be one of those involved:
 
 ##### Example 7.60.
 
@@ -1029,7 +1029,7 @@ Of course, other places can be involved, and other sumti may be used in place of
 
 I runningly-go to this from that and vice versa (to that from this).
 
-The elidable terminator for *[soi](/glossary/?mode=exact&word=soi)* is *[se'u](/glossary/?mode=exact&word=se%27u)* (selma'o SEhU), which is normally needed only if there is just one sumti after the *[soi](/glossary/?mode=exact&word=soi)*, and the *[soi](/glossary/?mode=exact&word=soi)* construction is not at the end of the bridi. Constructions using *[soi](/glossary/?mode=exact&word=soi)* are free modifiers, and as such can go almost anywhere. Here is an example where *[se'u](/glossary/?mode=exact&word=se%27u)* is required:
+The elidable terminator for _[soi](/glossary/?mode=exact&word=soi)_ is _[se'u](/glossary/?mode=exact&word=se%27u)_ (selma'o SEhU), which is normally needed only if there is just one sumti after the _[soi](/glossary/?mode=exact&word=soi)_, and the _[soi](/glossary/?mode=exact&word=soi)_ construction is not at the end of the bridi. Constructions using _[soi](/glossary/?mode=exact&word=soi)_ are free modifiers, and as such can go almost anywhere. Here is an example where _[se'u](/glossary/?mode=exact&word=se%27u)_ is required:
 
 ##### Example 7.62.
 
@@ -1044,7 +1044,7 @@ The elidable terminator for *[soi](/glossary/?mode=exact&word=soi)* is *[se'u](/
 
 I runningly-go to this from that and vice versa.
 
-## 7.9. sumti and bridi questions: *ma* and *mo*
+## 7.9. sumti and bridi questions: _ma_ and _mo_
 
 The following cmavo are discussed in this section:
 
@@ -1053,7 +1053,7 @@ The following cmavo are discussed in this section:
 | ma  | KOhA | sumti question |
 | mo  | GOhA | bridi question |
 
-Lojban questions are more fully explained in [Section 19.5](/chapter19/#195-questions-and-answers "19.5. Questions and answers"), but *[ma](/glossary/?mode=exact&word=ma)* and *[mo](/glossary/?mode=exact&word=mo)* are listed in this chapter for completeness. The cmavo *[ma](/glossary/?mode=exact&word=ma)* asks for a sumti to make the bridi true:
+Lojban questions are more fully explained in [Section 19.5](/chapter19/#195-questions-and-answers '19.5. Questions and answers'), but _[ma](/glossary/?mode=exact&word=ma)_ and _[mo](/glossary/?mode=exact&word=mo)_ are listed in this chapter for completeness. The cmavo _[ma](/glossary/?mode=exact&word=ma)_ asks for a sumti to make the bridi true:
 
 ##### Example 7.63.
 
@@ -1068,7 +1068,7 @@ Lojban questions are more fully explained in [Section 19.5](/chapter19/#195-ques
 
 Where are you going?
 
-The cmavo *[mo](/glossary/?mode=exact&word=mo)*, on the other hand, asks for a selbri which makes the question bridi true. If the answer is a full bridi, then the arguments of the answer override the arguments in the question, in the same manner as the go'i-series cmavo. A simple example is:
+The cmavo _[mo](/glossary/?mode=exact&word=mo)_, on the other hand, asks for a selbri which makes the question bridi true. If the answer is a full bridi, then the arguments of the answer override the arguments in the question, in the same manner as the go'i-series cmavo. A simple example is:
 
 ##### Example 7.64.
 
@@ -1080,7 +1080,7 @@ The cmavo *[mo](/glossary/?mode=exact&word=mo)*, on the other hand, asks for a s
 | What are you doing?                       |
 | What are you?                             |
 
-[Example 7.65](/chapter07/#example-765 "Example 7.65.") is a truly pregnant question that will have several meanings depending on context.
+[Example 7.65](/chapter07/#example-765 'Example 7.65.') is a truly pregnant question that will have several meanings depending on context.
 
 (One thing it probably does not mean is “Who are you?” in the sense “What is your name/identity?”, which is better expressed by:
 
@@ -1110,9 +1110,9 @@ or even
 
 :::
 
-which uses the vocative *[doi](/glossary/?mode=exact&word=doi)* to address someone, and simultaneously asks who the someone is.)
+which uses the vocative _[doi](/glossary/?mode=exact&word=doi)_ to address someone, and simultaneously asks who the someone is.)
 
-A further example of *[mo](/glossary/?mode=exact&word=mo)*:
+A further example of _[mo](/glossary/?mode=exact&word=mo)_:
 
 ##### Example 7.67.
 
@@ -1127,7 +1127,7 @@ A further example of *[mo](/glossary/?mode=exact&word=mo)*:
 
 Which person hit you? The big one.
 
-When *[ma](/glossary/?mode=exact&word=ma)* or *[mo](/glossary/?mode=exact&word=mo)* is repeated, multiple questions are being asked simultaneously:
+When _[ma](/glossary/?mode=exact&word=ma)_ or _[mo](/glossary/?mode=exact&word=mo)_ is repeated, multiple questions are being asked simultaneously:
 
 ##### Example 7.68.
 
@@ -1142,7 +1142,7 @@ When *[ma](/glossary/?mode=exact&word=ma)* or *[mo](/glossary/?mode=exact&word=m
 
 Who knows what?
 
-## 7.10. Relativized pro-sumti: *ke'a*
+## 7.10. Relativized pro-sumti: _ke'a_
 
 The following cmavo are discussed in this section:
 
@@ -1150,7 +1150,7 @@ The following cmavo are discussed in this section:
 | ---- | ---- | ----------------- |
 | ke'a | KOhA | relativized sumti |
 
-This pro-sumti is used in relative clauses (explained in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated")) to indicate how the sumti being relativized fits within the clause. For example:
+This pro-sumti is used in relative clauses (explained in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated')) to indicate how the sumti being relativized fits within the clause. For example:
 
 ##### Example 7.69.
 
@@ -1165,7 +1165,7 @@ This pro-sumti is used in relative clauses (explained in [Chapter 8](/chapter08/
 
 I see a cat made of plastic.
 
-If *[ke'a](/glossary/?mode=exact&word=ke%27a)* were omitted from [Example 7.69](/chapter07/#example-769 "Example 7.69."), it might be confused with:
+If _[ke'a](/glossary/?mode=exact&word=ke%27a)_ were omitted from [Example 7.69](/chapter07/#example-769 'Example 7.69.'), it might be confused with:
 
 ##### Example 7.70.
 
@@ -1180,11 +1180,11 @@ If *[ke'a](/glossary/?mode=exact&word=ke%27a)* were omitted from [Example 7.69](
 
 I see a cat that makes plastic.
 
-The anaphora cmavo *[ri](/glossary/?mode=exact&word=ri)* cannot be used in place of *[ke'a](/glossary/?mode=exact&word=ke%27a)* in [Example 7.69](/chapter07/#example-769 "Example 7.69.") and [Example 7.70](/chapter07/#example-770 "Example 7.70."), because the relativized sumti is not yet complete when the *[ke'a](/glossary/?mode=exact&word=ke%27a)* appears.
+The anaphora cmavo _[ri](/glossary/?mode=exact&word=ri)_ cannot be used in place of _[ke'a](/glossary/?mode=exact&word=ke%27a)_ in [Example 7.69](/chapter07/#example-769 'Example 7.69.') and [Example 7.70](/chapter07/#example-770 'Example 7.70.'), because the relativized sumti is not yet complete when the _[ke'a](/glossary/?mode=exact&word=ke%27a)_ appears.
 
-Note that *[ke'a](/glossary/?mode=exact&word=ke%27a)* is used only with relative clauses, and not with other embedded bridi such as abstract descriptions. In the case of relative clauses within relative clauses, *[ke'a](/glossary/?mode=exact&word=ke%27a)* may be subscripted to make the difference clear (see [Section 8.10](/chapter08/#810-relative-clauses-within-relative-clauses "8.10. Relative clauses within relative clauses")).
+Note that _[ke'a](/glossary/?mode=exact&word=ke%27a)_ is used only with relative clauses, and not with other embedded bridi such as abstract descriptions. In the case of relative clauses within relative clauses, _[ke'a](/glossary/?mode=exact&word=ke%27a)_ may be subscripted to make the difference clear (see [Section 8.10](/chapter08/#810-relative-clauses-within-relative-clauses '8.10. Relative clauses within relative clauses')).
 
-## 7.11. Abstraction focus pro-sumti: *ce'u*
+## 7.11. Abstraction focus pro-sumti: _ce'u_
 
 The following cmavo are discussed in this section:
 
@@ -1192,9 +1192,9 @@ The following cmavo are discussed in this section:
 | ---- | ---- | ----------------- |
 | ce'u | KOhA | abstraction focus |
 
-The cmavo *[ce'u](/glossary/?mode=exact&word=ce%27u)* is used within abstraction bridi, particularly property abstractions introduced by the cmavo *[ka](/glossary/?mode=exact&word=ka)*. Abstractions, including the uses of *[ce'u](/glossary/?mode=exact&word=ce%27u)*, are discussed in full in [Chapter 11](/chapter11/ "Chapter 11. Events, Qualities, Quantities, And Other Vague Words: On Lojban Abstraction").
+The cmavo _[ce'u](/glossary/?mode=exact&word=ce%27u)_ is used within abstraction bridi, particularly property abstractions introduced by the cmavo _[ka](/glossary/?mode=exact&word=ka)_. Abstractions, including the uses of _[ce'u](/glossary/?mode=exact&word=ce%27u)_, are discussed in full in [Chapter 11](/chapter11/ 'Chapter 11. Events, Qualities, Quantities, And Other Vague Words: On Lojban Abstraction').
 
-In brief: Every property abstraction specifies a property of one of the sumti in it; that sumti place is filled by using *[ce'u](/glossary/?mode=exact&word=ce%27u)*. This convention enables us to distinguish clearly between:
+In brief: Every property abstraction specifies a property of one of the sumti in it; that sumti place is filled by using _[ce'u](/glossary/?mode=exact&word=ce%27u)_. This convention enables us to distinguish clearly between:
 
 ##### Example 7.71.
 
@@ -1238,7 +1238,7 @@ The following cmavo are discussed in this section:
 | bu'e | GOhA | bu'a-series | some-predicate-2 |
 | bu'i | GOhA | bu'a-series | some-predicate-3 |
 
-Bound variables belong to the predicate-logic part of Lojban, and are listed here for completeness only. Their semantics is explained in [Chapter 16](/chapter16/ "Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic"). It is worth mentioning that the Lojban translation of [Example 7.2](/chapter07/#example-72 "Example 7.2.") is:
+Bound variables belong to the predicate-logic part of Lojban, and are listed here for completeness only. Their semantics is explained in [Chapter 16](/chapter16/ 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic'). It is worth mentioning that the Lojban translation of [Example 7.2](/chapter07/#example-72 'Example 7.2.') is:
 
 ##### Example 7.73.
 
@@ -1263,15 +1263,15 @@ The following cmavo are discussed in this section:
 
 How long does a pro-sumti or pro-bridi remain stable? In other words, once we know the referent of a pro-sumti or pro-bridi, how long can we be sure that future uses of the same cmavo have the same referent? The answer to this question depends on which series the cmavo belongs to.
 
-Personal pro-sumti are stable until there is a change of speaker or listener, possibly signaled by a vocative. Assignable pro-sumti and pro-bridi last indefinitely or until rebound with *[goi](/glossary/?mode=exact&word=goi)* or *[cei](/glossary/?mode=exact&word=cei)*. Bound variable pro-sumti and pro-bridi also generally last until re-bound; details are available in [Section 16.14](/chapter16/#1614-a-few-notes-on-variables "16.14. A few notes on variables").
+Personal pro-sumti are stable until there is a change of speaker or listener, possibly signaled by a vocative. Assignable pro-sumti and pro-bridi last indefinitely or until rebound with _[goi](/glossary/?mode=exact&word=goi)_ or _[cei](/glossary/?mode=exact&word=cei)_. Bound variable pro-sumti and pro-bridi also generally last until re-bound; details are available in [Section 16.14](/chapter16/#1614-a-few-notes-on-variables '16.14. A few notes on variables').
 
-Utterance pro-sumti are stable only within the utterance in which they appear; similarly, reflexive pro-sumti are stable only within the bridi in which they appear; and *[ke'a](/glossary/?mode=exact&word=ke%27a)* is stable only within its relative clause. Anaphoric pro-sumti and pro-bridi are stable only within narrow limits depending on the rules for the particular cmavo.
+Utterance pro-sumti are stable only within the utterance in which they appear; similarly, reflexive pro-sumti are stable only within the bridi in which they appear; and _[ke'a](/glossary/?mode=exact&word=ke%27a)_ is stable only within its relative clause. Anaphoric pro-sumti and pro-bridi are stable only within narrow limits depending on the rules for the particular cmavo.
 
 Demonstrative pro-sumti, indefinite pro-sumti and pro-bridi, and sumti and bridi questions potentially change referents every time they are used.
 
-However, there are ways to cancel all pro-sumti and pro-bridi, so that none of them have known referents. (Some, such as *[mi](/glossary/?mode=exact&word=mi)*, will acquire the same referent as soon as they are used again after the cancellation.) The simplest way to cancel everything is with the cmavo *[da'o](/glossary/?mode=exact&word=da%27o)* of selma'o DAhO, which is used solely for this purpose; it may appear anywhere, and has no effect on the grammar of texts containing it. One use of *[da'o](/glossary/?mode=exact&word=da%27o)* is when entering a conversation, to indicate that one's pro-sumti assignments have nothing to do with any assignments already made by other participants in the conversation.
+However, there are ways to cancel all pro-sumti and pro-bridi, so that none of them have known referents. (Some, such as _[mi](/glossary/?mode=exact&word=mi)_, will acquire the same referent as soon as they are used again after the cancellation.) The simplest way to cancel everything is with the cmavo _[da'o](/glossary/?mode=exact&word=da%27o)_ of selma'o DAhO, which is used solely for this purpose; it may appear anywhere, and has no effect on the grammar of texts containing it. One use of _[da'o](/glossary/?mode=exact&word=da%27o)_ is when entering a conversation, to indicate that one's pro-sumti assignments have nothing to do with any assignments already made by other participants in the conversation.
 
-In addition, the cmavo *[ni'o](/glossary/?mode=exact&word=ni%27o)* and *[no'i](/glossary/?mode=exact&word=no%27i)* of selma'o NIhO, which are used primarily to indicate shifts in topic, may also have the effect of canceling pro-sumti and pro-bridi assignments, or of reinstating ones formerly in effect. More explanations of NIhO can be found in [Section 19.3](/chapter19/#193-paragraphs-niho "19.3. Paragraphs: NIhO").
+In addition, the cmavo _[ni'o](/glossary/?mode=exact&word=ni%27o)_ and _[no'i](/glossary/?mode=exact&word=no%27i)_ of selma'o NIhO, which are used primarily to indicate shifts in topic, may also have the effect of canceling pro-sumti and pro-bridi assignments, or of reinstating ones formerly in effect. More explanations of NIhO can be found in [Section 19.3](/chapter19/#193-paragraphs-niho '19.3. Paragraphs: NIhO').
 
 ## 7.14. The identity predicate: du
 
@@ -1281,11 +1281,11 @@ The following cmavo is discussed in this section:
 | --- | ---- | -------- |
 | du  | GOhA | identity |
 
-The cmavo *[du](/glossary/?mode=exact&word=du)* has the place structure:
+The cmavo _[du](/glossary/?mode=exact&word=du)_ has the place structure:
 
 > x1 is identical with x2, x3, ...
 
-and appears in selma'o GOhA for reasons of convenience: it is not a pro-bridi. *[du](/glossary/?mode=exact&word=du)* serves as mathematical “=”, and outside mathematical contexts is used for defining or identifying. Mathematical examples may be found in [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban").
+and appears in selma'o GOhA for reasons of convenience: it is not a pro-bridi. _[du](/glossary/?mode=exact&word=du)_ serves as mathematical “=”, and outside mathematical contexts is used for defining or identifying. Mathematical examples may be found in [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban').
 
 The main difference between
 
@@ -1313,33 +1313,33 @@ and
 
 :::
 
-is this defining nature. [Example 7.74](/chapter07/#example-774 "Example 7.74.") presumes that the speaker is responding to a request for information about what *[ko'a](/glossary/?mode=exact&word=ko%27a)* refers to, or that the speaker in some way feels the need to define *[ko'a](/glossary/?mode=exact&word=ko%27a)* for later reference. A bridi with *[du](/glossary/?mode=exact&word=du)* is an identity sentence, somewhat metalinguistically saying that all attached sumti are representations for the same referent. There may be any number of sumti associated with *[du](/glossary/?mode=exact&word=du)*, and all are said to be identical.
+is this defining nature. [Example 7.74](/chapter07/#example-774 'Example 7.74.') presumes that the speaker is responding to a request for information about what _[ko'a](/glossary/?mode=exact&word=ko%27a)_ refers to, or that the speaker in some way feels the need to define _[ko'a](/glossary/?mode=exact&word=ko%27a)_ for later reference. A bridi with _[du](/glossary/?mode=exact&word=du)_ is an identity sentence, somewhat metalinguistically saying that all attached sumti are representations for the same referent. There may be any number of sumti associated with _[du](/glossary/?mode=exact&word=du)_, and all are said to be identical.
 
-[Example 7.75](/chapter07/#example-775 "Example 7.75."), however, predicates; it is used to make a claim about the identity of *[ko'a](/glossary/?mode=exact&word=ko%27a)*, which presumably has been defined previously.
+[Example 7.75](/chapter07/#example-775 'Example 7.75.'), however, predicates; it is used to make a claim about the identity of _[ko'a](/glossary/?mode=exact&word=ko%27a)_, which presumably has been defined previously.
 
-Note: *[du](/glossary/?mode=exact&word=du)* historically is derived from *[dunli](/glossary/?mode=exact&word=dunli)*, but *[dunli](/glossary/?mode=exact&word=dunli)* has a third place which *[du](/glossary/?mode=exact&word=du)* lacks: the standard of equality.
+Note: _[du](/glossary/?mode=exact&word=du)_ historically is derived from _[dunli](/glossary/?mode=exact&word=dunli)_, but _[dunli](/glossary/?mode=exact&word=dunli)_ has a third place which _[du](/glossary/?mode=exact&word=du)_ lacks: the standard of equality.
 
 ## 7.15. lujvo based on pro-sumti
 
-There exist rafsi allocated to a few cmavo of selma'o KOhA, but they are rarely used. (See [Section 7.16](/chapter07/#716-koha-cmavo-by-series "7.16. KOhA cmavo by series") for a complete list.) The obvious way to use them is as internal sumti, filling in an appropriate place of the gismu or lujvo to which they are attached; as such, they usually stand as the first rafsi in their lujvo.
+There exist rafsi allocated to a few cmavo of selma'o KOhA, but they are rarely used. (See [Section 7.16](/chapter07/#716-koha-cmavo-by-series '7.16. KOhA cmavo by series') for a complete list.) The obvious way to use them is as internal sumti, filling in an appropriate place of the gismu or lujvo to which they are attached; as such, they usually stand as the first rafsi in their lujvo.
 
-Thus *[donta'a](/glossary/?mode=exact&word=donta%27a)*, meaning “you-talk”, would be interpreted as *tavla be do*, and would have the place structure
+Thus _[donta'a](/glossary/?mode=exact&word=donta%27a)_, meaning “you-talk”, would be interpreted as _tavla be do_, and would have the place structure
 
 ##### Example 7.76.
 
 > t1 talks to you about subject t3 in language t4
 
-since `t2` (the addressee) is already known to be *[do](/glossary/?mode=exact&word=do)*.
+since `t2` (the addressee) is already known to be _[do](/glossary/?mode=exact&word=do)_.
 
-On the other hand, the lujvo *[donma'o](/glossary/?mode=exact&word=donma%27o)*, literally “you-cmavo”, which means “a second person personal pronoun”, would be interpreted as *cmavo be zo do*, and have the place structure:
+On the other hand, the lujvo _[donma'o](/glossary/?mode=exact&word=donma%27o)_, literally “you-cmavo”, which means “a second person personal pronoun”, would be interpreted as _cmavo be zo do_, and have the place structure:
 
 ##### Example 7.77.
 
 > c1 is a second person pronoun in language c4
 
-since both the `c2` place (the grammatical class) and the `c3` place (the meaning) are obvious from the context *[do](/glossary/?mode=exact&word=do)*.
+since both the `c2` place (the grammatical class) and the `c3` place (the meaning) are obvious from the context _[do](/glossary/?mode=exact&word=do)_.
 
-An anticipated use of rafsi for cmavo in the *[fo'a](/glossary/?mode=exact&word=fo%27a)* series is to express lujvo which can't be expressed in a convenient rafsi form, because they are too long to express, or are formally inconvenient (fu'ivla, cmene, and so forth.) An example would be:
+An anticipated use of rafsi for cmavo in the _[fo'a](/glossary/?mode=exact&word=fo%27a)_ series is to express lujvo which can't be expressed in a convenient rafsi form, because they are too long to express, or are formally inconvenient (fu'ivla, cmene, and so forth.) An example would be:
 
 ##### Example 7.78.
 
@@ -1352,31 +1352,31 @@ An anticipated use of rafsi for cmavo in the *[fo'a](/glossary/?mode=exact&word=
 
 :::
 
-Finally, lujvo involving *[zi'o](/glossary/?mode=exact&word=zi%27o)* are also possible, and are fully discussed in [Chapter 12](/chapter12/ "Chapter 12. Dog House And White House: Determining lujvo Place Structures"). In brief, the convention is to use the rafsi for *[zi'o](/glossary/?mode=exact&word=zi%27o)* as a prefix immediately followed by the rafsi for the number of the place to be deleted. Thus, if we consider a beverage (something drunk without considering who, if anyone, drinks it) as a *se pinxe be zi'o*, the lujvo corresponding to this is *zilrelselpinxe* (deleting the second place of *se pinxe*). Deleting the x1 place in this fashion would move all remaining places up by one. This would mean that *zilpavypinxe* has the same place structure as *zilrelselpinxe*, and *lo zilpavypinxe*, like *lo zilrelselpinxe*, refers to a beverage, and not to a non-existent drinker.
+Finally, lujvo involving _[zi'o](/glossary/?mode=exact&word=zi%27o)_ are also possible, and are fully discussed in [Chapter 12](/chapter12/ 'Chapter 12. Dog House And White House: Determining lujvo Place Structures'). In brief, the convention is to use the rafsi for _[zi'o](/glossary/?mode=exact&word=zi%27o)_ as a prefix immediately followed by the rafsi for the number of the place to be deleted. Thus, if we consider a beverage (something drunk without considering who, if anyone, drinks it) as a _se pinxe be zi'o_, the lujvo corresponding to this is _zilrelselpinxe_ (deleting the second place of _se pinxe_). Deleting the x1 place in this fashion would move all remaining places up by one. This would mean that _zilpavypinxe_ has the same place structure as _zilrelselpinxe_, and _lo zilpavypinxe_, like _lo zilrelselpinxe_, refers to a beverage, and not to a non-existent drinker.
 
-The pro-bridi *[co'e](/glossary/?mode=exact&word=co%27e)*, *[du](/glossary/?mode=exact&word=du)*, and *[bu'a](/glossary/?mode=exact&word=bu%27a)* also have rafsi, which can be used just as if they were gismu. The resulting lujvo have (except for *du-*based lujvo) highly context-dependent meanings.
+The pro-bridi _[co'e](/glossary/?mode=exact&word=co%27e)_, _[du](/glossary/?mode=exact&word=du)_, and _[bu'a](/glossary/?mode=exact&word=bu%27a)_ also have rafsi, which can be used just as if they were gismu. The resulting lujvo have (except for *du-*based lujvo) highly context-dependent meanings.
 
 ## 7.16. KOhA cmavo by series
 
 mi-series
 
-|      |                                                |
-| ---- | ---------------------------------------------- |
-| mi   | I (rafsi: *mib*)                               |
-| do   | you (rafsi: *don* and *[doi](/glossary/?mode=exact&word=doi)*) |
-| mi'o | you and I                                      |
-| mi'a | I and others, we but not you                   |
-| ma'a | you and I and others                           |
-| do'o | you and others                                 |
-| ko   | you-imperative                                 |
+|      |                                                                |
+| ---- | -------------------------------------------------------------- |
+| mi   | I (rafsi: _mib_)                                               |
+| do   | you (rafsi: _don_ and _[doi](/glossary/?mode=exact&word=doi)_) |
+| mi'o | you and I                                                      |
+| mi'a | I and others, we but not you                                   |
+| ma'a | you and I and others                                           |
+| do'o | you and others                                                 |
+| ko   | you-imperative                                                 |
 
 ti-series
 
 |     |                                                   |
 | --- | ------------------------------------------------- |
-| ti  | this here; something nearby (rafsi: *tif*)        |
-| ta  | that there; something distant (rafsi: *taz*)      |
-| tu  | that yonder; something far distant (rafsi: *tuf*) |
+| ti  | this here; something nearby (rafsi: _tif_)        |
+| ta  | that there; something distant (rafsi: _taz_)      |
+| tu  | that yonder; something far distant (rafsi: _tuf_) |
 
 di'u-series
 
@@ -1393,18 +1393,18 @@ di'u-series
 
 ko'a-series
 
-|      |                                                                  |
-| ---- | ---------------------------------------------------------------- |
-| ko'a | it-1; 1st assignable pro-sumti                                   |
-| ko'e | it-2; 2nd assignable pro-sumti                                   |
-| ko'i | it-3; 3rd assignable pro-sumti                                   |
-| ko'o | it-4; 4th assignable pro-sumti                                   |
-| ko'u | it-5; 5th assignable pro-sumti                                   |
-| fo'a | it-6; 6th assignable pro-sumti (rafsi: *[fo'a](/glossary/?mode=exact&word=fo%27a)*) |
-| fo'e | it-7; 7th assignable pro-sumti (rafsi: *[fo'e](/glossary/?mode=exact&word=fo%27e)*) |
-| fo'i | it-8; 8th assignable pro-sumti (rafsi: *[fo'i](/glossary/?mode=exact&word=fo%27i)*) |
-| fo'o | it-9; 9th assignable pro-sumti                                   |
-| fo'u | it-10; 10th assignable pro-sumti                                 |
+|      |                                                                                     |
+| ---- | ----------------------------------------------------------------------------------- |
+| ko'a | it-1; 1st assignable pro-sumti                                                      |
+| ko'e | it-2; 2nd assignable pro-sumti                                                      |
+| ko'i | it-3; 3rd assignable pro-sumti                                                      |
+| ko'o | it-4; 4th assignable pro-sumti                                                      |
+| ko'u | it-5; 5th assignable pro-sumti                                                      |
+| fo'a | it-6; 6th assignable pro-sumti (rafsi: _[fo'a](/glossary/?mode=exact&word=fo%27a)_) |
+| fo'e | it-7; 7th assignable pro-sumti (rafsi: _[fo'e](/glossary/?mode=exact&word=fo%27e)_) |
+| fo'i | it-8; 8th assignable pro-sumti (rafsi: _[fo'i](/glossary/?mode=exact&word=fo%27i)_) |
+| fo'o | it-9; 9th assignable pro-sumti                                                      |
+| fo'u | it-10; 10th assignable pro-sumti                                                    |
 
 ri-series
 
@@ -1420,7 +1420,7 @@ zo'e-series
 | ---- | ------------------------------------ |
 | zo'e | the obvious value                    |
 | zu'i | the typical value                    |
-| zi'o | the nonexistent value (rafsi: *zil*) |
+| zi'o | the nonexistent value (rafsi: _zil_) |
 
 vo'a-series
 
@@ -1436,7 +1436,7 @@ da-series
 
 |     |                                  |
 | --- | -------------------------------- |
-| da  | something-1 (rafsi: *dav*/*dza*) |
+| da  | something-1 (rafsi: _dav_/_dza_) |
 | de  | something-2                      |
 | di  | something-3                      |
 
@@ -1476,17 +1476,17 @@ bu'a-series
 
 |      |                                 |
 | ---- | ------------------------------- |
-| bu'a | some-predicate-1 (rafsi: *bul*) |
+| bu'a | some-predicate-1 (rafsi: _bul_) |
 | bu'e | some-predicate-2                |
 | bu'i | some-predicate-3                |
 
 others:
 
-|      |                                                                      |     |      |
-| ---- | -------------------------------------------------------------------- | --- | ---- |
-| co'e | has the obvious relationship (rafsi: *com*/*[co'e](/glossary/?mode=exact&word=co%27e)*) |     |      |
-| mo   | bridi question                                                       |     |      |
-| du   | identity: x1 is identical to x2, x3 ...                              | dub | du'o |
+|      |                                                                                         |     |      |
+| ---- | --------------------------------------------------------------------------------------- | --- | ---- |
+| co'e | has the obvious relationship (rafsi: _com_/_[co'e](/glossary/?mode=exact&word=co%27e)_) |     |      |
+| mo   | bridi question                                                                          |     |      |
+| du   | identity: x1 is identical to x2, x3 ...                                                 | dub | du'o |
 
 ## 7.18. Other cmavo discussed in this chapter
 
@@ -1498,4 +1498,3 @@ others:
 | soi  | SOI  | reciprocity                         |
 | se'u | SEhU | soi terminator                      |
 | da'o | DAhO | cancel all pro-sumti/pro-bridi      |
-
