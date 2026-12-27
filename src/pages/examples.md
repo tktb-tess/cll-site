@@ -12,7 +12,7 @@ title: 'Examples Index'
 - $(n + 1)(n + 1) = n^{2} + 2n + 1$: [Simple infix expressions and equations](/chapter18/#idm47077875546928)
 - $(n+1)$-th rat: [Special mekso selbri](/chapter18/#idm47077874086784)
 - +1 + -1 = 0: [Simple infix expressions and equations](/chapter18/#idm47077875672544)
-    -1: [Signs and numerical punctuation](/chapter18/#idm47077876049968)
+  -1: [Signs and numerical punctuation](/chapter18/#idm47077876049968)
 - 1 + 1 = 2: [Simple infix expressions and equations](/chapter18/#idm47077875757264)
 - $10^{20}$: [Infix operators revisited](/chapter18/#idm47077873805296)
 - 12-point: [Alien alphabets](/chapter17/#idm47077877686832)

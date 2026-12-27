@@ -9,6 +9,7 @@ export const searchWords = async (sw: string, sm: SearchMode) => {
   if (!json) {
     json = (await import('../assets/glossary.json')).default;
   }
+
   return json.filter((w) => {
     switch (sm) {
       case 'forward': {
@@ -26,7 +27,7 @@ export const searchWords = async (sw: string, sm: SearchMode) => {
         return w.word.includes(sw);
       }
       default: {
-        const _: never = sm;
+        throw Error(`unknown searchmode`);
       }
     }
   });
@@ -45,50 +46,27 @@ export const getContents = (headings: MarkdownHeading[], path: string) => {
   for (const { depth, text, slug } of filtered) {
     switch (depth) {
       case 2: {
-        contents.push({
-          text: text,
-          url: `${path}#${slug}`,
-          h3: [],
-        });
+        contents.push({ text: text, url: `${path}#${slug}`, h3: [] });
         break;
       }
       case 3: {
         if (contents.length === 0) {
-          contents.push({
-            text: '',
-            url: '',
-            h3: [],
-          });
+          contents.push({ text: '', url: '', h3: [] });
         }
         const last = contents.at(-1)!;
-        last.h3.push({
-          text: text,
-          url: `${path}#${slug}`,
-          h4: [],
-        });
+        last.h3.push({ text: text, url: `${path}#${slug}`, h4: [] });
         break;
       }
       case 4: {
         if (contents.length === 0) {
-          contents.push({
-            text: '',
-            url: '',
-            h3: [],
-          });
+          contents.push({ text: '', url: '', h3: [] });
         }
         const h2last = contents.at(-1)!;
         if (h2last.h3.length === 0) {
-          h2last.h3.push({
-            text: '',
-            url: '',
-            h4: [],
-          });
+          h2last.h3.push({ text: '', url: '', h4: [] });
         }
         const last = h2last.h3.at(-1)!;
-        last.h4.push({
-          text,
-          url: `${path}#${slug}`,
-        });
+        last.h4.push({ text, url: `${path}#${slug}` });
         break;
       }
       default: {
@@ -110,4 +88,24 @@ export const getImgData = async (path: string) => {
   // console.log(img);
 
   return { src: img, alt: `The picture for chapter ${num}` };
+};
+
+export interface Constructor<T extends {}> {
+  new (...args: unknown[]): T;
+  readonly prototype: T;
+}
+
+export const getTag = (o: unknown) => Object.prototype.toString.call(o);
+
+export const getElementById = <T extends Element>(id: string, kind: Constructor<T>): T => {
+  const elem: Element | null = document.getElementById(id);
+
+  if (!(elem instanceof kind)) {
+    throw Error(
+      `Element type of '${id}' is mismatched\nexpected: ${getTag(kind.prototype)}\ngot: ${getTag(elem)}`,
+      { cause: elem },
+    );
+  }
+
+  return elem;
 };

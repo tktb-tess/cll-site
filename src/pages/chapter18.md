@@ -20,7 +20,7 @@ Goal 3 is the most subtle. Written mathematical expression is culturally unambig
 
 ##### Example 18.1.
 
-$3 x + 2 y$ contains omitted multiplication operators, but there are other possible interpretations for the strings $3x$ and $2y$ than as mathematical multiplication. Therefore, the Lojban verbal (spoken and written) form of [Example 18.1](/chapter18/#example-181 "Example 18.1.") must not omit the multiplication operators.
+$3 x + 2 y$ contains omitted multiplication operators, but there are other possible interpretations for the strings $3x$ and $2y$ than as mathematical multiplication. Therefore, the Lojban verbal (spoken and written) form of [Example 18.1](/chapter18/#example-181 'Example 18.1.') must not omit the multiplication operators.
 
 The remainder of this chapter explains (in as much detail as is currently possible) the mekso system. This chapter is by intention complete as regards mekso components, but only suggestive about uses of those components – as of now, there has been no really comprehensive use made of mekso facilities, and many matters must await the test of usage to be fully clarified.
 
@@ -85,7 +85,7 @@ one billion, two hundred and thirty-four million, five hundred and sixty-seven t
 
 Therefore, there are no separate cmavo for “ten”, “hundred”, etc.
 
-There is a pattern to the digit cmavo (except for *[no](/glossary/?mode=exact&word=no)*, 0) which is worth explaining. The cmavo from 1 to 5 end in the vowels *a*, *e*, *i*, *o*, *u* respectively; and the cmavo from 6 to 9 likewise end in the vowels *a*, *e*, *i*, and *o* respectively. None of the digit cmavo begin with the same consonant, to make them easy to tell apart in noisy environments.
+There is a pattern to the digit cmavo (except for _[no](/glossary/?mode=exact&word=no)_, 0) which is worth explaining. The cmavo from 1 to 5 end in the vowels _a_, _e_, _i_, _o_, _u_ respectively; and the cmavo from 6 to 9 likewise end in the vowels _a_, _e_, _i_, and _o_ respectively. None of the digit cmavo begin with the same consonant, to make them easy to tell apart in noisy environments.
 
 ## 18.3. Signs and numerical punctuation
 
@@ -101,7 +101,7 @@ The following cmavo are discussed in this section:
 | ce'i | PA  | percent sign         |
 | ki'o | PA  | comma between digits |
 
-A number can be given an explicit sign by the use of *[ma'u](/glossary/?mode=exact&word=ma%27u)* and *[ni'u](/glossary/?mode=exact&word=ni%27u)*, which are the positive and negative signs as distinct from the addition, subtraction, and negation operators. For example:
+A number can be given an explicit sign by the use of _[ma'u](/glossary/?mode=exact&word=ma%27u)_ and _[ni'u](/glossary/?mode=exact&word=ni%27u)_, which are the positive and negative signs as distinct from the addition, subtraction, and negation operators. For example:
 
 ##### Example 18.5.
 
@@ -116,7 +116,7 @@ A number can be given an explicit sign by the use of *[ma'u](/glossary/?mode=exa
 
 $-1$
 
-Grammatically, the signs are part of the number to which they are attached. It is also possible to use *[ma'u](/glossary/?mode=exact&word=ma%27u)* and *[ni'u](/glossary/?mode=exact&word=ni%27u)* by themselves as numbers; the meaning of these numbers is explained in [Section 18.8](/chapter18/#188-indefinite-numbers "18.8. Indefinite numbers").
+Grammatically, the signs are part of the number to which they are attached. It is also possible to use _[ma'u](/glossary/?mode=exact&word=ma%27u)_ and _[ni'u](/glossary/?mode=exact&word=ni%27u)_ by themselves as numbers; the meaning of these numbers is explained in [Section 18.8](/chapter18/#188-indefinite-numbers '18.8. Indefinite numbers').
 
 Various numerical punctuation marks are likewise expressed by cmavo, as illustrated in the following examples:
 
@@ -133,7 +133,7 @@ Various numerical punctuation marks are likewise expressed by cmavo, as illustra
 
 $3.1415$
 
-(In some cultures, a comma is used instead of a period in the symbolic version of [Example 18.6](/chapter18/#example-186 "Example 18.6."); *[pi](/glossary/?mode=exact&word=pi)* is still the Lojban representation for the decimal point.)
+(In some cultures, a comma is used instead of a period in the symbolic version of [Example 18.6](/chapter18/#example-186 'Example 18.6.'); _[pi](/glossary/?mode=exact&word=pi)_ is still the Lojban representation for the decimal point.)
 
 ##### Example 18.7.
 
@@ -148,7 +148,7 @@ $3.1415$
 
 $\dfrac{2}{7}$
 
-[Example 18.7](/chapter18/#example-187 "Example 18.7.") is the name of the number two-sevenths; it is not the same as “the result of 2 divided by 7” in Lojban, although numerically these two are equal. If the denominator of the fraction is present but the numerator is not, the numerator is taken to be 1, thus expressing the reciprocal of the following number:
+[Example 18.7](/chapter18/#example-187 'Example 18.7.') is the name of the number two-sevenths; it is not the same as “the result of 2 divided by 7” in Lojban, although numerically these two are equal. If the denominator of the fraction is present but the numerator is not, the numerator is taken to be 1, thus expressing the reciprocal of the following number:
 
 ##### Example 18.8.
 
@@ -176,7 +176,7 @@ $\dfrac{1}{7}$
 
 $.35142857142857...$
 
-Note that the *[ra'e](/glossary/?mode=exact&word=ra%27e)* marks unambiguously where the repeating portion “142857” begins.
+Note that the _[ra'e](/glossary/?mode=exact&word=ra%27e)_ marks unambiguously where the repeating portion “142857” begins.
 
 ##### Example 18.10.
 
@@ -204,9 +204,9 @@ $35\%$
 
 $1,234,567$
 
-(In some cultures, spaces are used in the symbolic representation of [Example 18.11](/chapter18/#example-1811 "Example 18.11."); *[ki'o](/glossary/?mode=exact&word=ki%27o)* is still the Lojban representation.)
+(In some cultures, spaces are used in the symbolic representation of [Example 18.11](/chapter18/#example-1811 'Example 18.11.'); _[ki'o](/glossary/?mode=exact&word=ki%27o)_ is still the Lojban representation.)
 
-It is also possible to have less than three digits between successive *[ki'o](/glossary/?mode=exact&word=ki%27o)* s, in which case zeros are assumed to have been elided:
+It is also possible to have less than three digits between successive _[ki'o](/glossary/?mode=exact&word=ki%27o)_ s, in which case zeros are assumed to have been elided:
 
 ##### Example 18.12.
 
@@ -221,7 +221,7 @@ It is also possible to have less than three digits between successive *[ki'o](/g
 
 $1,023,004$
 
-In the same way, *[ki'o](/glossary/?mode=exact&word=ki%27o)* can be used after *[pi](/glossary/?mode=exact&word=pi)* to divide fractions into groups of three:
+In the same way, _[ki'o](/glossary/?mode=exact&word=ki%27o)_ can be used after _[pi](/glossary/?mode=exact&word=pi)_ to divide fractions into groups of three:
 
 ##### Example 18.13.
 
@@ -253,8 +253,6 @@ $.001012001$
 
 The following cmavo are discussed in this section:
 
-
-
 |      |     |                                                                        |
 | ---- | --- | ---------------------------------------------------------------------- |
 | ci'i | PA  | infinity, $\infty$                                                     |
@@ -262,7 +260,6 @@ The following cmavo are discussed in this section:
 | pai  | PA  | pi, $\pi$ (approx 3.14159...)                                          |
 | te'o | PA  | exponential $e$ (approx 2.71828...)                                    |
 | fi'u | PA  | golden ratio, phi, $\phi$, $\frac{1+\sqrt{5}}{2}$ (approx. 1.61803...) |
-
 
 The last cmavo is the same as the fraction sign cmavo: a fraction sign with neither numerator nor denominator represents the golden ratio.
 
@@ -292,7 +289,7 @@ $+\infty$
 
 3i2 (a complex number equivalent to $3 + 2i$)
 
-Note that *[ka'o](/glossary/?mode=exact&word=ka%27o)* is both a special number (meaning $i$) and a number punctuation mark (separating the real and the imaginary parts of a complex number).
+Note that _[ka'o](/glossary/?mode=exact&word=ka%27o)_ is both a special number (meaning $i$) and a number punctuation mark (separating the real and the imaginary parts of a complex number).
 
 ##### Example 18.17.
 
@@ -307,7 +304,7 @@ Note that *[ka'o](/glossary/?mode=exact&word=ka%27o)* is both a special number (
 infinity zero  
 $\aleph_0$ (a transfinite cardinal)
 
-The special numbers *[pai](/glossary/?mode=exact&word=pai)* and *[te'o](/glossary/?mode=exact&word=te%27o)* are mathematically important, which is why they are given their own cmavo:
+The special numbers _[pai](/glossary/?mode=exact&word=pai)_ and _[te'o](/glossary/?mode=exact&word=te%27o)_ are mathematically important, which is why they are given their own cmavo:
 
 ##### Example 18.18.
 
@@ -346,11 +343,11 @@ $1.2.3$
 
 :::
 
-[Example 18.21](/chapter18/#example-1821 "Example 18.21.") is not “1 minus 2”, which is represented by a different cmavo sequence altogether. It is a single number which has not been assigned a meaning. There are many such numbers which have no well-defined meaning; they may be used for experimental purposes or for future expansion of the Lojban number system.
+[Example 18.21](/chapter18/#example-1821 'Example 18.21.') is not “1 minus 2”, which is represented by a different cmavo sequence altogether. It is a single number which has not been assigned a meaning. There are many such numbers which have no well-defined meaning; they may be used for experimental purposes or for future expansion of the Lojban number system.
 
 It is possible, of course, that some of these “oddities” do have a meaningful use in some restricted area of mathematics. A mathematician appropriating these structures for specialized use needs to consider whether some other branch of mathematics would use the structure differently.
 
-More information on numbers may be found in [Section 18.8](/chapter18/#188-indefinite-numbers "18.8. Indefinite numbers") to [Section 18.12](/chapter18/#1812-number-questions "18.12. Number questions").
+More information on numbers may be found in [Section 18.8](/chapter18/#188-indefinite-numbers '18.8. Indefinite numbers') to [Section 18.12](/chapter18/#1812-number-questions '18.12. Number questions').
 
 ## 18.5. Simple infix expressions and equations
 
@@ -382,9 +379,9 @@ Let us begin at the beginning: one plus one equals two. In Lojban, that sentence
 
 $1 + 1 = 2$
 
-[Example 18.22](/chapter18/#example-1822 "Example 18.22."), a mekso sentence, is a regular Lojban bridi that exploits mekso features. *[du](/glossary/?mode=exact&word=du)* is the predicate meaning “x1 is mathematically equal to x2”. It is a cmavo for conciseness, but it has the same grammatical uses as any brivla. Outside mathematical contexts, *[du](/glossary/?mode=exact&word=du)* means “x1 is identical with x2” or “x1 is the same object as x2”.
+[Example 18.22](/chapter18/#example-1822 'Example 18.22.'), a mekso sentence, is a regular Lojban bridi that exploits mekso features. _[du](/glossary/?mode=exact&word=du)_ is the predicate meaning “x1 is mathematically equal to x2”. It is a cmavo for conciseness, but it has the same grammatical uses as any brivla. Outside mathematical contexts, _[du](/glossary/?mode=exact&word=du)_ means “x1 is identical with x2” or “x1 is the same object as x2”.
 
-The cmavo *[li](/glossary/?mode=exact&word=li)* is the number article. It is required whenever a sentence talks about numbers as numbers, as opposed to using numbers to quantify things. For example:
+The cmavo _[li](/glossary/?mode=exact&word=li)_ is the number article. It is required whenever a sentence talks about numbers as numbers, as opposed to using numbers to quantify things. For example:
 
 ##### Example 18.23.
 
@@ -398,7 +395,7 @@ The cmavo *[li](/glossary/?mode=exact&word=li)* is the number article. It is req
 
 the three persons
 
-requires no *[li](/glossary/?mode=exact&word=li)* article, because the *[ci](/glossary/?mode=exact&word=ci)* is being used to specify the number of *[prenu](/glossary/?mode=exact&word=prenu)*. However, the sentence
+requires no _[li](/glossary/?mode=exact&word=li)_ article, because the _[ci](/glossary/?mode=exact&word=ci)_ is being used to specify the number of _[prenu](/glossary/?mode=exact&word=prenu)_. However, the sentence
 
 ##### Example 18.24.
 
@@ -413,7 +410,7 @@ requires no *[li](/glossary/?mode=exact&word=li)* article, because the *[ci](/gl
 
 This fly has a mass of 3 grams.
 
-requires *[li](/glossary/?mode=exact&word=li)* because *[ci](/glossary/?mode=exact&word=ci)* is being used as a sumti. Note that this is the way in which measurements are stated in Lojban: all the predicates for units of length, mass, temperature, and so on have the measured object as the first place and a number as the second place. Using *[li](/glossary/?mode=exact&word=li)* for *[le](/glossary/?mode=exact&word=le)* in [Example 18.23](/chapter18/#example-1823 "Example 18.23.") would produce
+requires _[li](/glossary/?mode=exact&word=li)_ because _[ci](/glossary/?mode=exact&word=ci)_ is being used as a sumti. Note that this is the way in which measurements are stated in Lojban: all the predicates for units of length, mass, temperature, and so on have the measured object as the first place and a number as the second place. Using _[li](/glossary/?mode=exact&word=li)_ for _[le](/glossary/?mode=exact&word=le)_ in [Example 18.23](/chapter18/#example-1823 'Example 18.23.') would produce
 
 ##### Example 18.25.
 
@@ -428,7 +425,7 @@ requires *[li](/glossary/?mode=exact&word=li)* because *[ci](/glossary/?mode=exa
 
 which is grammatical but nonsensical: numbers are not persons.
 
-The cmavo *[su'i](/glossary/?mode=exact&word=su%27i)* belongs to selma'o VUhU, which is composed of mathematical operators, and means “addition”. As mentioned before, it is distinct from *[ma'u](/glossary/?mode=exact&word=ma%27u)* which means the positive sign as an indication of a positive number:
+The cmavo _[su'i](/glossary/?mode=exact&word=su%27i)_ belongs to selma'o VUhU, which is composed of mathematical operators, and means “addition”. As mentioned before, it is distinct from _[ma'u](/glossary/?mode=exact&word=ma%27u)_ which means the positive sign as an indication of a positive number:
 
 ##### Example 18.26.
 
@@ -443,7 +440,7 @@ The cmavo *[su'i](/glossary/?mode=exact&word=su%27i)* belongs to selma'o VUhU, w
 
 ${+1} + {-1} = 0$
 
-Of course, it is legal to have complex mekso on both sides of *[du](/glossary/?mode=exact&word=du)*:
+Of course, it is legal to have complex mekso on both sides of _[du](/glossary/?mode=exact&word=du)_:
 
 ##### Example 18.27.
 
@@ -458,9 +455,9 @@ $5 + 1 = 3 + 3$
 
 :::
 
-Why don't we say *li mu su'i li pa* rather than just *li mu su'i pa*? The answer is that VUhU operators connect mekso operands (numbers, in [Example 18.27](/chapter18/#example-1827 "Example 18.27.")), not general sumti. *[li](/glossary/?mode=exact&word=li)* is used to make the entire mekso into a sumti, which then plays the roles applicable to other sumti: in [Example 18.27](/chapter18/#example-1827 "Example 18.27."), filling the places of a bridi
+Why don't we say _li mu su'i li pa_ rather than just _li mu su'i pa_? The answer is that VUhU operators connect mekso operands (numbers, in [Example 18.27](/chapter18/#example-1827 'Example 18.27.')), not general sumti. _[li](/glossary/?mode=exact&word=li)_ is used to make the entire mekso into a sumti, which then plays the roles applicable to other sumti: in [Example 18.27](/chapter18/#example-1827 'Example 18.27.'), filling the places of a bridi
 
-By default, Lojban mathematics is like simple calculator mathematics: there is no notion of “operator precedence”. Consider the following example, where *[pi'i](/glossary/?mode=exact&word=pi%27i)* means “times”, the multiplication operator:
+By default, Lojban mathematics is like simple calculator mathematics: there is no notion of “operator precedence”. Consider the following example, where _[pi'i](/glossary/?mode=exact&word=pi%27i)_ means “times”, the multiplication operator:
 
 ##### Example 18.28.
 
@@ -475,7 +472,7 @@ $3 + 4 \times 5 = 23$
 
 :::
 
-Is the Lojban version of [Example 18.28](/chapter18/#example-1828 "Example 18.28.") true? No! “$3 + 4 \times 5$” is indeed 23, because the usual conventions of mathematics state that multiplication takes precedence over addition; that is, the multiplication “$4 \times 5$” is done first, giving 20, and only then the addition “$3 + 20$”. But VUhU operators by default are done left to right, like other Lojban grouping, and so a truthful bridi would be:
+Is the Lojban version of [Example 18.28](/chapter18/#example-1828 'Example 18.28.') true? No! “$3 + 4 \times 5$” is indeed 23, because the usual conventions of mathematics state that multiplication takes precedence over addition; that is, the multiplication “$4 \times 5$” is done first, giving 20, and only then the addition “$3 + 20$”. But VUhU operators by default are done left to right, like other Lojban grouping, and so a truthful bridi would be:
 
 ##### Example 18.29.
 
@@ -492,13 +489,13 @@ $3 + 4 \times 5 = 35$
 
 Here we calculate $3 + 4$ first, giving $7$, and then calculate $7 \times 5$ second, leading to the result $35$. While possessing the advantage of simplicity, this result violates the design goal of matching the standards of mathematics. What can be done?
 
-There are three solutions, all of which will probably be used to some degree. The first solution is to ignore the problem. People will say *li ci su'i vo pi'i mu* and mean 23 by it, because the notion that multiplication takes precedence over addition is too deeply ingrained to be eradicated by Lojban parsing, which totally ignores semantics. This convention essentially allows semantics to dominate syntax in this one area.
+There are three solutions, all of which will probably be used to some degree. The first solution is to ignore the problem. People will say _li ci su'i vo pi'i mu_ and mean 23 by it, because the notion that multiplication takes precedence over addition is too deeply ingrained to be eradicated by Lojban parsing, which totally ignores semantics. This convention essentially allows semantics to dominate syntax in this one area.
 
 (Why not hard-wire the precedences into the grammar, as is done in computer programming languages? Essentially because there are too many operators, known and unknown, with levels of precedence that vary according to usage. The programming language 'C' has 13 levels of precedence, and its list of operators is not even extensible. For Lojban this approach is just not practical. In addition, hard-wired precedence could not be overridden in mathematical systems such as spreadsheets where the conventions are different.)
 
-The second solution is to use explicit means to specify the precedence of operators. This approach is fully general, but clumsy, and will be explained in [Section 18.20](/chapter18/#1820-explicit-operator-precedence "18.20. Explicit operator precedence").
+The second solution is to use explicit means to specify the precedence of operators. This approach is fully general, but clumsy, and will be explained in [Section 18.20](/chapter18/#1820-explicit-operator-precedence '18.20. Explicit operator precedence').
 
-The third solution is simple but not very general. When an operator is prefixed with the cmavo *[bi'e](/glossary/?mode=exact&word=bi%27e)* (of selma'o BIhE), it becomes automatically of higher precedence than other operators not so prefixed. Thus,
+The third solution is simple but not very general. When an operator is prefixed with the cmavo _[bi'e](/glossary/?mode=exact&word=bi%27e)_ (of selma'o BIhE), it becomes automatically of higher precedence than other operators not so prefixed. Thus,
 
 ##### Example 18.30.
 
@@ -513,9 +510,9 @@ $3 + 4 \times 5 = 23$
 
 :::
 
-is a truthful Lojban bridi. If more than one operator has a *[bi'e](/glossary/?mode=exact&word=bi%27e)* prefix, grouping is from the right; multiple *[bi'e](/glossary/?mode=exact&word=bi%27e)* prefixes on a single operator are not allowed.
+is a truthful Lojban bridi. If more than one operator has a _[bi'e](/glossary/?mode=exact&word=bi%27e)_ prefix, grouping is from the right; multiple _[bi'e](/glossary/?mode=exact&word=bi%27e)_ prefixes on a single operator are not allowed.
 
-In addition, of course, Lojban has the mathematical parentheses *[vei](/glossary/?mode=exact&word=vei)* and *[ve'o](/glossary/?mode=exact&word=ve%27o)*, which can be used just like their written equivalents “(” and “)” to group expressions in any way desired:
+In addition, of course, Lojban has the mathematical parentheses _[vei](/glossary/?mode=exact&word=vei)_ and _[ve'o](/glossary/?mode=exact&word=ve%27o)_, which can be used just like their written equivalents “(” and “)” to group expressions in any way desired:
 
 ##### Example 18.31.
 
@@ -530,9 +527,9 @@ In addition, of course, Lojban has the mathematical parentheses *[vei](/glossary
 
 $(n+1)(n+1) = n^{2} + 2n + 1$
 
-There are several new usages in [Example 18.31](/chapter18/#example-1831 "Example 18.31."): *[te'a](/glossary/?mode=exact&word=te%27a)* means “raised to the power”, and we also see the use of the lerfu word *[ny](/glossary/?mode=exact&word=ny)*, representing the letter $n$. In mekso, letters stand for just what they do in ordinary mathematics: variables. The parser will accept a string of lerfu words (called a “lerfu string”) as the equivalent of a single lerfu word, in agreement with computer-science conventions; “abc” is a single variable, not the equivalent of $a \times b \times c$. (Of course, a local convention could state that the value of a variable like “abc”, with a multi-lerfu name, was equal to the values of the variables $a$, $b$, and $c$ multiplied together.)
+There are several new usages in [Example 18.31](/chapter18/#example-1831 'Example 18.31.'): _[te'a](/glossary/?mode=exact&word=te%27a)_ means “raised to the power”, and we also see the use of the lerfu word _[ny](/glossary/?mode=exact&word=ny)_, representing the letter $n$. In mekso, letters stand for just what they do in ordinary mathematics: variables. The parser will accept a string of lerfu words (called a “lerfu string”) as the equivalent of a single lerfu word, in agreement with computer-science conventions; “abc” is a single variable, not the equivalent of $a \times b \times c$. (Of course, a local convention could state that the value of a variable like “abc”, with a multi-lerfu name, was equal to the values of the variables $a$, $b$, and $c$ multiplied together.)
 
-The explicit operator *[pi'i](/glossary/?mode=exact&word=pi%27i)* is required in the Lojban verbal form whereas multiplication is implicit in the symbolic form. Note that *[ve'o](/glossary/?mode=exact&word=ve%27o)* (the right parenthesis) is an elidable terminator: the first use of it in [Example 18.31](/chapter18/#example-1831 "Example 18.31.") is required, but the second use (marked by square brackets) could be elided. Additionally, the first *[bi'e](/glossary/?mode=exact&word=bi%27e)* (also marked by square brackets) is not necessary to get the proper grouping, but it is included here for symmetry with the other one.
+The explicit operator _[pi'i](/glossary/?mode=exact&word=pi%27i)_ is required in the Lojban verbal form whereas multiplication is implicit in the symbolic form. Note that _[ve'o](/glossary/?mode=exact&word=ve%27o)_ (the right parenthesis) is an elidable terminator: the first use of it in [Example 18.31](/chapter18/#example-1831 'Example 18.31.') is required, but the second use (marked by square brackets) could be elided. Additionally, the first _[bi'e](/glossary/?mode=exact&word=bi%27e)_ (also marked by square brackets) is not necessary to get the proper grouping, but it is included here for symmetry with the other one.
 
 ## 18.6. Forethought operators (Polish notation, functions)
 
@@ -567,9 +564,9 @@ But there are many operators which do not have two operands, or which have a var
 
 $\operatorname{sum}{(1,2,3)} = 6$
 
-Note that the normally elidable number terminator *[boi](/glossary/?mode=exact&word=boi)* is required after *[pa](/glossary/?mode=exact&word=pa)* and *[re](/glossary/?mode=exact&word=re)* because otherwise the reading would be *pareci*= 123. It is not required after *[ci](/glossary/?mode=exact&word=ci)* but is inserted here in brackets for the sake of symmetry. The only time *[boi](/glossary/?mode=exact&word=boi)* is required is, as in [Example 18.32](/chapter18/#example-1832 "Example 18.32."), when there are two consecutive numbers or lerfu strings.
+Note that the normally elidable number terminator _[boi](/glossary/?mode=exact&word=boi)_ is required after _[pa](/glossary/?mode=exact&word=pa)_ and _[re](/glossary/?mode=exact&word=re)_ because otherwise the reading would be _pareci_= 123. It is not required after _[ci](/glossary/?mode=exact&word=ci)_ but is inserted here in brackets for the sake of symmetry. The only time _[boi](/glossary/?mode=exact&word=boi)_ is required is, as in [Example 18.32](/chapter18/#example-1832 'Example 18.32.'), when there are two consecutive numbers or lerfu strings.
 
-Forethought mekso can use any number of operands, in [Example 18.32](/chapter18/#example-1832 "Example 18.32."), three. How do we know how many operands there are in ambiguous circumstances? The usual Lojban solution is employed: an elidable terminator, namely *[ku'e](/glossary/?mode=exact&word=ku%27e)*. Here is an example:
+Forethought mekso can use any number of operands, in [Example 18.32](/chapter18/#example-1832 'Example 18.32.'), three. How do we know how many operands there are in ambiguous circumstances? The usual Lojban solution is employed: an elidable terminator, namely _[ku'e](/glossary/?mode=exact&word=ku%27e)_. Here is an example:
 
 ##### Example 18.33.
 
@@ -584,11 +581,11 @@ Forethought mekso can use any number of operands, in [Example 18.32](/chapter18/
 
 $p + {-n} + z = x$
 
-where we know that *[va'a](/glossary/?mode=exact&word=va%27a)* is a forethought operator because there is no operand preceding it.
+where we know that _[va'a](/glossary/?mode=exact&word=va%27a)_ is a forethought operator because there is no operand preceding it.
 
-*[va'a](/glossary/?mode=exact&word=va%27a)* is the numerical negation operator, of selma'o VUhU. In contrast, *[vu'u](/glossary/?mode=exact&word=vu%27u)* is not used for numerical negation, but only for subtraction, as it always has two or more operands. Do not confuse *[va'a](/glossary/?mode=exact&word=va%27a)* and *[vu'u](/glossary/?mode=exact&word=vu%27u)*, which are operators, with *[ni'u](/glossary/?mode=exact&word=ni%27u)*, which is part of a number.
+_[va'a](/glossary/?mode=exact&word=va%27a)_ is the numerical negation operator, of selma'o VUhU. In contrast, _[vu'u](/glossary/?mode=exact&word=vu%27u)_ is not used for numerical negation, but only for subtraction, as it always has two or more operands. Do not confuse _[va'a](/glossary/?mode=exact&word=va%27a)_ and _[vu'u](/glossary/?mode=exact&word=vu%27u)_, which are operators, with _[ni'u](/glossary/?mode=exact&word=ni%27u)_, which is part of a number.
 
-In [Example 18.33](/chapter18/#example-1833 "Example 18.33."), the operator *[va'a](/glossary/?mode=exact&word=va%27a)* and the terminator *[ku'e](/glossary/?mode=exact&word=ku%27e)* serve in effect as parentheses. (The regular parentheses *[vei](/glossary/?mode=exact&word=vei)* and *[ve'o](/glossary/?mode=exact&word=ve%27o)* are NOT used for this purpose.) If the *[ku'e](/glossary/?mode=exact&word=ku%27e)* were omitted, the *su'i zy* would be swallowed up by the *[va'a](/glossary/?mode=exact&word=va%27a)* forethought operator, which would then appear to have two operands, *[ny](/glossary/?mode=exact&word=ny)* and *su'i zy.*, where the latter is also a forethought expression.
+In [Example 18.33](/chapter18/#example-1833 'Example 18.33.'), the operator _[va'a](/glossary/?mode=exact&word=va%27a)_ and the terminator _[ku'e](/glossary/?mode=exact&word=ku%27e)_ serve in effect as parentheses. (The regular parentheses _[vei](/glossary/?mode=exact&word=vei)_ and _[ve'o](/glossary/?mode=exact&word=ve%27o)_ are NOT used for this purpose.) If the _[ku'e](/glossary/?mode=exact&word=ku%27e)_ were omitted, the _su'i zy_ would be swallowed up by the _[va'a](/glossary/?mode=exact&word=va%27a)_ forethought operator, which would then appear to have two operands, _[ny](/glossary/?mode=exact&word=ny)_ and _su'i zy._, where the latter is also a forethought expression.
 
 Forethought mekso is also useful for matching standard functional notation. How do we represent “z = f(x)”? The answer is:
 
@@ -605,9 +602,9 @@ Forethought mekso is also useful for matching standard functional notation. How 
 
 $z = f(x)$
 
-Again, no parentheses are used. The construct *ma'o fy.boi* is the equivalent of an operator, and appears in forethought here (although it could also be used as a regular infix operator). In mathematics, letters sometimes mean functions and sometimes mean variables, with only the context to tell which. Lojban chooses to accept the variable interpretation as the default, and uses the special flag *[ma'o](/glossary/?mode=exact&word=ma%27o)* to mark a lerfu string as an operator. The cmavo *[xy.](/glossary/?mode=exact&word=xy)* and *[zy.](/glossary/?mode=exact&word=zy)* are variables, but *[fy.](/glossary/?mode=exact&word=fy)* is an operator (a function) because *[ma'o](/glossary/?mode=exact&word=ma%27o)* marks it as such. The *[boi](/glossary/?mode=exact&word=boi)* is required because otherwise the *[xy.](/glossary/?mode=exact&word=xy)* would look like part of the operator name. (The use of *[ma'o](/glossary/?mode=exact&word=ma%27o)* can be generalized from lerfu strings to any mekso operand: see [Section 18.21](/chapter18/#1821-miscellany "18.21. Miscellany").)
+Again, no parentheses are used. The construct _ma'o fy.boi_ is the equivalent of an operator, and appears in forethought here (although it could also be used as a regular infix operator). In mathematics, letters sometimes mean functions and sometimes mean variables, with only the context to tell which. Lojban chooses to accept the variable interpretation as the default, and uses the special flag _[ma'o](/glossary/?mode=exact&word=ma%27o)_ to mark a lerfu string as an operator. The cmavo _[xy.](/glossary/?mode=exact&word=xy)_ and _[zy.](/glossary/?mode=exact&word=zy)_ are variables, but _[fy.](/glossary/?mode=exact&word=fy)_ is an operator (a function) because _[ma'o](/glossary/?mode=exact&word=ma%27o)_ marks it as such. The _[boi](/glossary/?mode=exact&word=boi)_ is required because otherwise the _[xy.](/glossary/?mode=exact&word=xy)_ would look like part of the operator name. (The use of _[ma'o](/glossary/?mode=exact&word=ma%27o)_ can be generalized from lerfu strings to any mekso operand: see [Section 18.21](/chapter18/#1821-miscellany '18.21. Miscellany').)
 
-When using forethought mekso, the optional marker *[pe'o](/glossary/?mode=exact&word=pe%27o)* may be placed in front of the operator. This usage can help avoid confusion by providing clearly marked *[pe'o](/glossary/?mode=exact&word=pe%27o)* and *[ku'e](/glossary/?mode=exact&word=ku%27e)* pairs to delimit the operand list. [Example 18.32](/chapter18/#example-1832 "Example 18.32.") to [Example 18.34](/chapter18/#example-1834 "Example 18.34."), respectively, with explicit *[pe'o](/glossary/?mode=exact&word=pe%27o)* and *[ku'e](/glossary/?mode=exact&word=ku%27e)*:
+When using forethought mekso, the optional marker _[pe'o](/glossary/?mode=exact&word=pe%27o)_ may be placed in front of the operator. This usage can help avoid confusion by providing clearly marked _[pe'o](/glossary/?mode=exact&word=pe%27o)_ and _[ku'e](/glossary/?mode=exact&word=ku%27e)_ pairs to delimit the operand list. [Example 18.32](/chapter18/#example-1832 'Example 18.32.') to [Example 18.34](/chapter18/#example-1834 'Example 18.34.'), respectively, with explicit _[pe'o](/glossary/?mode=exact&word=pe%27o)_ and _[ku'e](/glossary/?mode=exact&word=ku%27e)_:
 
 ##### Example 18.35.
 
@@ -621,11 +618,11 @@ li py. su'i pe'o va'a ny. ku'e su'i zy du li xy.
 
 li zy du li pe'o ma'o fy.boi xy. ku'e
 
-Note: When using forethought mekso, be sure that the operands really are operands: they cannot contain regular infix expressions unless parenthesized with *[vei](/glossary/?mode=exact&word=vei)* and *[ve'o](/glossary/?mode=exact&word=ve%27o)*. An earlier version of the complex [Example 18.119](/chapter18/#example-18119 "Example 18.119.") came to grief because I forgot this rule.
+Note: When using forethought mekso, be sure that the operands really are operands: they cannot contain regular infix expressions unless parenthesized with _[vei](/glossary/?mode=exact&word=vei)_ and _[ve'o](/glossary/?mode=exact&word=ve%27o)_. An earlier version of the complex [Example 18.119](/chapter18/#example-18119 'Example 18.119.') came to grief because I forgot this rule.
 
 ## 18.7. Other useful selbri for mekso bridi
 
-So far our examples have been isolated mekso (it is legal to have a bare mekso as a sentence in Lojban) and equation bridi involving *[du](/glossary/?mode=exact&word=du)*. What about inequalities such as “x < 5”? The answer is to use a bridi with an appropriate selbri, thus:
+So far our examples have been isolated mekso (it is legal to have a bare mekso as a sentence in Lojban) and equation bridi involving _[du](/glossary/?mode=exact&word=du)_. What about inequalities such as “x < 5”? The answer is to use a bridi with an appropriate selbri, thus:
 
 ##### Example 18.38.
 
@@ -642,20 +639,20 @@ Here is a partial list of selbri useful in mathematical bridi:
 
 |                                                         |                                                                                                              |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| *[du](/glossary/?mode=exact&word=du)*                   | x1 is identical to x2, x3, x4, ...                                                                           |
-| *[dunli](/glossary/?mode=exact&word=dunli)*             | x1 is equal/congruent to x2 in/on property/quality/dimension/quantity x3                                     |
-| *[mleca](/glossary/?mode=exact&word=mleca)*             | x1 is less than x2                                                                                           |
-| *[zmadu](/glossary/?mode=exact&word=zmadu)*             | x1 is greater than x2                                                                                        |
-| *[dubjavme'a](/glossary/?mode=exact&word=dubjavme%27a)* | x1 is less than or equal to x2 \[*[mleca\](/glossary/?mode=exact&word=%2A%5Bmleca%5C)*, equal or less]       |
-| *[dubjavmau](/glossary/?mode=exact&word=dubjavmau)*     | x1 is greater than or equal to x2 \[*[zmadu\](/glossary/?mode=exact&word=%2A%5Bzmadu%5C)*, equal or greater] |
-| *[tamdu'i](/glossary/?mode=exact&word=tamdu%27i)*       | x1 is similar to x2 \[*[dunli\](/glossary/?mode=exact&word=%2A%5Bdunli%5C)*, shape-equal]                    |
-| *turdu'i*                                               | x1 is isomorphic to x2 \[*[dunli\](/glossary/?mode=exact&word=%2A%5Bdunli%5C)*, structure-equal]             |
-| *[cmima](/glossary/?mode=exact&word=cmima)*             | x1 is a member of set x2                                                                                     |
-| *gripau*                                                | x1 is a subset of set x2 \[*[pagbu\](/glossary/?mode=exact&word=%2A%5Bpagbu%5C)*, set-part]                  |
-| *[na'ujbi](/glossary/?mode=exact&word=na%27ujbi)*       | x1 is approximately equal to x2 \[*[jibni\](/glossary/?mode=exact&word=%2A%5Bjibni%5C)*, number-near]        |
-| *terci'e*                                               | x1 is a component with function x2 of system x3                                                              |
+| _[du](/glossary/?mode=exact&word=du)_                   | x1 is identical to x2, x3, x4, ...                                                                           |
+| _[dunli](/glossary/?mode=exact&word=dunli)_             | x1 is equal/congruent to x2 in/on property/quality/dimension/quantity x3                                     |
+| _[mleca](/glossary/?mode=exact&word=mleca)_             | x1 is less than x2                                                                                           |
+| _[zmadu](/glossary/?mode=exact&word=zmadu)_             | x1 is greater than x2                                                                                        |
+| _[dubjavme'a](/glossary/?mode=exact&word=dubjavme%27a)_ | x1 is less than or equal to x2 \[_[mleca\](/glossary/?mode=exact&word=%2A%5Bmleca%5C)_, equal or less]       |
+| _[dubjavmau](/glossary/?mode=exact&word=dubjavmau)_     | x1 is greater than or equal to x2 \[_[zmadu\](/glossary/?mode=exact&word=%2A%5Bzmadu%5C)_, equal or greater] |
+| _[tamdu'i](/glossary/?mode=exact&word=tamdu%27i)_       | x1 is similar to x2 \[_[dunli\](/glossary/?mode=exact&word=%2A%5Bdunli%5C)_, shape-equal]                    |
+| _turdu'i_                                               | x1 is isomorphic to x2 \[_[dunli\](/glossary/?mode=exact&word=%2A%5Bdunli%5C)_, structure-equal]             |
+| _[cmima](/glossary/?mode=exact&word=cmima)_             | x1 is a member of set x2                                                                                     |
+| _gripau_                                                | x1 is a subset of set x2 \[_[pagbu\](/glossary/?mode=exact&word=%2A%5Bpagbu%5C)_, set-part]                  |
+| _[na'ujbi](/glossary/?mode=exact&word=na%27ujbi)_       | x1 is approximately equal to x2 \[_[jibni\](/glossary/?mode=exact&word=%2A%5Bjibni%5C)_, number-near]        |
+| _terci'e_                                               | x1 is a component with function x2 of system x3                                                              |
 
-Note the difference between *[dunli](/glossary/?mode=exact&word=dunli)* and *[du](/glossary/?mode=exact&word=du)*; *[dunli](/glossary/?mode=exact&word=dunli)* has a third place that specifies the kind of equality that is meant. *[du](/glossary/?mode=exact&word=du)* refers to actual identity, and can have any number of places:
+Note the difference between _[dunli](/glossary/?mode=exact&word=dunli)_ and _[du](/glossary/?mode=exact&word=du)_; _[dunli](/glossary/?mode=exact&word=dunli)_ has a third place that specifies the kind of equality that is meant. _[du](/glossary/?mode=exact&word=du)_ refers to actual identity, and can have any number of places:
 
 ##### Example 18.39.
 
@@ -670,9 +667,9 @@ Note the difference between *[dunli](/glossary/?mode=exact&word=dunli)* and *[du
 
 $p = x = z$
 
-Lojban bridi can have only one predicate, so the *[du](/glossary/?mode=exact&word=du)* is not repeated.
+Lojban bridi can have only one predicate, so the _[du](/glossary/?mode=exact&word=du)_ is not repeated.
 
-Any of these selbri may usefully be prefixed with *[na](/glossary/?mode=exact&word=na)*, the contradictory negation cmavo, to indicate that the relation is false:
+Any of these selbri may usefully be prefixed with _[na](/glossary/?mode=exact&word=na)_, the contradictory negation cmavo, to indicate that the relation is false:
 
 ##### Example 18.40.
 
@@ -717,7 +714,7 @@ The following cmavo are discussed in this section:
 | pidu'e | PA+PA | too much of            |
 | pimo'a | PA+PA | too little of          |
 
-Not all the cmavo of PA represent numbers in the usual mathematical sense. For example, the cmavo *[ro](/glossary/?mode=exact&word=ro)* means “all” or “each”. This number does not have a definite value in the abstract: *li ro* is undefined. But when used to count or quantify something, the parallel between *[ro](/glossary/?mode=exact&word=ro)* and *[pa](/glossary/?mode=exact&word=pa)* is clearer:
+Not all the cmavo of PA represent numbers in the usual mathematical sense. For example, the cmavo _[ro](/glossary/?mode=exact&word=ro)_ means “all” or “each”. This number does not have a definite value in the abstract: _li ro_ is undefined. But when used to count or quantify something, the parallel between _[ro](/glossary/?mode=exact&word=ro)_ and _[pa](/glossary/?mode=exact&word=pa)_ is clearer:
 
 ##### Example 18.41.
 
@@ -741,9 +738,9 @@ Not all the cmavo of PA represent numbers in the usual mathematical sense. For e
 
 :::
 
-[Example 18.41](/chapter18/#example-1841 "Example 18.41.") might be true, whereas [Example 18.42](/chapter18/#example-1842 "Example 18.42.") is almost certainly false.
+[Example 18.41](/chapter18/#example-1841 'Example 18.41.') might be true, whereas [Example 18.42](/chapter18/#example-1842 'Example 18.42.') is almost certainly false.
 
-The cmavo *[so'a](/glossary/?mode=exact&word=so%27a)*, *[so'e](/glossary/?mode=exact&word=so%27e)*, *[so'i](/glossary/?mode=exact&word=so%27i)*, *[so'o](/glossary/?mode=exact&word=so%27o)*, and *[so'u](/glossary/?mode=exact&word=so%27u)* represent a set of indefinite numbers less than *[ro](/glossary/?mode=exact&word=ro)*. As you go down an alphabetical list, the magnitude decreases:
+The cmavo _[so'a](/glossary/?mode=exact&word=so%27a)_, _[so'e](/glossary/?mode=exact&word=so%27e)_, _[so'i](/glossary/?mode=exact&word=so%27i)_, _[so'o](/glossary/?mode=exact&word=so%27o)_, and _[so'u](/glossary/?mode=exact&word=so%27u)_ represent a set of indefinite numbers less than _[ro](/glossary/?mode=exact&word=ro)_. As you go down an alphabetical list, the magnitude decreases:
 
 ##### Example 18.43.
 
@@ -800,9 +797,9 @@ The cmavo *[so'a](/glossary/?mode=exact&word=so%27a)*, *[so'e](/glossary/?mode=e
 
 :::
 
-The English equivalents are only rough: the cmavo provide space for up to five indefinite numbers between *[ro](/glossary/?mode=exact&word=ro)* and *[no](/glossary/?mode=exact&word=no)*, with a built-in ordering. In particular, *[so'e](/glossary/?mode=exact&word=so%27e)* does not mean “most” in the sense of “a majority” or “more than half”.
+The English equivalents are only rough: the cmavo provide space for up to five indefinite numbers between _[ro](/glossary/?mode=exact&word=ro)_ and _[no](/glossary/?mode=exact&word=no)_, with a built-in ordering. In particular, _[so'e](/glossary/?mode=exact&word=so%27e)_ does not mean “most” in the sense of “a majority” or “more than half”.
 
-Each of these numbers, plus *[ro](/glossary/?mode=exact&word=ro)*, may be prefixed with *[pi](/glossary/?mode=exact&word=pi)* (the decimal point) in order to make a fractional form which represents part of a whole rather than some elements of a totality. *[piro](/glossary/?mode=exact&word=piro)* therefore means “the whole of”:
+Each of these numbers, plus _[ro](/glossary/?mode=exact&word=ro)_, may be prefixed with _[pi](/glossary/?mode=exact&word=pi)_ (the decimal point) in order to make a fractional form which represents part of a whole rather than some elements of a totality. _[piro](/glossary/?mode=exact&word=piro)_ therefore means “the whole of”:
 
 ##### Example 18.48.
 
@@ -815,9 +812,9 @@ Each of these numbers, plus *[ro](/glossary/?mode=exact&word=ro)*, may be prefix
 
 :::
 
-Similarly, *[piso'a](/glossary/?mode=exact&word=piso%27a)* means “almost the whole of”; and so on down to *[piso'u](/glossary/?mode=exact&word=piso%27u)*, “a tiny part of”. These numbers are particularly appropriate with masses, which are usually measured rather than counted, as [Example 18.48](/chapter18/#example-1848 "Example 18.48.") shows.
+Similarly, _[piso'a](/glossary/?mode=exact&word=piso%27a)_ means “almost the whole of”; and so on down to _[piso'u](/glossary/?mode=exact&word=piso%27u)_, “a tiny part of”. These numbers are particularly appropriate with masses, which are usually measured rather than counted, as [Example 18.48](/chapter18/#example-1848 'Example 18.48.') shows.
 
-In addition to these cmavo, there is *[no'o](/glossary/?mode=exact&word=no%27o)*, meaning “the typical value”, and *pino'o*, meaning “the typical portion”: Sometimes *[no'o](/glossary/?mode=exact&word=no%27o)* can be translated “the average value”, but the average in question is not, in general, a mathematical mean, median, or mode; these would be more appropriately represented by operators.
+In addition to these cmavo, there is _[no'o](/glossary/?mode=exact&word=no%27o)_, meaning “the typical value”, and _pino'o_, meaning “the typical portion”: Sometimes _[no'o](/glossary/?mode=exact&word=no%27o)_ can be translated “the average value”, but the average in question is not, in general, a mathematical mean, median, or mode; these would be more appropriately represented by operators.
 
 ##### Example 18.49.
 
@@ -841,7 +838,7 @@ In addition to these cmavo, there is *[no'o](/glossary/?mode=exact&word=no%27o)*
 
 :::
 
-[*da'a*](/glossary/?mode=exact&word=%2Ada%27a%2A) is a related cmavo meaning “all but”:
+[_da'a_](/glossary/?mode=exact&word=%2Ada%27a%2A) is a related cmavo meaning “all but”:
 
 ##### Example 18.51.
 
@@ -865,9 +862,9 @@ In addition to these cmavo, there is *[no'o](/glossary/?mode=exact&word=no%27o)*
 
 :::
 
-[Example 18.52](/chapter18/#example-1852 "Example 18.52.") is similar in meaning to [Example 18.43](/chapter18/#example-1843 "Example 18.43.").
+[Example 18.52](/chapter18/#example-1852 'Example 18.52.') is similar in meaning to [Example 18.43](/chapter18/#example-1843 'Example 18.43.').
 
-If no number follows *[da'a](/glossary/?mode=exact&word=da%27a)*, then *[pa](/glossary/?mode=exact&word=pa)* is assumed; *[da'a](/glossary/?mode=exact&word=da%27a)* by itself means “all but one”, or in ordinal contexts “all but the last”:
+If no number follows _[da'a](/glossary/?mode=exact&word=da%27a)_, then _[pa](/glossary/?mode=exact&word=pa)_ is assumed; _[da'a](/glossary/?mode=exact&word=da%27a)_ by itself means “all but one”, or in ordinal contexts “all but the last”:
 
 ##### Example 18.53.
 
@@ -882,9 +879,9 @@ If no number follows *[da'a](/glossary/?mode=exact&word=da%27a)*, then *[pa](/gl
 
 All rats can eat all other rats.
 
-(The use of *[da'a](/glossary/?mode=exact&word=da%27a)* means that [Example 18.53](/chapter18/#example-1853 "Example 18.53.") does not require that all rats can eat themselves, but does allow it. Each rat has one rat it cannot eat, but that one might be some rat other than itself. Context often dictates that “itself” is, indeed, the “other” rat.)
+(The use of _[da'a](/glossary/?mode=exact&word=da%27a)_ means that [Example 18.53](/chapter18/#example-1853 'Example 18.53.') does not require that all rats can eat themselves, but does allow it. Each rat has one rat it cannot eat, but that one might be some rat other than itself. Context often dictates that “itself” is, indeed, the “other” rat.)
 
-As mentioned in [Section 18.3](/chapter18/#183-signs-and-numerical-punctuation "18.3. Signs and numerical punctuation"), *[ma'u](/glossary/?mode=exact&word=ma%27u)* and *[ni'u](/glossary/?mode=exact&word=ni%27u)* are also legal numbers, and they mean “some positive number” and “some negative number” respectively.
+As mentioned in [Section 18.3](/chapter18/#183-signs-and-numerical-punctuation '18.3. Signs and numerical punctuation'), _[ma'u](/glossary/?mode=exact&word=ma%27u)_ and _[ni'u](/glossary/?mode=exact&word=ni%27u)_ are also legal numbers, and they mean “some positive number” and “some negative number” respectively.
 
 ##### Example 18.54.
 
@@ -919,7 +916,7 @@ As mentioned in [Section 18.3](/chapter18/#183-signs-and-numerical-punctuation "
 
 :::
 
-All of the numbers discussed so far are objective, even if indefinite. If there are exactly six superpowers (*rairgugde*, “superlative-states”) in the world, then *ro rairgugde* means the same as *xa rairgugde*. It is often useful, however, to express subjective indefinite values. The cmavo *[rau](/glossary/?mode=exact&word=rau)* (enough), *[du'e](/glossary/?mode=exact&word=du%27e)* (too many), and *[mo'a](/glossary/?mode=exact&word=mo%27a)* (too few) are then appropriate:
+All of the numbers discussed so far are objective, even if indefinite. If there are exactly six superpowers (_rairgugde_, “superlative-states”) in the world, then _ro rairgugde_ means the same as _xa rairgugde_. It is often useful, however, to express subjective indefinite values. The cmavo _[rau](/glossary/?mode=exact&word=rau)_ (enough), _[du'e](/glossary/?mode=exact&word=du%27e)_ (too many), and _[mo'a](/glossary/?mode=exact&word=mo%27a)_ (too few) are then appropriate:
 
 ##### Example 18.57.
 
@@ -932,7 +929,7 @@ All of the numbers discussed so far are objective, even if indefinite. If there 
 
 :::
 
-Like the *[so'a](/glossary/?mode=exact&word=so%27a)*-series, *[rau](/glossary/?mode=exact&word=rau)*, *[du'e](/glossary/?mode=exact&word=du%27e)*, and *[mo'a](/glossary/?mode=exact&word=mo%27a)* can be preceded by *[pi](/glossary/?mode=exact&word=pi)*; for example, *pirau* means “a sufficient part of.”
+Like the _[so'a](/glossary/?mode=exact&word=so%27a)_-series, _[rau](/glossary/?mode=exact&word=rau)_, _[du'e](/glossary/?mode=exact&word=du%27e)_, and _[mo'a](/glossary/?mode=exact&word=mo%27a)_ can be preceded by _[pi](/glossary/?mode=exact&word=pi)_; for example, _pirau_ means “a sufficient part of.”
 
 Another possibility is that of combining definite and indefinite numbers into a single number. This usage implies that the two kinds of numbers have the same value in the given context:
 
@@ -962,7 +959,7 @@ I saw both dogs.
 
 I am married to three persons (which is “many” in the circumstances).
 
-[Example 18.59](/chapter18/#example-1859 "Example 18.59.") assumes a mostly monogamous culture by stating that three is “many”.
+[Example 18.59](/chapter18/#example-1859 'Example 18.59.') assumes a mostly monogamous culture by stating that three is “many”.
 
 ## 18.9. Approximation and inexact numbers
 
@@ -976,7 +973,7 @@ The following cmavo are discussed in this section:
 | me'i | PA  | less than     |
 | za'u | PA  | more than     |
 
-The cmavo *[ji'i](/glossary/?mode=exact&word=ji%27i)* (of selma'o PA) is used in several ways to indicate approximate or rounded numbers. If it appears at the beginning of a number, the whole number is approximate:
+The cmavo _[ji'i](/glossary/?mode=exact&word=ji%27i)_ (of selma'o PA) is used in several ways to indicate approximate or rounded numbers. If it appears at the beginning of a number, the whole number is approximate:
 
 ##### Example 18.60.
 
@@ -991,7 +988,7 @@ The cmavo *[ji'i](/glossary/?mode=exact&word=ji%27i)* (of selma'o PA) is used in
 
 approximately $40$
 
-If *[ji'i](/glossary/?mode=exact&word=ji%27i)* appears in the middle of a number, all the digits following it are approximate:
+If _[ji'i](/glossary/?mode=exact&word=ji%27i)_ appears in the middle of a number, all the digits following it are approximate:
 
 ##### Example 18.61.
 
@@ -1006,7 +1003,7 @@ If *[ji'i](/glossary/?mode=exact&word=ji%27i)* appears in the middle of a number
 
 roughly $4050$ (where the “four thousand” is exact, but the “fifty” is approximate)
 
-If *[ma'u](/glossary/?mode=exact&word=ma%27u)* or *[ni'u](/glossary/?mode=exact&word=ni%27u)*), which indicate truncation towards positive or negative infinity respectively.
+If _[ma'u](/glossary/?mode=exact&word=ma%27u)_ or _[ni'u](/glossary/?mode=exact&word=ni%27u)_), which indicate truncation towards positive or negative infinity respectively.
 
 ##### Example 18.62.
 
@@ -1047,9 +1044,9 @@ $2.72$ (rounded up)
 
 $2.71$ (rounded down)
 
-[Example 18.62](/chapter18/#example-1862 "Example 18.62.") through [Example 18.64](/chapter18/#example-1864 "Example 18.64.") are all approximations to *[te'o](/glossary/?mode=exact&word=te%27o)* (exponential e). *[ji'i](/glossary/?mode=exact&word=ji%27i)* can also appear by itself, in which case it means “approximately the typical value in this context”.
+[Example 18.62](/chapter18/#example-1862 'Example 18.62.') through [Example 18.64](/chapter18/#example-1864 'Example 18.64.') are all approximations to _[te'o](/glossary/?mode=exact&word=te%27o)_ (exponential e). _[ji'i](/glossary/?mode=exact&word=ji%27i)_ can also appear by itself, in which case it means “approximately the typical value in this context”.
 
-The four cmavo *[su'e](/glossary/?mode=exact&word=su%27e)*, *[su'o](/glossary/?mode=exact&word=su%27o)*, *[me'i](/glossary/?mode=exact&word=me%27i)*, and *[za'u](/glossary/?mode=exact&word=za%27u)*, also of selma'o PA, express inexact numbers with upper or lower bounds:
+The four cmavo _[su'e](/glossary/?mode=exact&word=su%27e)_, _[su'o](/glossary/?mode=exact&word=su%27o)_, _[me'i](/glossary/?mode=exact&word=me%27i)_, and _[za'u](/glossary/?mode=exact&word=za%27u)_, also of selma'o PA, express inexact numbers with upper or lower bounds:
 
 ##### Example 18.65.
 
@@ -1095,9 +1092,9 @@ The four cmavo *[su'e](/glossary/?mode=exact&word=su%27e)*, *[su'o](/glossary/?m
 
 :::
 
-Each of these is a subtly different claim: [Example 18.66](/chapter18/#example-1866 "Example 18.66.") is true of two or any greater number, whereas [Example 18.68](/chapter18/#example-1868 "Example 18.68.") requires three persons or more. Likewise, [Example 18.65](/chapter18/#example-1865 "Example 18.65.") refers to zero, one, or two; [Example 18.67](/chapter18/#example-1867 "Example 18.67.") to zero or one. (Of course, when the context allows numbers other than non-negative integers, *me'i re* can be any number less than 2, and likewise with the other cases.) The exact quantifier, “exactly 2, neither more nor less” is just *[re](/glossary/?mode=exact&word=re)*. Note that *su'ore* is the exact Lojban equivalent of English plurals.
+Each of these is a subtly different claim: [Example 18.66](/chapter18/#example-1866 'Example 18.66.') is true of two or any greater number, whereas [Example 18.68](/chapter18/#example-1868 'Example 18.68.') requires three persons or more. Likewise, [Example 18.65](/chapter18/#example-1865 'Example 18.65.') refers to zero, one, or two; [Example 18.67](/chapter18/#example-1867 'Example 18.67.') to zero or one. (Of course, when the context allows numbers other than non-negative integers, _me'i re_ can be any number less than 2, and likewise with the other cases.) The exact quantifier, “exactly 2, neither more nor less” is just _[re](/glossary/?mode=exact&word=re)_. Note that _su'ore_ is the exact Lojban equivalent of English plurals.
 
-If no number follows one of these cmavo, *[pa](/glossary/?mode=exact&word=pa)* is understood: therefore,
+If no number follows one of these cmavo, _[pa](/glossary/?mode=exact&word=pa)_ is understood: therefore,
 
 ##### Example 18.69.
 
@@ -1112,7 +1109,7 @@ If no number follows one of these cmavo, *[pa](/glossary/?mode=exact&word=pa)* i
 
 is a meaningful claim.
 
-Like the numbers in [Section 18.8](/chapter18/#188-indefinite-numbers "18.8. Indefinite numbers"), all of these cmavo may be preceded by *[pi](/glossary/?mode=exact&word=pi)* to make the corresponding quantifiers for part of a whole. For example, *[pisu'o](/glossary/?mode=exact&word=pisu%27o)* means “at least some part of”. The quantifiers *[ro](/glossary/?mode=exact&word=ro)*, *[su'o](/glossary/?mode=exact&word=su%27o)*, *[piro](/glossary/?mode=exact&word=piro)*, and *[pisu'o](/glossary/?mode=exact&word=pisu%27o)* are particularly important in Lojban, as they are implicitly used in the descriptions introduced by the cmavo of selma'o LA and LE, as explained in [Section 6.7](/chapter06/#67-quantified-descriptions "6.7. Quantified descriptions"). Descriptions in general are outside the scope of this chapter.
+Like the numbers in [Section 18.8](/chapter18/#188-indefinite-numbers '18.8. Indefinite numbers'), all of these cmavo may be preceded by _[pi](/glossary/?mode=exact&word=pi)_ to make the corresponding quantifiers for part of a whole. For example, _[pisu'o](/glossary/?mode=exact&word=pisu%27o)_ means “at least some part of”. The quantifiers _[ro](/glossary/?mode=exact&word=ro)_, _[su'o](/glossary/?mode=exact&word=su%27o)_, _[piro](/glossary/?mode=exact&word=piro)_, and _[pisu'o](/glossary/?mode=exact&word=pisu%27o)_ are particularly important in Lojban, as they are implicitly used in the descriptions introduced by the cmavo of selma'o LA and LE, as explained in [Section 6.7](/chapter06/#67-quantified-descriptions '6.7. Quantified descriptions'). Descriptions in general are outside the scope of this chapter.
 
 ## 18.10. Non-decimal and compound bases
 
@@ -1131,7 +1128,7 @@ The following cmavo are discussed in this section:
 
 In normal contexts, Lojban assumes that all numbers are expressed in the decimal (base 10) system. However, other bases are possible, and may be appropriate in particular circumstances.
 
-To specify a number in a particular base, the VUhU operator *[ju'u](/glossary/?mode=exact&word=ju%27u)* is suitable:
+To specify a number in a particular base, the VUhU operator _[ju'u](/glossary/?mode=exact&word=ju%27u)_ is suitable:
 
 ##### Example 18.70.
 
@@ -1144,7 +1141,7 @@ To specify a number in a particular base, the VUhU operator *[ju'u](/glossary/?m
 
 :::
 
-Here, the final *pa no* is assumed to be base 10, as usual; so is the base specification. (The base may also be changed permanently by a metalinguistic specification; no standard way of doing so has as yet been worked out.)
+Here, the final _pa no_ is assumed to be base 10, as usual; so is the base specification. (The base may also be changed permanently by a metalinguistic specification; no standard way of doing so has as yet been worked out.)
 
 Lojban has digits for representing bases up to 16, because 16 is a base often used in computer applications. In English, it is customary to use the letters A-F as the base 16 digits equivalent to the numbers ten through fifteen. In Lojban, this ambiguity is avoided:
 
@@ -1170,9 +1167,9 @@ Lojban has digits for representing bases up to 16, because 16 is a base often us
 
 :::
 
-Note the pattern in the cmavo: the diphthongs *[au](/glossary/?mode=exact&word=au)*, *[ei](/glossary/?mode=exact&word=ei)*, *[ai](/glossary/?mode=exact&word=ai)* are used twice in the same order. The digits for A to D use consonants different from those used in the decimal digit cmavo; E and F unfortunately overlap 2 and 4 – there was simply not enough available cmavo space to make a full differentiation possible. The cmavo are also in alphabetical order.
+Note the pattern in the cmavo: the diphthongs _[au](/glossary/?mode=exact&word=au)_, _[ei](/glossary/?mode=exact&word=ei)_, _[ai](/glossary/?mode=exact&word=ai)_ are used twice in the same order. The digits for A to D use consonants different from those used in the decimal digit cmavo; E and F unfortunately overlap 2 and 4 – there was simply not enough available cmavo space to make a full differentiation possible. The cmavo are also in alphabetical order.
 
-The base point *[pi](/glossary/?mode=exact&word=pi)* is used in non-decimal bases just as in base 10:
+The base point _[pi](/glossary/?mode=exact&word=pi)_ is used in non-decimal bases just as in base 10:
 
 ##### Example 18.73.
 
@@ -1185,9 +1182,9 @@ The base point *[pi](/glossary/?mode=exact&word=pi)* is used in non-decimal base
 
 :::
 
-Since *[ju'u](/glossary/?mode=exact&word=ju%27u)* is an operator of selma'o VUhU, it is grammatical to use any operand as the left argument. Semantically, however, it is undefined to use anything but a numeral string on the left. The reason for making *[ju'u](/glossary/?mode=exact&word=ju%27u)* an operator is to allow reference to a base which is not a constant.
+Since _[ju'u](/glossary/?mode=exact&word=ju%27u)_ is an operator of selma'o VUhU, it is grammatical to use any operand as the left argument. Semantically, however, it is undefined to use anything but a numeral string on the left. The reason for making _[ju'u](/glossary/?mode=exact&word=ju%27u)_ an operator is to allow reference to a base which is not a constant.
 
-There are some numerical values that require a “base” that varies from digit to digit. For example, times represented in hours, minutes, and seconds have, in effect, three “digits”: the first is base 24, the second and third are base 60. To express such numbers, the compound base separator *[pi'e](/glossary/?mode=exact&word=pi%27e)* is used:
+There are some numerical values that require a “base” that varies from digit to digit. For example, times represented in hours, minutes, and seconds have, in effect, three “digits”: the first is base 24, the second and third are base 60. To express such numbers, the compound base separator _[pi'e](/glossary/?mode=exact&word=pi%27e)_ is used:
 
 ##### Example 18.74.
 
@@ -1200,7 +1197,7 @@ There are some numerical values that require a “base” that varies from digit
 
 :::
 
-Each digit sequence separated by instances of *[pi'e](/glossary/?mode=exact&word=pi%27e)* is expressed in decimal notation, but the number as a whole is not decimal and can only be added and subtracted by special rules:
+Each digit sequence separated by instances of _[pi'e](/glossary/?mode=exact&word=pi%27e)_ is expressed in decimal notation, but the number as a whole is not decimal and can only be added and subtracted by special rules:
 
 ##### Example 18.75.
 
@@ -1213,12 +1210,11 @@ Each digit sequence separated by instances of *[pi'e](/glossary/?mode=exact&word
 
 :::
 
-
 $3:22:40 + 0:3:33 = 3:26:13$
 
-Of course, only context tells you that the first part of the numbers in [Example 18.74](/chapter18/#example-1874 "Example 18.74.") and [Example 18.75](/chapter18/#example-1875 "Example 18.75.") is hours, the second minutes, and the third seconds.
+Of course, only context tells you that the first part of the numbers in [Example 18.74](/chapter18/#example-1874 'Example 18.74.') and [Example 18.75](/chapter18/#example-1875 'Example 18.75.') is hours, the second minutes, and the third seconds.
 
-The same mechanism using *[pi'e](/glossary/?mode=exact&word=pi%27e)* can be used to express numbers which have a base larger than 16. For example, base-20 Mayan mathematics might use digits from *[no](/glossary/?mode=exact&word=no)* to *[paso](/glossary/?mode=exact&word=paso)*, each separated by *[pi'e](/glossary/?mode=exact&word=pi%27e)*:
+The same mechanism using _[pi'e](/glossary/?mode=exact&word=pi%27e)_ can be used to express numbers which have a base larger than 16. For example, base-20 Mayan mathematics might use digits from _[no](/glossary/?mode=exact&word=no)_ to _[paso](/glossary/?mode=exact&word=paso)_, each separated by _[pi'e](/glossary/?mode=exact&word=pi%27e)_:
 
 ##### Example 18.76.
 
@@ -1259,7 +1255,7 @@ which is equal to ten, and:
 
 which is equal to twenty.
 
-Both *[pi](/glossary/?mode=exact&word=pi)* and *[pi'e](/glossary/?mode=exact&word=pi%27e)* can be used to express large-base fractions:
+Both _[pi](/glossary/?mode=exact&word=pi)_ and _[pi'e](/glossary/?mode=exact&word=pi%27e)_ can be used to express large-base fractions:
 
 ##### Example 18.79.
 
@@ -1272,7 +1268,7 @@ Both *[pi](/glossary/?mode=exact&word=pi)* and *[pi'e](/glossary/?mode=exact&wor
 
 :::
 
-[*pi'e*](/glossary/?mode=exact&word=%2Api%27e%2A) is also used where the base of each digit is vague, as in the numbering of the examples in this chapter:
+[_pi'e_](/glossary/?mode=exact&word=%2Api%27e%2A) is also used where the base of each digit is vague, as in the numbering of the examples in this chapter:
 
 ##### Example 18.80.
 
@@ -1303,7 +1299,7 @@ The following cmavo are discussed in this section:
 
 Lojban possesses a special category of selbri which are based on mekso. The simplest kind of such selbri are made by suffixing a member of selma'o MOI to a number. There are five members of MOI, each of which serves to create number-based selbri with specific place structures.
 
-The cmavo *[mei](/glossary/?mode=exact&word=mei)* creates cardinal selbri. The basic place structure is:
+The cmavo _[mei](/glossary/?mode=exact&word=mei)_ creates cardinal selbri. The basic place structure is:
 
 > x1 is a mass formed from the set x2 of n members, one or more of which is/are x3
 
@@ -1340,9 +1336,9 @@ Another example, with one element this time:
 
 :::
 
-In [Example 18.82](/chapter18/#example-1882 "Example 18.82."), *[mi](/glossary/?mode=exact&word=mi)* refers to a mass, “the mass consisting of me”. Personal pronouns are vague between masses, sets, and individuals.
+In [Example 18.82](/chapter18/#example-1882 'Example 18.82.'), _[mi](/glossary/?mode=exact&word=mi)_ refers to a mass, “the mass consisting of me”. Personal pronouns are vague between masses, sets, and individuals.
 
-However, when the number expressed before *-mei* is an objective indefinite number of the kind explained in [Section 18.8](/chapter18/#188-indefinite-numbers "18.8. Indefinite numbers"), a slightly different place structure is required:
+However, when the number expressed before _-mei_ is an objective indefinite number of the kind explained in [Section 18.8](/chapter18/#188-indefinite-numbers '18.8. Indefinite numbers'), a slightly different place structure is required:
 
 > x1 is a mass formed from a set x2 of n members, one or more of which is/are x3, measured relative to the set x4.
 
@@ -1361,7 +1357,7 @@ An example:
 
 The rats in the park are a small number of all the rats there are.
 
-In [Example 18.83](/chapter18/#example-1883 "Example 18.83."), the x2 and x3 places are vacant, and the x4 place is filled by *lo'i ratcu*, which (because no quantifiers are explicitly given) means “the whole of the set of all those things which are rats”, or simply “the set of all rats.”
+In [Example 18.83](/chapter18/#example-1883 'Example 18.83.'), the x2 and x3 places are vacant, and the x4 place is filled by _lo'i ratcu_, which (because no quantifiers are explicitly given) means “the whole of the set of all those things which are rats”, or simply “the set of all rats.”
 
 ##### Example 18.84.
 
@@ -1376,11 +1372,11 @@ In [Example 18.83](/chapter18/#example-1883 "Example 18.83."), the x2 and x3 pla
 
 There are many rats in the park.
 
-In [Example 18.84](/chapter18/#example-1884 "Example 18.84."), the conversion cmavo *[se](/glossary/?mode=exact&word=se)* swaps the x1 and the x2 places, so that the new x1 is the set. The x4 set is unspecified, so the implication is that the rats are “many” with respect to some unspecified comparison set.
+In [Example 18.84](/chapter18/#example-1884 'Example 18.84.'), the conversion cmavo _[se](/glossary/?mode=exact&word=se)_ swaps the x1 and the x2 places, so that the new x1 is the set. The x4 set is unspecified, so the implication is that the rats are “many” with respect to some unspecified comparison set.
 
-More explanations about the interrelationship of sets, masses, and individuals can be found in [Section 6.3](/chapter06/#63-individuals-and-masses "6.3. Individuals and masses").
+More explanations about the interrelationship of sets, masses, and individuals can be found in [Section 6.3](/chapter06/#63-individuals-and-masses '6.3. Individuals and masses').
 
-The cmavo *[moi](/glossary/?mode=exact&word=moi)* creates ordinal selbri. The place structure is:
+The cmavo _[moi](/glossary/?mode=exact&word=moi)_ creates ordinal selbri. The place structure is:
 
 > x1 is the (n)th member of set x2 when ordered by rule x3
 
@@ -1425,9 +1421,9 @@ That is my last rat.
 
 I am enough-th in the movie line.
 
-[Example 18.87](/chapter18/#example-1887 "Example 18.87.") means, in the appropriate context, that my position in line is sufficiently far to the front that I will get a seat for the movie.
+[Example 18.87](/chapter18/#example-1887 'Example 18.87.') means, in the appropriate context, that my position in line is sufficiently far to the front that I will get a seat for the movie.
 
-The cmavo *[si'e](/glossary/?mode=exact&word=si%27e)* creates portion selbri. The place structure is:
+The cmavo _[si'e](/glossary/?mode=exact&word=si%27e)_ creates portion selbri. The place structure is:
 
 > x1 is an (n)th portion of mass x2
 
@@ -1446,7 +1442,7 @@ Some examples:
 
 This meal is one-third of my daily food.
 
-The cmavo *[cu'o](/glossary/?mode=exact&word=cu%27o)* creates probability selbri. The place structure is:
+The cmavo _[cu'o](/glossary/?mode=exact&word=cu%27o)_ creates probability selbri. The place structure is:
 
 > event x1 has probability (n) of occurring under conditions x2
 
@@ -1463,11 +1459,11 @@ The number must be between 0 and 1 inclusive. For example:
 
 :::
 
-The cmavo *[va'e](/glossary/?mode=exact&word=va%27e)* creates a scale selbri. The place structure is:
+The cmavo _[va'e](/glossary/?mode=exact&word=va%27e)_ creates a scale selbri. The place structure is:
 
 > x1 is at scale position (n) on the scale x2
 
-If the scale is granular rather than continuous, a form like *cifi'uxa* (3/6) may be used; in this case, 3/6 is not the same as 1/2, because the third position on a scale of six positions is not the same as the first position on a scale of two positions. Here is an example:
+If the scale is granular rather than continuous, a form like _cifi'uxa_ (3/6) may be used; in this case, 3/6 is not the same as 1/2, because the third position on a scale of six positions is not the same as the first position on a scale of two positions. Here is an example:
 
 ##### Example 18.90.
 
@@ -1483,7 +1479,7 @@ If the scale is granular rather than continuous, a form like *cifi'uxa* (3/6) ma
 This rose is 8 out of 10 on the scale of redness.  
 This rose is very red.
 
-When the quantifier preceding any MOI cmavo includes the subjective numbers *[rau](/glossary/?mode=exact&word=rau)*, *[du'e](/glossary/?mode=exact&word=du%27e)*, or *[mo'a](/glossary/?mode=exact&word=mo%27a)* (enough, too many, too few) then an additional place is added for “by standard”. For example:
+When the quantifier preceding any MOI cmavo includes the subjective numbers _[rau](/glossary/?mode=exact&word=rau)_, _[du'e](/glossary/?mode=exact&word=du%27e)_, or _[mo'a](/glossary/?mode=exact&word=mo%27a)_ (enough, too many, too few) then an additional place is added for “by standard”. For example:
 
 ##### Example 18.91.
 
@@ -1498,9 +1494,9 @@ When the quantifier preceding any MOI cmavo includes the subjective numbers *[ra
 
 There are too many rats in the park for me.
 
-The extra place (which for *-mei* is the x4 place labeled by *[fo](/glossary/?mode=exact&word=fo)*) is provided rather than using a BAI tag such as *[ma'i](/glossary/?mode=exact&word=ma%27i)* because a specification of the standard for judgment is essential to the meaning of subjective words like “enough”.
+The extra place (which for _-mei_ is the x4 place labeled by _[fo](/glossary/?mode=exact&word=fo)_) is provided rather than using a BAI tag such as _[ma'i](/glossary/?mode=exact&word=ma%27i)_ because a specification of the standard for judgment is essential to the meaning of subjective words like “enough”.
 
-This place is not normally explicit when using one of the subjective numbers directly as a number. Therefore, *du'e ratcu* means “too many rats” without specifying any standard.
+This place is not normally explicit when using one of the subjective numbers directly as a number. Therefore, _du'e ratcu_ means “too many rats” without specifying any standard.
 
 It is also grammatical to substitute a lerfu string for a number:
 
@@ -1515,11 +1511,11 @@ It is also grammatical to substitute a lerfu string for a number:
 
 :::
 
-That is my *n*-th rat.
+That is my _n_-th rat.
 
 More complex mekso cannot be placed directly in front of MOI, due to the resulting grammatical ambiguities. Instead, a somewhat artificial form of expression is required.
 
-The cmavo *[me](/glossary/?mode=exact&word=me)* (of selma'o ME) has the function of making a sumti into a selbri. A whole *[me](/glossary/?mode=exact&word=me)* construction can have a member of MOI added to the end to create a complex mekso selbri:
+The cmavo _[me](/glossary/?mode=exact&word=me)_ (of selma'o ME) has the function of making a sumti into a selbri. A whole _[me](/glossary/?mode=exact&word=me)_ construction can have a member of MOI added to the end to create a complex mekso selbri:
 
 ##### Example 18.93.
 
@@ -1532,11 +1528,11 @@ The cmavo *[me](/glossary/?mode=exact&word=me)* (of selma'o ME) has the function
 
 :::
 
-That is my (*n*+1)-th rat.
+That is my (_n_+1)-th rat.
 
-Here the mekso *ny. su'i pa* is made into a sumti (with *[li](/glossary/?mode=exact&word=li)*) and then changed into a mekso selbri with *[me](/glossary/?mode=exact&word=me)* and *me'u moi*. The elidable terminator *[me'u](/glossary/?mode=exact&word=me%27u)* is required here in order to keep the *[pa](/glossary/?mode=exact&word=pa)* and the *[moi](/glossary/?mode=exact&word=moi)* separate; otherwise, the parser will combine them into the compound *[pamoi](/glossary/?mode=exact&word=pamoi)* and reject the sentence as ungrammatical.
+Here the mekso _ny. su'i pa_ is made into a sumti (with _[li](/glossary/?mode=exact&word=li)_) and then changed into a mekso selbri with _[me](/glossary/?mode=exact&word=me)_ and _me'u moi_. The elidable terminator _[me'u](/glossary/?mode=exact&word=me%27u)_ is required here in order to keep the _[pa](/glossary/?mode=exact&word=pa)_ and the _[moi](/glossary/?mode=exact&word=moi)_ separate; otherwise, the parser will combine them into the compound _[pamoi](/glossary/?mode=exact&word=pamoi)_ and reject the sentence as ungrammatical.
 
-It is perfectly possible to use non-numerical sumti after *[me](/glossary/?mode=exact&word=me)* and before a member of MOI, producing strange results indeed:
+It is perfectly possible to use non-numerical sumti after _[me](/glossary/?mode=exact&word=me)_ and before a member of MOI, producing strange results indeed:
 
 ##### Example 18.94.
 
@@ -1551,7 +1547,7 @@ It is perfectly possible to use non-numerical sumti after *[me](/glossary/?mode=
 
 I have a snowball's chance in Hell of being king.
 
-Note: the elidable terminator *[boi](/glossary/?mode=exact&word=boi)* is not used between a number and a member of MOI. As a result, the *[me'u](/glossary/?mode=exact&word=me%27u)* in [Example 18.93](/chapter18/#example-1893 "Example 18.93.") could also be replaced by a *[boi](/glossary/?mode=exact&word=boi)*, which would serve the same function of preventing the *[pa](/glossary/?mode=exact&word=pa)* and *[moi](/glossary/?mode=exact&word=moi)* from joining into a compound.
+Note: the elidable terminator _[boi](/glossary/?mode=exact&word=boi)_ is not used between a number and a member of MOI. As a result, the _[me'u](/glossary/?mode=exact&word=me%27u)_ in [Example 18.93](/chapter18/#example-1893 'Example 18.93.') could also be replaced by a _[boi](/glossary/?mode=exact&word=boi)_, which would serve the same function of preventing the _[pa](/glossary/?mode=exact&word=pa)_ and _[moi](/glossary/?mode=exact&word=moi)_ from joining into a compound.
 
 ## 18.12. Number questions
 
@@ -1561,7 +1557,7 @@ The following cmavo is discussed in this section:
 | --- | --- | --------------- |
 | xo  | PA  | number question |
 
-The cmavo *[xo](/glossary/?mode=exact&word=xo)*, a member of selma'o PA, is used to ask questions whose answers are numbers. Like most Lojban question words, it fills the blank where the answer should go. (See [Section 19.5](/chapter19/#195-questions-and-answers "19.5. Questions and answers") for more on Lojban questions.)
+The cmavo _[xo](/glossary/?mode=exact&word=xo)_, a member of selma'o PA, is used to ask questions whose answers are numbers. Like most Lojban question words, it fills the blank where the answer should go. (See [Section 19.5](/chapter19/#195-questions-and-answers '19.5. Questions and answers') for more on Lojban questions.)
 
 ##### Example 18.95.
 
@@ -1589,7 +1585,7 @@ What is $2 + 2$?
 
 Which person \[as in a police lineup\] hit you?
 
-[*xo*](/glossary/?mode=exact&word=%2Axo%2A) can also be combined with other digits to ask questions whose answers are already partly specified. This ability could be very useful in writing tests of elementary arithmetical knowledge:
+[_xo_](/glossary/?mode=exact&word=%2Axo%2A) can also be combined with other digits to ask questions whose answers are already partly specified. This ability could be very useful in writing tests of elementary arithmetical knowledge:
 
 ##### Example 18.97.
 
@@ -1602,7 +1598,7 @@ Which person \[as in a police lineup\] hit you?
 
 :::
 
-to which the correct reply would be *[mu](/glossary/?mode=exact&word=mu)*, or 5. The ability to utter bare numbers as grammatical Lojban sentences is primarily intended for giving answers to *[xo](/glossary/?mode=exact&word=xo)* questions. (Another use, obviously, is for counting off physical objects one by one.)
+to which the correct reply would be _[mu](/glossary/?mode=exact&word=mu)_, or 5. The ability to utter bare numbers as grammatical Lojban sentences is primarily intended for giving answers to _[xo](/glossary/?mode=exact&word=xo)_ questions. (Another use, obviously, is for counting off physical objects one by one.)
 
 ## 18.13. Subscripts
 
@@ -1627,7 +1623,7 @@ Subscripting is a general Lojban feature, not used only in mekso; there are many
 
 $x_3 = x_1 + x_2$
 
-Subscripts always begin with the flag *[xi](/glossary/?mode=exact&word=xi)* (of selma'o XI). *[xi](/glossary/?mode=exact&word=xi)* may be followed by a number, a lerfu string, or a general mekso expression in parentheses:
+Subscripts always begin with the flag _[xi](/glossary/?mode=exact&word=xi)_ (of selma'o XI). _[xi](/glossary/?mode=exact&word=xi)_ may be followed by a number, a lerfu string, or a general mekso expression in parentheses:
 
 ##### Example 18.99.
 
@@ -1657,11 +1653,11 @@ $x_n$
 
 $x_{(n+1)}$
 
-Note that subscripts attached directly to lerfu words (variables) generally need a *[boi](/glossary/?mode=exact&word=boi)* terminating the variable. Free modifiers, of which subscripts are one variety, generally require the explicit presence of an otherwise elidable terminator.
+Note that subscripts attached directly to lerfu words (variables) generally need a _[boi](/glossary/?mode=exact&word=boi)_ terminating the variable. Free modifiers, of which subscripts are one variety, generally require the explicit presence of an otherwise elidable terminator.
 
 There is no standard way of handling superscripts (other than those used as exponents) or for subscripts or superscripts that come before the main expression. If necessary, further cmavo could be assigned to selma'o XI for these purposes.
 
-The elidable terminator for a subscript is that for a general number or lerfu string, namely *[boi](/glossary/?mode=exact&word=boi)*. By convention, a subscript following another subscript is taken to be a sub-subscript:
+The elidable terminator for a subscript is that for a general number or lerfu string, namely _[boi](/glossary/?mode=exact&word=boi)_. By convention, a subscript following another subscript is taken to be a sub-subscript:
 
 ##### Example 18.102.
 
@@ -1675,9 +1671,9 @@ The elidable terminator for a subscript is that for a general number or lerfu st
 
 $x_{b_4}$
 
-See [Example 18.123](/chapter18/#example-18123 "Example 18.123.") for the standard method of specifying multiple subscripts on a single object.
+See [Example 18.123](/chapter18/#example-18123 'Example 18.123.') for the standard method of specifying multiple subscripts on a single object.
 
-More information on the uses of subscripts may be found in [Section 19.6](/chapter19/#196-subscripts-xi "19.6. Subscripts: XI").
+More information on the uses of subscripts may be found in [Section 19.6](/chapter19/#196-subscripts-xi '19.6. Subscripts: XI').
 
 ## 18.14. Infix operators revisited
 
@@ -1689,7 +1685,7 @@ The following cmavo are discussed in this section:
 | ge'a | VUhU | null operator        |
 | gei  | VUhU | exponential notation |
 
-The infix operators presented so far have always had exactly two operands, and for more or fewer operands forethought notation has been required. However, it is possible to use an operator in infix style even though it has more or fewer than two operands, through the use of a pair of tricks: the null operand *[tu'o](/glossary/?mode=exact&word=tu%27o)* and the null operator *[ge'a](/glossary/?mode=exact&word=ge%27a)*. The first is suitable when there are too few operands, the second when there are too many. For example, suppose we wanted to express the numerical negation operator *[va'a](/glossary/?mode=exact&word=va%27a)* in infix form. We would use:
+The infix operators presented so far have always had exactly two operands, and for more or fewer operands forethought notation has been required. However, it is possible to use an operator in infix style even though it has more or fewer than two operands, through the use of a pair of tricks: the null operand _[tu'o](/glossary/?mode=exact&word=tu%27o)_ and the null operator _[ge'a](/glossary/?mode=exact&word=ge%27a)_. The first is suitable when there are too few operands, the second when there are too many. For example, suppose we wanted to express the numerical negation operator _[va'a](/glossary/?mode=exact&word=va%27a)_ in infix form. We would use:
 
 ##### Example 18.103.
 
@@ -1704,9 +1700,9 @@ The infix operators presented so far have always had exactly two operands, and f
 
 ${-n} = 0 - n$
 
-The *[tu'o](/glossary/?mode=exact&word=tu%27o)* fulfills the grammatical requirement for a left operand for the infix use of *[va'a](/glossary/?mode=exact&word=va%27a)*, even though semantically none is needed or wanted.
+The _[tu'o](/glossary/?mode=exact&word=tu%27o)_ fulfills the grammatical requirement for a left operand for the infix use of _[va'a](/glossary/?mode=exact&word=va%27a)_, even though semantically none is needed or wanted.
 
-Finding a suitable example of *[ge'a](/glossary/?mode=exact&word=ge%27a)* requires exhibiting a ternary operator, and ternary operators are not common. The operator *[gei](/glossary/?mode=exact&word=gei)*, however, has both a binary and a ternary use. As a binary operator, it provides a terse representation of scientific (also called “exponential”) notation. The first operand of *[gei](/glossary/?mode=exact&word=gei)* is the exponent, and the second operand is the mantissa or fraction:
+Finding a suitable example of _[ge'a](/glossary/?mode=exact&word=ge%27a)_ requires exhibiting a ternary operator, and ternary operators are not common. The operator _[gei](/glossary/?mode=exact&word=gei)_, however, has both a binary and a ternary use. As a binary operator, it provides a terse representation of scientific (also called “exponential”) notation. The first operand of _[gei](/glossary/?mode=exact&word=gei)_ is the exponent, and the second operand is the mantissa or fraction:
 
 ##### Example 18.104.
 
@@ -1721,7 +1717,7 @@ Finding a suitable example of *[ge'a](/glossary/?mode=exact&word=ge%27a)* requir
 
 $300,000,000 = 3 \times 108$
 
-Why are the arguments to *[gei](/glossary/?mode=exact&word=gei)* in reverse order from the conventional symbolic notation? So that *[gei](/glossary/?mode=exact&word=gei)* can be used in forethought to allow easy specification of a large (or small) imprecise number:
+Why are the arguments to _[gei](/glossary/?mode=exact&word=gei)_ in reverse order from the conventional symbolic notation? So that _[gei](/glossary/?mode=exact&word=gei)_ can be used in forethought to allow easy specification of a large (or small) imprecise number:
 
 ##### Example 18.105.
 
@@ -1736,7 +1732,7 @@ Why are the arguments to *[gei](/glossary/?mode=exact&word=gei)* in reverse orde
 
 $10^{20}$
 
-Note, however, that although 10 is far and away the most common exponent base, it is not the only possible one. The third operand of *[gei](/glossary/?mode=exact&word=gei)*, therefore, is the base, with 10 as the default value. Most computers internally store so-called “floating-point” numbers using 2 as the exponent base. (This has nothing to do with the fact that computers also represent all integers in base 2; the IBM 360 series used an exponent base of 16 for floating point, although each component of the number was expressed in base 2.) Here is a computer floating-point number with a value of 40:
+Note, however, that although 10 is far and away the most common exponent base, it is not the only possible one. The third operand of _[gei](/glossary/?mode=exact&word=gei)_, therefore, is the base, with 10 as the default value. Most computers internally store so-called “floating-point” numbers using 2 as the exponent base. (This has nothing to do with the fact that computers also represent all integers in base 2; the IBM 360 series used an exponent base of 16 for floating point, although each component of the number was expressed in base 2.) Here is a computer floating-point number with a value of 40:
 
 ##### Example 18.106.
 
@@ -1764,7 +1760,7 @@ The following cmavo are discussed in this section:
 
 A mathematical vector is a list of numbers, and a mathematical matrix is a table of numbers. Lojban considers matrices to be built up out of vectors, which are in turn built up out of operands.
 
-[*jo'i*](/glossary/?mode=exact&word=%2Ajo%27i%2A), the only cmavo of selma'o JOhI, is the vector indicator: it has a syntax reminiscent of a forethought operator, but has very high precedence. The components must be simple operands rather than full expressions (unless parenthesized). A vector can have any number of components; *[te'u](/glossary/?mode=exact&word=te%27u)* is the elidable terminator. An example:
+[_jo'i_](/glossary/?mode=exact&word=%2Ajo%27i%2A), the only cmavo of selma'o JOhI, is the vector indicator: it has a syntax reminiscent of a forethought operator, but has very high precedence. The components must be simple operands rather than full expressions (unless parenthesized). A vector can have any number of components; _[te'u](/glossary/?mode=exact&word=te%27u)_ is the elidable terminator. An example:
 
 ##### Example 18.107.
 
@@ -1779,7 +1775,7 @@ A mathematical vector is a list of numbers, and a mathematical matrix is a table
 
 $(1,2) + (3,4) = (4,6)$
 
-Vectors can be combined into matrices using either *[pi'a](/glossary/?mode=exact&word=pi%27a)*, the matrix row operator, or *[sa'i](/glossary/?mode=exact&word=sa%27i)*, the matrix column operator. The first combines vectors representing rows of the matrix, and the second combines vectors representing columns of the matrix. Both of them allow any number of arguments: additional arguments are tacked on with the null operator *[ge'a](/glossary/?mode=exact&word=ge%27a)*.
+Vectors can be combined into matrices using either _[pi'a](/glossary/?mode=exact&word=pi%27a)_, the matrix row operator, or _[sa'i](/glossary/?mode=exact&word=sa%27i)_, the matrix column operator. The first combines vectors representing rows of the matrix, and the second combines vectors representing columns of the matrix. Both of them allow any number of arguments: additional arguments are tacked on with the null operator _[ge'a](/glossary/?mode=exact&word=ge%27a)_.
 
 Therefore, the “magic square” matrix
 
@@ -1787,9 +1783,9 @@ Therefore, the “magic square” matrix
 
 $
 \begin{pmatrix}
-   8 & 1 & 6 \\
-   3 & 5 & 7 \\
-   4 & 9 & 2
+8 & 1 & 6 \\
+3 & 5 & 7 \\
+4 & 9 & 2
 \end{pmatrix}
 $
 
@@ -1821,9 +1817,9 @@ or as
 
 :::
 
-The regular mekso operators can be applied to vectors and to matrices, since grammatically both of these are expressions. It is usually necessary to parenthesize matrices when used with operators in order to avoid incorrect groupings. There are no VUhU operators for the matrix operators of inner or outer products, but appropriate operators can be created using a suitable symbolic lerfu word or string prefixed by *[ma'o](/glossary/?mode=exact&word=ma%27o)*.
+The regular mekso operators can be applied to vectors and to matrices, since grammatically both of these are expressions. It is usually necessary to parenthesize matrices when used with operators in order to avoid incorrect groupings. There are no VUhU operators for the matrix operators of inner or outer products, but appropriate operators can be created using a suitable symbolic lerfu word or string prefixed by _[ma'o](/glossary/?mode=exact&word=ma%27o)_.
 
-Matrices of more than two dimensions can be built up using either *[pi'a](/glossary/?mode=exact&word=pi%27a)* or *[sa'i](/glossary/?mode=exact&word=sa%27i)* with an appropriate subscript numbering the dimension. When subscripted, there is no difference between *[pi'a](/glossary/?mode=exact&word=pi%27a)* and *[sa'i](/glossary/?mode=exact&word=sa%27i)*.
+Matrices of more than two dimensions can be built up using either _[pi'a](/glossary/?mode=exact&word=pi%27a)_ or _[sa'i](/glossary/?mode=exact&word=sa%27i)_ with an appropriate subscript numbering the dimension. When subscripted, there is no difference between _[pi'a](/glossary/?mode=exact&word=pi%27a)_ and _[sa'i](/glossary/?mode=exact&word=sa%27i)_.
 
 ## 18.16. Reverse Polish notation
 
@@ -1835,7 +1831,7 @@ The following cmavo is discussed in this section:
 
 So far, the Lojban notational conventions have mapped fairly familiar kinds of mathematical discourse. The use of forethought operators may have seemed odd when applied to “+”, but when applied to $f$ they appear as the usual functional notation. Now comes a sharp break. Reverse Polish (RP) notation represents something completely different; even mathematicians don't use it much. (The only common uses of RP, in fact, are in some kinds of calculators and in the implementation of some programming languages.)
 
-In RP notation, the operator follows the operands. (Polish notation, where the operator precedes its operands, is another name for forethought mekso of the kind explained in [Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions "18.6. Forethought operators (Polish notation, functions)").) The number of operands per operator is always fixed. No parentheses are required or permitted. In Lojban, RP notation is always explicitly marked by a *[fu'a](/glossary/?mode=exact&word=fu%27a)* at the beginning of the expression; there is no terminator. Here is a simple example:
+In RP notation, the operator follows the operands. (Polish notation, where the operator precedes its operands, is another name for forethought mekso of the kind explained in [Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions '18.6. Forethought operators (Polish notation, functions)').) The number of operands per operator is always fixed. No parentheses are required or permitted. In Lojban, RP notation is always explicitly marked by a _[fu'a](/glossary/?mode=exact&word=fu%27a)_ at the beginning of the expression; there is no terminator. Here is a simple example:
 
 ##### Example 18.110.
 
@@ -1848,7 +1844,7 @@ In RP notation, the operator follows the operands. (Polish notation, where the o
 
 :::
 
-The operands are *[re](/glossary/?mode=exact&word=re)* and *[ci](/glossary/?mode=exact&word=ci)*; the operator is *[su'i](/glossary/?mode=exact&word=su%27i)*.
+The operands are _[re](/glossary/?mode=exact&word=re)_ and _[ci](/glossary/?mode=exact&word=ci)_; the operator is _[su'i](/glossary/?mode=exact&word=su%27i)_.
 
 Here is a more complex example:
 
@@ -1863,11 +1859,11 @@ Here is a more complex example:
 
 :::
 
-Here the operands of the first *[pi'i](/glossary/?mode=exact&word=pi%27i)* are *[re](/glossary/?mode=exact&word=re)* and *[ci](/glossary/?mode=exact&word=ci)*; the operands of the second *[pi'i](/glossary/?mode=exact&word=pi%27i)* are *[vo](/glossary/?mode=exact&word=vo)* and *[mu](/glossary/?mode=exact&word=mu)* (with *[boi](/glossary/?mode=exact&word=boi)* inserted where needed), and the operands of the *[su'i](/glossary/?mode=exact&word=su%27i)* are *reboi ci pi'i*, or 6, and *voboi mu pi'i*, or 20. As you can see, it is easy to get lost in the world of reverse Polish notation; on the other hand, it is especially easy for a mechanical listener (who has a deep mental stack and doesn't get lost) to comprehend.
+Here the operands of the first _[pi'i](/glossary/?mode=exact&word=pi%27i)_ are _[re](/glossary/?mode=exact&word=re)_ and _[ci](/glossary/?mode=exact&word=ci)_; the operands of the second _[pi'i](/glossary/?mode=exact&word=pi%27i)_ are _[vo](/glossary/?mode=exact&word=vo)_ and _[mu](/glossary/?mode=exact&word=mu)_ (with _[boi](/glossary/?mode=exact&word=boi)_ inserted where needed), and the operands of the _[su'i](/glossary/?mode=exact&word=su%27i)_ are _reboi ci pi'i_, or 6, and _voboi mu pi'i_, or 20. As you can see, it is easy to get lost in the world of reverse Polish notation; on the other hand, it is especially easy for a mechanical listener (who has a deep mental stack and doesn't get lost) to comprehend.
 
 The operands of an RP operator can be any legal mekso operand, including parenthesized mekso that can contain any valid syntax, whether more RP or something more conventional.
 
-In Lojban, RP operators are always parsed with exactly two operands. What about operators which require only one operand, or more than two operands? The null operand *[tu'o](/glossary/?mode=exact&word=tu%27o)* and the null operator *[ge'a](/glossary/?mode=exact&word=ge%27a)* provide a simple solution. A one-operand operator like *[va'a](/glossary/?mode=exact&word=va%27a)* always appears in a reverse Polish context as *tu'o va'a*. The *[tu'o](/glossary/?mode=exact&word=tu%27o)* provides the second operand, which is semantically ignored but grammatically necessary. Likewise, the three-operand version of *[gei](/glossary/?mode=exact&word=gei)* appears in reverse Polish as *ge'a gei*, where the *[ge'a](/glossary/?mode=exact&word=ge%27a)* effectively merges the 2nd and 3rd operands into a single operand. Here are some examples:
+In Lojban, RP operators are always parsed with exactly two operands. What about operators which require only one operand, or more than two operands? The null operand _[tu'o](/glossary/?mode=exact&word=tu%27o)_ and the null operator _[ge'a](/glossary/?mode=exact&word=ge%27a)_ provide a simple solution. A one-operand operator like _[va'a](/glossary/?mode=exact&word=va%27a)_ always appears in a reverse Polish context as _tu'o va'a_. The _[tu'o](/glossary/?mode=exact&word=tu%27o)_ provides the second operand, which is semantically ignored but grammatically necessary. Likewise, the three-operand version of _[gei](/glossary/?mode=exact&word=gei)_ appears in reverse Polish as _ge'a gei_, where the _[ge'a](/glossary/?mode=exact&word=ge%27a)_ effectively merges the 2nd and 3rd operands into a single operand. Here are some examples:
 
 ##### Example 18.112.
 
@@ -1907,11 +1903,11 @@ The following cmavo are discussed in this section:
 | fe'a | VUhU | nth root of (default square root) |
 | lo'o | LOhO | terminator for LI                 |
 
-As befits a logical language, Lojban has extensive provision for logical connectives within both operators and operands. Full details on logical and non-logical connectives are provided in [Chapter 14](/chapter14/ "Chapter 14. If Wishes Were Horses: The Lojban Connective System"). Operands are connected in afterthought with selma'o A and in forethought with selma'o GA, just like sumti. Operators are connected in afterthought with selma'o JA and in forethought with selma'o GUhA, just like tanru components. This parallelism is no accident.
+As befits a logical language, Lojban has extensive provision for logical connectives within both operators and operands. Full details on logical and non-logical connectives are provided in [Chapter 14](/chapter14/ 'Chapter 14. If Wishes Were Horses: The Lojban Connective System'). Operands are connected in afterthought with selma'o A and in forethought with selma'o GA, just like sumti. Operators are connected in afterthought with selma'o JA and in forethought with selma'o GUhA, just like tanru components. This parallelism is no accident.
 
-In addition, A+BO and A+KE constructs are allowed for grouping logically connected operands, and *[ke'e](/glossary/?mode=exact&word=ke%27e)* is allowed for grouping logically connected operators, although there are no analogues of tanru among the operators.
+In addition, A+BO and A+KE constructs are allowed for grouping logically connected operands, and _[ke'e](/glossary/?mode=exact&word=ke%27e)_ is allowed for grouping logically connected operators, although there are no analogues of tanru among the operators.
 
-Despite the large number of rules required to support this feature, it is of relatively minor importance in the mekso scheme of things. [Example 18.114](/chapter18/#example-18114 "Example 18.114.") exhibits afterthought logical connection between operands:
+Despite the large number of rules required to support this feature, it is of relatively minor importance in the mekso scheme of things. [Example 18.114](/chapter18/#example-18114 'Example 18.114.') exhibits afterthought logical connection between operands:
 
 ##### Example 18.114.
 
@@ -1924,7 +1920,7 @@ Despite the large number of rules required to support this feature, it is of rel
 
 :::
 
-[Example 18.115](/chapter18/#example-18115 "Example 18.115.") is equivalent in meaning, but uses forethought connection:
+[Example 18.115](/chapter18/#example-18115 'Example 18.115.') is equivalent in meaning, but uses forethought connection:
 
 ##### Example 18.115.
 
@@ -1937,9 +1933,9 @@ Despite the large number of rules required to support this feature, it is of rel
 
 :::
 
-Note that the mekso here are being used as quantifiers. Lojban requires that any mekso other than a simple number be enclosed in parentheses when used as a quantifier. This rule prevents ambiguities that do not exist when using *[li](/glossary/?mode=exact&word=li)*.
+Note that the mekso here are being used as quantifiers. Lojban requires that any mekso other than a simple number be enclosed in parentheses when used as a quantifier. This rule prevents ambiguities that do not exist when using _[li](/glossary/?mode=exact&word=li)_.
 
-By the way, *[li](/glossary/?mode=exact&word=li)* has an elidable terminator, *[lo'o](/glossary/?mode=exact&word=lo%27o)*, which is needed when a *[li](/glossary/?mode=exact&word=li)* sumti is followed by a logical connective that could seem to be within the mekso. For example:
+By the way, _[li](/glossary/?mode=exact&word=li)_ has an elidable terminator, _[lo'o](/glossary/?mode=exact&word=lo%27o)_, which is needed when a _[li](/glossary/?mode=exact&word=li)_ sumti is followed by a logical connective that could seem to be within the mekso. For example:
 
 ##### Example 18.116.
 
@@ -1952,7 +1948,7 @@ By the way, *[li](/glossary/?mode=exact&word=li)* has an elidable terminator, *[
 
 :::
 
-Omitting the *[lo'o](/glossary/?mode=exact&word=lo%27o)* would cause the parser to assume that another operand followed the *[.onai](/glossary/?mode=exact&word=onai)* and reject *[lo](/glossary/?mode=exact&word=lo)* as an invalid operand.
+Omitting the _[lo'o](/glossary/?mode=exact&word=lo%27o)_ would cause the parser to assume that another operand followed the _[.onai](/glossary/?mode=exact&word=onai)_ and reject _[lo](/glossary/?mode=exact&word=lo)_ as an invalid operand.
 
 Simple examples of logical connection between operators are hard to come by. A contrived example is:
 
@@ -1969,7 +1965,7 @@ Simple examples of logical connection between operators are hard to come by. A c
 
 $2 + 2 = 4$ and $2 \times 2 = 4$.
 
-The forethought-connection form of [Example 18.117](/chapter18/#example-18117 "Example 18.117.") is:
+The forethought-connection form of [Example 18.117](/chapter18/#example-18117 'Example 18.117.') is:
 
 ##### Example 18.118.
 
@@ -1999,9 +1995,9 @@ Here is a classic example of operand logical connection:
 
 Iff $ax^{2} + bx + c = 0$, then $x = \dfrac{-b\plusmn \sqrt{b^{2} - 4ac}}{2a}$
 
-Note the mixture of styles in [Example 18.119](/chapter18/#example-18119 "Example 18.119."): the negation of b and the square root are represented by forethought and most of the operator precedence by prefixed *[bi'e](/glossary/?mode=exact&word=bi%27e)*, but explicit parentheses had to be added to group the numerator properly. In addition, the square root parentheses cannot be removed here in favor of simple *[fe'a](/glossary/?mode=exact&word=fe%27a)* and *[ku'e](/glossary/?mode=exact&word=ku%27e)* bracketing, because infix operators are present in the operand. Getting [Example 18.119](/chapter18/#example-18119 "Example 18.119.") to parse perfectly using the current parser took several tries: a more relaxed style would dispense with most of the *[bi'e](/glossary/?mode=exact&word=bi%27e)* cmavo and just let the standard precedence rules be understood.
+Note the mixture of styles in [Example 18.119](/chapter18/#example-18119 'Example 18.119.'): the negation of b and the square root are represented by forethought and most of the operator precedence by prefixed _[bi'e](/glossary/?mode=exact&word=bi%27e)_, but explicit parentheses had to be added to group the numerator properly. In addition, the square root parentheses cannot be removed here in favor of simple _[fe'a](/glossary/?mode=exact&word=fe%27a)_ and _[ku'e](/glossary/?mode=exact&word=ku%27e)_ bracketing, because infix operators are present in the operand. Getting [Example 18.119](/chapter18/#example-18119 'Example 18.119.') to parse perfectly using the current parser took several tries: a more relaxed style would dispense with most of the _[bi'e](/glossary/?mode=exact&word=bi%27e)_ cmavo and just let the standard precedence rules be understood.
 
-Non-logical connection with JOI and BIhI is also permitted between operands and between operators. One use for this construct is to connect operands with *[bi'o](/glossary/?mode=exact&word=bi%27o)* to create intervals:
+Non-logical connection with JOI and BIhI is also permitted between operands and between operators. One use for this construct is to connect operands with _[bi'o](/glossary/?mode=exact&word=bi%27o)_ to create intervals:
 
 ##### Example 18.120.
 
@@ -2018,7 +2014,7 @@ $[0, 1)$
 
 the numbers from zero to one, including zero but not including one
 
-Intervals defined by a midpoint and range rather than beginning and end points can be expressed by *[mi'i](/glossary/?mode=exact&word=0%2C%201%29%24%0A%0Athe%20numbers%20from%20zero%20to%20one%2C%20including%20zero%20but%20not%20including%20one%0A%0AIntervals%20defined%20by%20a%20midpoint%20and%20range%20rather%20than%20beginning%20and%20end%20points%20can%20be%20expressed%20by%20%2A%5Bmi%27i)*
+Intervals defined by a midpoint and range rather than beginning and end points can be expressed by _[mi'i](/glossary/?mode=exact&word=0%2C%201%29%24%0A%0Athe%20numbers%20from%20zero%20to%20one%2C%20including%20zero%20but%20not%20including%20one%0A%0AIntervals%20defined%20by%20a%20midpoint%20and%20range%20rather%20than%20beginning%20and%20end%20points%20can%20be%20expressed%20by%20%2A%5Bmi%27i)_
 
 ##### Example 18.121.
 
@@ -2031,7 +2027,7 @@ Intervals defined by a midpoint and range rather than beginning and end points c
 
 :::
 
-which expresses the same interval as [Example 18.120](/chapter18/#example-18120 "Example 18.120."). Note that the *[ga'o](/glossary/?mode=exact&word=ga%27o)* and *[ke'i](/glossary/?mode=exact&word=ke%27i)* still refer to the endpoints, although these are now implied rather than expressed. Another way of expressing the same thing:
+which expresses the same interval as [Example 18.120](/chapter18/#example-18120 'Example 18.120.'). Note that the _[ga'o](/glossary/?mode=exact&word=ga%27o)_ and _[ke'i](/glossary/?mode=exact&word=ke%27i)_ still refer to the endpoints, although these are now implied rather than expressed. Another way of expressing the same thing:
 
 ##### Example 18.122.
 
@@ -2044,9 +2040,9 @@ which expresses the same interval as [Example 18.120](/chapter18/#example-18120 
 
 :::
 
-Here we have the sum of a number and an interval, which produces another interval centered on the number. As [Example 18.122](/chapter18/#example-18122 "Example 18.122.") shows, non-logical (or logical) connection of operands has higher precedence than any mekso operator.
+Here we have the sum of a number and an interval, which produces another interval centered on the number. As [Example 18.122](/chapter18/#example-18122 'Example 18.122.') shows, non-logical (or logical) connection of operands has higher precedence than any mekso operator.
 
-You can also combine two operands with *[ce'o](/glossary/?mode=exact&word=ce%27o)*, the sequence connective of selma'o JOI, to make a compound subscript:
+You can also combine two operands with _[ce'o](/glossary/?mode=exact&word=ce%27o)_, the sequence connective of selma'o JOI, to make a compound subscript:
 
 ##### Example 18.123.
 
@@ -2072,9 +2068,9 @@ The following cmavo are discussed in this section:
 | mo'e | MOhE | sumti to operand         |
 | te'u | TEhU | terminator for all three |
 
-One of the mekso design goals requires the ability to make use of Lojban's vocabulary resources within mekso to extend the built-in cmavo for operands and operators. There are three relevant constructs: all three share the elidable terminator *[te'u](/glossary/?mode=exact&word=te%27u)* (which is also used to terminate vectors marked with *[jo'i](/glossary/?mode=exact&word=jo%27i)*)
+One of the mekso design goals requires the ability to make use of Lojban's vocabulary resources within mekso to extend the built-in cmavo for operands and operators. There are three relevant constructs: all three share the elidable terminator _[te'u](/glossary/?mode=exact&word=te%27u)_ (which is also used to terminate vectors marked with _[jo'i](/glossary/?mode=exact&word=jo%27i)_)
 
-The cmavo *[na'u](/glossary/?mode=exact&word=na%27u)* makes a selbri into an operator. In general, the first place of the selbri specifies the result of the operator, and the other unfilled places specify the operands:
+The cmavo _[na'u](/glossary/?mode=exact&word=na%27u)_ makes a selbri into an operator. In general, the first place of the selbri specifies the result of the operator, and the other unfilled places specify the operands:
 
 ##### Example 18.124.
 
@@ -2089,9 +2085,9 @@ The cmavo *[na'u](/glossary/?mode=exact&word=na%27u)* makes a selbri into an ope
 
 $\tan{\dfrac{\pi}{2}} = \infty$
 
-*[tanjo](/glossary/?mode=exact&word=tanjo)* is the gismu for “x1 is the tangent of x2”, and the *[na'u](/glossary/?mode=exact&word=na%27u)* here makes it into an operator which is then used in forethought
+_[tanjo](/glossary/?mode=exact&word=tanjo)_ is the gismu for “x1 is the tangent of x2”, and the _[na'u](/glossary/?mode=exact&word=na%27u)_ here makes it into an operator which is then used in forethought
 
-The cmavo *[ni'e](/glossary/?mode=exact&word=ni%27e)* makes a selbri into an operand. The x1 place of the selbri generally represents a number, and therefore is often a *[ni](/glossary/?mode=exact&word=ni)* abstraction, since *[ni](/glossary/?mode=exact&word=ni)* abstractions represent numbers. The *[ni'e](/glossary/?mode=exact&word=ni%27e)* makes that number available as a mekso operand. A common application is to make equations relating pure dimensions:
+The cmavo _[ni'e](/glossary/?mode=exact&word=ni%27e)_ makes a selbri into an operand. The x1 place of the selbri generally represents a number, and therefore is often a _[ni](/glossary/?mode=exact&word=ni)_ abstraction, since _[ni](/glossary/?mode=exact&word=ni)_ abstractions represent numbers. The _[ni'e](/glossary/?mode=exact&word=ni%27e)_ makes that number available as a mekso operand. A common application is to make equations relating pure dimensions:
 
 ##### Example 18.125.
 
@@ -2106,7 +2102,7 @@ The cmavo *[ni'e](/glossary/?mode=exact&word=ni%27e)* makes a selbri into an ope
 
 $\text{Length} \times \text{Width} \times \text{Depth} = \text{Volume}$
 
-The cmavo *[mo'e](/glossary/?mode=exact&word=mo%27e)* operates similarly to *[ni'e](/glossary/?mode=exact&word=ni%27e)*, but makes a sumti (rather than a selbri) into an operand. This construction is useful in stating equations involving dimensioned numbers:
+The cmavo _[mo'e](/glossary/?mode=exact&word=mo%27e)_ operates similarly to _[ni'e](/glossary/?mode=exact&word=ni%27e)_, but makes a sumti (rather than a selbri) into an operand. This construction is useful in stating equations involving dimensioned numbers:
 
 ##### Example 18.126.
 
@@ -2148,9 +2144,9 @@ The following cmavo are discussed in this section:
 | mo'o | MAI  | higher order utterance ordinal |
 | roi  | ROI  | quantified tense               |
 
-So far we have seen mekso used as sumti (with *[li](/glossary/?mode=exact&word=li)*), as quantifiers (often parenthesized), and in MOI and ME-MOI selbri. There are a few other minor uses of mekso within Lojban.
+So far we have seen mekso used as sumti (with _[li](/glossary/?mode=exact&word=li)_), as quantifiers (often parenthesized), and in MOI and ME-MOI selbri. There are a few other minor uses of mekso within Lojban.
 
-The cmavo *[me'o](/glossary/?mode=exact&word=me%27o)* has the same grammatical use as *[li](/glossary/?mode=exact&word=li)* but slightly different semantics. *[li](/glossary/?mode=exact&word=li)* means “the number which is the value of the mekso ...”, whereas *[me'o](/glossary/?mode=exact&word=me%27o)* just means “the mekso ...” So it is true that:
+The cmavo _[me'o](/glossary/?mode=exact&word=me%27o)_ has the same grammatical use as _[li](/glossary/?mode=exact&word=li)_ but slightly different semantics. _[li](/glossary/?mode=exact&word=li)_ means “the number which is the value of the mekso ...”, whereas _[me'o](/glossary/?mode=exact&word=me%27o)_ just means “the mekso ...” So it is true that:
 
 ##### Example 18.128.
 
@@ -2180,9 +2176,9 @@ but false that:
 
 “2 + 2” = “4”
 
-since the expressions “2 + 2” and “4” are not the same. The relationship between *[li](/glossary/?mode=exact&word=li)* and *[me'o](/glossary/?mode=exact&word=me%27o)* is related to that between *la djan.*, the person named John, and *zo .djan.*, the name “John”
+since the expressions “2 + 2” and “4” are not the same. The relationship between _[li](/glossary/?mode=exact&word=li)_ and _[me'o](/glossary/?mode=exact&word=me%27o)_ is related to that between _la djan._, the person named John, and _zo .djan._, the name “John”
 
-The cmavo *[nu'a](/glossary/?mode=exact&word=nu%27a)* is the inverse of *[na'u](/glossary/?mode=exact&word=na%27u)*, and allows a mekso operator to be used as a normal selbri, with the place structure:
+The cmavo _[nu'a](/glossary/?mode=exact&word=nu%27a)_ is the inverse of _[na'u](/glossary/?mode=exact&word=na%27u)_, and allows a mekso operator to be used as a normal selbri, with the place structure:
 
 > x1 is the result of applying (operator) to x2, x3, ...
 
@@ -2199,9 +2195,9 @@ for as many places as may be required. For example:
 
 :::
 
-uses *[nu'a](/glossary/?mode=exact&word=nu%27a)* to make the operator *[va'a](/glossary/?mode=exact&word=va%27a)* into a two-place bridi
+uses _[nu'a](/glossary/?mode=exact&word=nu%27a)_ to make the operator _[va'a](/glossary/?mode=exact&word=va%27a)_ into a two-place bridi
 
-Used together, *[nu'a](/glossary/?mode=exact&word=nu%27a)* and *[na'u](/glossary/?mode=exact&word=na%27u)* make it possible to ask questions about mekso operators, even though there is no specific cmavo for an operator question, nor is it grammatical to utter an operator in isolation. Consider [Example 18.131](/chapter18/#example-18131 "Example 18.131."), to which [Example 18.132](/chapter18/#example-18132 "Example 18.132.") is one correct answer:
+Used together, _[nu'a](/glossary/?mode=exact&word=nu%27a)_ and _[na'u](/glossary/?mode=exact&word=na%27u)_ make it possible to ask questions about mekso operators, even though there is no specific cmavo for an operator question, nor is it grammatical to utter an operator in isolation. Consider [Example 18.131](/chapter18/#example-18131 'Example 18.131.'), to which [Example 18.132](/chapter18/#example-18132 'Example 18.132.') is one correct answer:
 
 ##### Example 18.131.
 
@@ -2228,7 +2224,7 @@ $2 \operatorname{?} 2 = 4$
 
 plus
 
-In [Example 18.131](/chapter18/#example-18131 "Example 18.131."), *na'u mo* is an operator question, because *[mo](/glossary/?mode=exact&word=mo)* is the selbri question cmavo and *[na'u](/glossary/?mode=exact&word=na%27u)* makes the selbri into an operator. [Example 18.132](/chapter18/#example-18132 "Example 18.132.") makes the true answer *[su'i](/glossary/?mode=exact&word=su%27i)* into a selbri (which is a legal utterance) with the inverse cmavo *[nu'a](/glossary/?mode=exact&word=nu%27a)*. Mechanically speaking, inserting [Example 18.132](/chapter18/#example-18132 "Example 18.132.") into [Example 18.131](/chapter18/#example-18131 "Example 18.131.") produces:
+In [Example 18.131](/chapter18/#example-18131 'Example 18.131.'), _na'u mo_ is an operator question, because _[mo](/glossary/?mode=exact&word=mo)_ is the selbri question cmavo and _[na'u](/glossary/?mode=exact&word=na%27u)_ makes the selbri into an operator. [Example 18.132](/chapter18/#example-18132 'Example 18.132.') makes the true answer _[su'i](/glossary/?mode=exact&word=su%27i)_ into a selbri (which is a legal utterance) with the inverse cmavo _[nu'a](/glossary/?mode=exact&word=nu%27a)_. Mechanically speaking, inserting [Example 18.132](/chapter18/#example-18132 'Example 18.132.') into [Example 18.131](/chapter18/#example-18131 'Example 18.131.') produces:
 
 ##### Example 18.133.
 
@@ -2241,7 +2237,7 @@ In [Example 18.131](/chapter18/#example-18131 "Example 18.131."), *na'u mo* is a
 
 :::
 
-where the *na'u nu'a* cancels out, leaving a truthful bridi
+where the _na'u nu'a_ cancels out, leaving a truthful bridi
 
 Numerical free modifiers, corresponding to English “firstly”, “secondly”, and so on, can be created by suffixing a member of selma'o MAI to a digit string or a lerfu string. (Digit strings are compound cmavo beginning with a cmavo of selma'o PA, and containing only cmavo of PA or BY; lerfu strings begin with a cmavo of selma'o BY, and likewise contain only PA or BY cmavo.) Here are some examples:
 
@@ -2302,25 +2298,25 @@ Numerical free modifiers, corresponding to English “firstly”, “secondly”
 
 :::
 
-The difference between *[mai](/glossary/?mode=exact&word=mai)* and *[mo'o](/glossary/?mode=exact&word=mo%27o)* is that *[mo'o](/glossary/?mode=exact&word=mo%27o)* enumerates larger subdivisions of a text. Each *[mo'o](/glossary/?mode=exact&word=mo%27o)* subdivision can then be divided into pieces and internally numbered with *[mai](/glossary/?mode=exact&word=mai)*. If this chapter were translated into Lojban, each section would be numbered with *[mo'o](/glossary/?mode=exact&word=mo%27o)*. (See [Section 19.7](/chapter19/#197-utterance-ordinals-mai "19.7. Utterance ordinals: MAI") for more on these words.)
+The difference between _[mai](/glossary/?mode=exact&word=mai)_ and _[mo'o](/glossary/?mode=exact&word=mo%27o)_ is that _[mo'o](/glossary/?mode=exact&word=mo%27o)_ enumerates larger subdivisions of a text. Each _[mo'o](/glossary/?mode=exact&word=mo%27o)_ subdivision can then be divided into pieces and internally numbered with _[mai](/glossary/?mode=exact&word=mai)_. If this chapter were translated into Lojban, each section would be numbered with _[mo'o](/glossary/?mode=exact&word=mo%27o)_. (See [Section 19.7](/chapter19/#197-utterance-ordinals-mai '19.7. Utterance ordinals: MAI') for more on these words.)
 
-A numerical tense can be created by suffixing a digit string with *[roi](/glossary/?mode=exact&word=roi)*. This usage generates tenses corresponding to English “once”, “twice”, and so on. This topic belongs to a detailed discussion of Lojban tenses, and is explained further in [Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi "10.9. Interval properties: TAhE and roi").
+A numerical tense can be created by suffixing a digit string with _[roi](/glossary/?mode=exact&word=roi)_. This usage generates tenses corresponding to English “once”, “twice”, and so on. This topic belongs to a detailed discussion of Lojban tenses, and is explained further in [Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi '10.9. Interval properties: TAhE and roi').
 
-Note: the elidable terminator *[boi](/glossary/?mode=exact&word=boi)* is not used between a number and a member of MAI or ROI.
+Note: the elidable terminator _[boi](/glossary/?mode=exact&word=boi)_ is not used between a number and a member of MAI or ROI.
 
 ## 18.20. Explicit operator precedence
 
 As mentioned earlier, Lojban does provide a way for the precedences of operators to be explicitly declared, although current parsers do not understand these declarations.
 
-The declaration is made in the form of a metalinguistic comment using *[ti'o](/glossary/?mode=exact&word=ti%27o)*, a member of selma'o SEI. *[sei](/glossary/?mode=exact&word=sei)*, the other member of SEI, is used to insert metalinguistic comments on a bridi which give information about the discourse which the bridi comprises. The format of a *[ti'o](/glossary/?mode=exact&word=ti%27o)* declaration has not been formally established, but presumably would take the form of mentioning a mekso operator and then giving it either an absolute numerical precedence on some pre-established scale, or else specifying relative precedences between new operators and existing operators.
+The declaration is made in the form of a metalinguistic comment using _[ti'o](/glossary/?mode=exact&word=ti%27o)_, a member of selma'o SEI. _[sei](/glossary/?mode=exact&word=sei)_, the other member of SEI, is used to insert metalinguistic comments on a bridi which give information about the discourse which the bridi comprises. The format of a _[ti'o](/glossary/?mode=exact&word=ti%27o)_ declaration has not been formally established, but presumably would take the form of mentioning a mekso operator and then giving it either an absolute numerical precedence on some pre-established scale, or else specifying relative precedences between new operators and existing operators.
 
-In future, we hope to create an improved machine parser that can understand declarations of the precedences of simple operators belonging to selma'o VUhU. Originally, all operators would have the same precedence. Declarations would have the effect of raising the specified cmavo of VUhU to higher precedence levels. Complex operators formed with *[na'u](/glossary/?mode=exact&word=na%27u)*, *[ni'e](/glossary/?mode=exact&word=ni%27e)*, or *[ma'o](/glossary/?mode=exact&word=ma%27o)* would remain at the standard low precedence; declarations with respect to them are for future implementation efforts. It is probable that such a parser would have a set of “commonly assumed precedences” built into it (selectable by a special *[ti'o](/glossary/?mode=exact&word=ti%27o)* declaration) that would match mathematical intuition: times higher than plus, and so on.
+In future, we hope to create an improved machine parser that can understand declarations of the precedences of simple operators belonging to selma'o VUhU. Originally, all operators would have the same precedence. Declarations would have the effect of raising the specified cmavo of VUhU to higher precedence levels. Complex operators formed with _[na'u](/glossary/?mode=exact&word=na%27u)_, _[ni'e](/glossary/?mode=exact&word=ni%27e)_, or _[ma'o](/glossary/?mode=exact&word=ma%27o)_ would remain at the standard low precedence; declarations with respect to them are for future implementation efforts. It is probable that such a parser would have a set of “commonly assumed precedences” built into it (selectable by a special _[ti'o](/glossary/?mode=exact&word=ti%27o)_ declaration) that would match mathematical intuition: times higher than plus, and so on.
 
 ## 18.21. Miscellany
 
 A few other points:
 
-*[se](/glossary/?mode=exact&word=se)* can be used to convert an operator as if it were a selbri, so that its arguments are exchanged. For example:
+_[se](/glossary/?mode=exact&word=se)_ can be used to convert an operator as if it were a selbri, so that its arguments are exchanged. For example:
 
 ##### Example 18.139.
 
@@ -2363,7 +2359,7 @@ Members of selma'o NAhE are also legal on an operator to produce a scalar negati
 
 The sense in which “plus” is the opposite of “minus” is not a mathematical but rather a linguistic one; negated operators are defined only loosely.
 
-*[la'e](/glossary/?mode=exact&word=la%27e)* and *[lu'e](/glossary/?mode=exact&word=lu%27e)* can be used on operands with the usual semantics to get the referent of or a symbol for an operand. Likewise, a member of selma'o NAhE followed by *[bo](/glossary/?mode=exact&word=bo)* serves to scalar-negate an operand, implying that some other operand would make the bridi true:
+_[la'e](/glossary/?mode=exact&word=la%27e)_ and _[lu'e](/glossary/?mode=exact&word=lu%27e)_ can be used on operands with the usual semantics to get the referent of or a symbol for an operand. Likewise, a member of selma'o NAhE followed by _[bo](/glossary/?mode=exact&word=bo)_ serves to scalar-negate an operand, implying that some other operand would make the bridi true:
 
 ##### Example 18.142.
 
@@ -2393,7 +2389,7 @@ The digits 0-9 have rafsi, and therefore can be used in making lujvo. Additional
 
 The Seven Against Thebes were men.
 
-Of course, there is no guarantee that the name *zel.* is connected with the number rafsi: an alternative which cannot be misconstrued is:
+Of course, there is no guarantee that the name _zel._ is connected with the number rafsi: an alternative which cannot be misconstrued is:
 
 ##### Example 18.144.
 
@@ -2406,15 +2402,15 @@ Of course, there is no guarantee that the name *zel.* is connected with the numb
 
 :::
 
-Certain other members of PA also have assigned rafsi: *[so'a](/glossary/?mode=exact&word=so%27a)*, *[so'e](/glossary/?mode=exact&word=so%27e)*, *[so'i](/glossary/?mode=exact&word=so%27i)*, *[so'o](/glossary/?mode=exact&word=so%27o)*, *[so'u](/glossary/?mode=exact&word=so%27u)*, *[da'a](/glossary/?mode=exact&word=da%27a)*, *[ro](/glossary/?mode=exact&word=ro)*, *[su'e](/glossary/?mode=exact&word=su%27e)*, *[su'o](/glossary/?mode=exact&word=su%27o)*, *[pi](/glossary/?mode=exact&word=pi)*, and *[ce'i](/glossary/?mode=exact&word=ce%27i)*. Furthermore, although the cmavo *[fi'u](/glossary/?mode=exact&word=fi%27u)* does not have a rafsi as such, it is closely related to the gismu [*frinu*](/glossary/?mode=exact&word=%2Afrinu%2A), meaning “fraction”; therefore, in a context of numeric rafsi, you can use any of the rafsi for *[frinu](/glossary/?mode=exact&word=frinu)* to indicate a fraction slash.
+Certain other members of PA also have assigned rafsi: _[so'a](/glossary/?mode=exact&word=so%27a)_, _[so'e](/glossary/?mode=exact&word=so%27e)_, _[so'i](/glossary/?mode=exact&word=so%27i)_, _[so'o](/glossary/?mode=exact&word=so%27o)_, _[so'u](/glossary/?mode=exact&word=so%27u)_, _[da'a](/glossary/?mode=exact&word=da%27a)_, _[ro](/glossary/?mode=exact&word=ro)_, _[su'e](/glossary/?mode=exact&word=su%27e)_, _[su'o](/glossary/?mode=exact&word=su%27o)_, _[pi](/glossary/?mode=exact&word=pi)_, and _[ce'i](/glossary/?mode=exact&word=ce%27i)_. Furthermore, although the cmavo _[fi'u](/glossary/?mode=exact&word=fi%27u)_ does not have a rafsi as such, it is closely related to the gismu [_frinu_](/glossary/?mode=exact&word=%2Afrinu%2A), meaning “fraction”; therefore, in a context of numeric rafsi, you can use any of the rafsi for _[frinu](/glossary/?mode=exact&word=frinu)_ to indicate a fraction slash.
 
-A similar convention is used for the cmavo *[cu'o](/glossary/?mode=exact&word=cu%27o)* of selma'o MOI, which is closely related to *[cunso](/glossary/?mode=exact&word=cunso)* (probability); use a rafsi for *[cunso](/glossary/?mode=exact&word=cunso)* in order to create lujvo based on *[cu'o](/glossary/?mode=exact&word=cu%27o)*. The cmavo *[mei](/glossary/?mode=exact&word=mei)* and *[moi](/glossary/?mode=exact&word=moi)* of MOI have their own rafsi, two each in fact: *mem* / *mei* and *mom* / *moi* respectively.
+A similar convention is used for the cmavo _[cu'o](/glossary/?mode=exact&word=cu%27o)_ of selma'o MOI, which is closely related to _[cunso](/glossary/?mode=exact&word=cunso)_ (probability); use a rafsi for _[cunso](/glossary/?mode=exact&word=cunso)_ in order to create lujvo based on _[cu'o](/glossary/?mode=exact&word=cu%27o)_. The cmavo _[mei](/glossary/?mode=exact&word=mei)_ and _[moi](/glossary/?mode=exact&word=moi)_ of MOI have their own rafsi, two each in fact: _mem_ / _mei_ and _mom_ / _moi_ respectively.
 
-The grammar of mekso as described so far imposes a rigid distinction between operators and operands. Some flavors of mathematics (lambda calculus, algebra of functions) blur this distinction, and Lojban must have a method of doing the same. An operator can be changed into an operand with *ni'enu'a*, which transforms the operator into a matching selbri and then the selbri into an operand.
+The grammar of mekso as described so far imposes a rigid distinction between operators and operands. Some flavors of mathematics (lambda calculus, algebra of functions) blur this distinction, and Lojban must have a method of doing the same. An operator can be changed into an operand with _ni'enu'a_, which transforms the operator into a matching selbri and then the selbri into an operand.
 
-To change an operand into an operator, we use the cmavo *[ma'o](/glossary/?mode=exact&word=ma%27o)*, already introduced as a means of changing a lerfu string such as *[fy.](/glossary/?mode=exact&word=fy)* into an operator. In fact, *[ma'o](/glossary/?mode=exact&word=ma%27o)* can be followed by any mekso operand, using the elidable terminator *[te'u](/glossary/?mode=exact&word=te%27u)* if necessary.
+To change an operand into an operator, we use the cmavo _[ma'o](/glossary/?mode=exact&word=ma%27o)_, already introduced as a means of changing a lerfu string such as _[fy.](/glossary/?mode=exact&word=fy)_ into an operator. In fact, _[ma'o](/glossary/?mode=exact&word=ma%27o)_ can be followed by any mekso operand, using the elidable terminator _[te'u](/glossary/?mode=exact&word=te%27u)_ if necessary.
 
-There is a potential semantic ambiguity in *ma'o fy. \[te'u\]* if *[fy.](/glossary/?mode=exact&word=fy)* is already in use as a variable: it comes to mean “the function whose value is always $f$”. However, mathematicians do not normally use the same lerfu words or strings as both functions and variables, so this case should not arise in practice.
+There is a potential semantic ambiguity in _ma'o fy. \[te'u\]_ if _[fy.](/glossary/?mode=exact&word=fy)_ is already in use as a variable: it comes to mean “the function whose value is always $f$”. However, mathematicians do not normally use the same lerfu words or strings as both functions and variables, so this case should not arise in practice.
 
 ## 18.22. Four score and seven: a mekso problem
 
@@ -2433,7 +2429,7 @@ Abraham Lincoln's Gettysburg Address begins with the words “Four score and sev
 
 $87$
 
-[Example 18.145](/chapter18/#example-18145 "Example 18.145.") is mathematically correct, but sacrifices the spirit of the English words, which are intended to be complex and formal.
+[Example 18.145](/chapter18/#example-18145 'Example 18.145.') is mathematically correct, but sacrifices the spirit of the English words, which are intended to be complex and formal.
 
 ##### Example 18.146.
 
@@ -2448,7 +2444,7 @@ $87$
 
 $4\times 20+7$
 
-[Example 18.146](/chapter18/#example-18146 "Example 18.146.") is also mathematically correct, but still misses something. “Score” is not a word for 20 in the same way that “ten” is a word for 10: it contains the implication of 20 objects. The original may be taken as short for “Four score years and seven years ago”. Thinking of a score as a twentysome rather than as 20 leads to:
+[Example 18.146](/chapter18/#example-18146 'Example 18.146.') is also mathematically correct, but still misses something. “Score” is not a word for 20 in the same way that “ten” is a word for 10: it contains the implication of 20 objects. The original may be taken as short for “Four score years and seven years ago”. Thinking of a score as a twentysome rather than as 20 leads to:
 
 ##### Example 18.147.
 
@@ -2461,7 +2457,7 @@ $4\times 20+7$
 
 :::
 
-In [Example 18.147](/chapter18/#example-18147 "Example 18.147."), *voboi renomei* is a sumti signifying four things each of which are groups of twenty; the *[mo'e](/glossary/?mode=exact&word=mo%27e)* and *[te'u](/glossary/?mode=exact&word=te%27u)* then make this sumti into a number in order to allow it to be the operand of *[su'i](/glossary/?mode=exact&word=su%27i)*.
+In [Example 18.147](/chapter18/#example-18147 'Example 18.147.'), _voboi renomei_ is a sumti signifying four things each of which are groups of twenty; the _[mo'e](/glossary/?mode=exact&word=mo%27e)_ and _[te'u](/glossary/?mode=exact&word=te%27u)_ then make this sumti into a number in order to allow it to be the operand of _[su'i](/glossary/?mode=exact&word=su%27i)_.
 
 Another approach is to think of “score” as setting a representation base. There are remnants of base-20 arithmetic in some languages, notably French, in which 87 is “quatre-vingt-sept”, literally “four-twenties-seven”. (This fact makes the Gettysburg Address hard to translate into French!) If “score” is the representation base, then we have:
 
@@ -2478,7 +2474,7 @@ Another approach is to think of “score” as setting a representation base. Th
 
 $4720$
 
-Overall, [Example 18.147](/chapter18/#example-18147 "Example 18.147.") probably captures the flavor of the English best. [Example 18.145](/chapter18/#example-18145 "Example 18.145.") and [Example 18.146](/chapter18/#example-18146 "Example 18.146.") are too simple, and [Example 18.148](/chapter18/#example-18148 "Example 18.148.") is too tricky. Nevertheless, all four examples are good Lojban. Pedagogically, these examples illustrate the richness of lojbau mekso: anything that can be said at all, can probably be said in more than one way.
+Overall, [Example 18.147](/chapter18/#example-18147 'Example 18.147.') probably captures the flavor of the English best. [Example 18.145](/chapter18/#example-18145 'Example 18.145.') and [Example 18.146](/chapter18/#example-18146 'Example 18.146.') are too simple, and [Example 18.148](/chapter18/#example-18148 'Example 18.148.') is too tricky. Nevertheless, all four examples are good Lojban. Pedagogically, these examples illustrate the richness of lojbau mekso: anything that can be said at all, can probably be said in more than one way.
 
 ## 18.23. mekso selma'o summary
 
@@ -2487,24 +2483,24 @@ Except as noted, each selma'o has only one cmavo.
 |      |                                                                                                                                                                                              |
 | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | BOI  | elidable terminator for numerals and lerfu strings                                                                                                                                           |
-| BY   | lerfu for variables and functions (see [Section 17.11](/chapter17/#1711-mathematical-uses-of-lerfu-strings "17.11. Mathematical uses of lerfu strings"))                                     |
+| BY   | lerfu for variables and functions (see [Section 17.11](/chapter17/#1711-mathematical-uses-of-lerfu-strings '17.11. Mathematical uses of lerfu strings'))                                     |
 | FUhA | reverse-Polish flag                                                                                                                                                                          |
-| GOhA | includes *[du](/glossary/?mode=exact&word=du)* (mathematical equality) and other non-mekso cmavo                                                                                             |
+| GOhA | includes _[du](/glossary/?mode=exact&word=du)_ (mathematical equality) and other non-mekso cmavo                                                                                             |
 | JOhI | array flag                                                                                                                                                                                   |
 | KUhE | elidable terminator for forethought mekso                                                                                                                                                    |
-| LI   | mekso articles (*[me'o](/glossary/?mode=exact&word=me%27o)*)                                                                                                                                 |
+| LI   | mekso articles (_[me'o](/glossary/?mode=exact&word=me%27o)_)                                                                                                                                 |
 | MAhO | make operand into operator                                                                                                                                                                   |
-| MOI  | creates mekso selbri (*[cu'o](/glossary/?mode=exact&word=cu%27o)*, see [Section 18.11](/chapter18/#1811-special-mekso-selbri "18.11. Special mekso selbri"))                                 |
+| MOI  | creates mekso selbri (_[cu'o](/glossary/?mode=exact&word=cu%27o)_, see [Section 18.11](/chapter18/#1811-special-mekso-selbri '18.11. Special mekso selbri'))                                 |
 | MOhE | make sumti into operand                                                                                                                                                                      |
 | NAhU | make selbri into operator                                                                                                                                                                    |
 | NIhE | make selbri into operand                                                                                                                                                                     |
 | NUhA | make operator into selbri                                                                                                                                                                    |
-| PA   | numbers (see [Section 18.25](/chapter18/#1825-complete-table-of-pa-cmavo-digits-punctuation-and-other-numbers "18.25. Complete table of PA cmavo: digits, punctuation, and other numbers.")) |
+| PA   | numbers (see [Section 18.25](/chapter18/#1825-complete-table-of-pa-cmavo-digits-punctuation-and-other-numbers '18.25. Complete table of PA cmavo: digits, punctuation, and other numbers.')) |
 | PEhO | optional forethought mekso marker                                                                                                                                                            |
 | TEhU | elidable terminator for NAhU, NIhE, MOhE, MAhO, and JOhI                                                                                                                                     |
 | VEI  | left parenthesis                                                                                                                                                                             |
 | VEhO | right parenthesis                                                                                                                                                                            |
-| VUhU | operators (see [Section 18.24](/chapter18/#1824-complete-table-of-vuhu-cmavo-with-operand-structures "18.24. Complete table of VUhU cmavo, with operand structures"))                        |
+| VUhU | operators (see [Section 18.24](/chapter18/#1824-complete-table-of-vuhu-cmavo-with-operand-structures '18.24. Complete table of VUhU cmavo, with operand structures'))                        |
 | XI   | subscript flag                                                                                                                                                                               |
 
 ## 18.24. Complete table of VUhU cmavo, with operand structures
@@ -2579,7 +2575,7 @@ The operand structures specify what various operands (labeled a, b, c, ...) mean
 | ---- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
 | pi   | piz                                                                                                                         | decimal point           |
 | ce'i | cez                                                                                                                         | percentage              |
-| fi'u | fi'u (from frinu; see [Section 18.20](/chapter18/#1820-explicit-operator-precedence "18.20. Explicit operator precedence")) | fraction (not division) |
+| fi'u | fi'u (from frinu; see [Section 18.20](/chapter18/#1820-explicit-operator-precedence '18.20. Explicit operator precedence')) | fraction (not division) |
 | pi'e | mixed-base point                                                                                                            |                         |
 | ma'u | plus sign (not addition)                                                                                                    |                         |
 | ni'u | minus sign (not subtraction)                                                                                                |                         |
@@ -2637,7 +2633,7 @@ x1 is an (n)th portion of mass x2 \[by standard x3\]
 
 |      |                                                                                                                                                                            |
 | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| cu'o | cu'o (borrowed from *[cunso](/glossary/?mode=exact&word=cunso)*; see [Section 18.20](/chapter18/#1820-explicit-operator-precedence "18.20. Explicit operator precedence")) |
+| cu'o | cu'o (borrowed from _[cunso](/glossary/?mode=exact&word=cunso)_; see [Section 18.20](/chapter18/#1820-explicit-operator-precedence '18.20. Explicit operator precedence')) |
 
 event x1 has probability (n) of occurring under conditions x2 \[by standard x3\]
 
@@ -2646,4 +2642,3 @@ event x1 has probability (n) of occurring under conditions x2 \[by standard x3\]
 | va'e |     |
 
 x1 is at scale position (n) on the scale x2 \[by standard x3\]
-

@@ -18,15 +18,15 @@ If you understand anything about Lojban, you know what a sumti is by now, right?
 
 :::
 
-In [Example 6.1](/chapter06/#example-61 "Example 6.1."), *[mi](/glossary/?mode=exact&word=mi)* and *le zarci* are the sumti. It is easy to see that these two sumti are not of the same kind: *[mi](/glossary/?mode=exact&word=mi)* is a pro-sumti (the Lojban analogue of a pronoun) referring to the speaker, whereas *le zarci* is a description which refers to something described as being a market.
+In [Example 6.1](/chapter06/#example-61 'Example 6.1.'), _[mi](/glossary/?mode=exact&word=mi)_ and _le zarci_ are the sumti. It is easy to see that these two sumti are not of the same kind: _[mi](/glossary/?mode=exact&word=mi)_ is a pro-sumti (the Lojban analogue of a pronoun) referring to the speaker, whereas _le zarci_ is a description which refers to something described as being a market.
 
 There are five kinds of simple sumti provided by Lojban:
 
-1. descriptions like *le zarci*, which usually begin with a descriptor (called a *[gadri](/glossary/?mode=exact&word=gadri)* in Lojban) such as *[le](/glossary/?mode=exact&word=le)*;
-2. pro-sumti, such as *[mi](/glossary/?mode=exact&word=mi)*;
-3. names, such as *la lojban.*, which usually begin with *[la](/glossary/?mode=exact&word=la)*;
-4. quotations, which begin with *[lu](/glossary/?mode=exact&word=lu)*, *[le'u](/glossary/?mode=exact&word=le%27u)*, *[zo](/glossary/?mode=exact&word=zo)*, or *[zoi](/glossary/?mode=exact&word=zoi)*;
-5. pure numbers, which usually begin with *[li](/glossary/?mode=exact&word=li)*.
+1. descriptions like _le zarci_, which usually begin with a descriptor (called a _[gadri](/glossary/?mode=exact&word=gadri)_ in Lojban) such as _[le](/glossary/?mode=exact&word=le)_;
+2. pro-sumti, such as _[mi](/glossary/?mode=exact&word=mi)_;
+3. names, such as _la lojban._, which usually begin with _[la](/glossary/?mode=exact&word=la)_;
+4. quotations, which begin with _[lu](/glossary/?mode=exact&word=lu)_, _[le'u](/glossary/?mode=exact&word=le%27u)_, _[zo](/glossary/?mode=exact&word=zo)_, or _[zoi](/glossary/?mode=exact&word=zoi)_;
+5. pure numbers, which usually begin with _[li](/glossary/?mode=exact&word=li)_.
 
 Here are a few examples of each kind of sumti:
 
@@ -43,7 +43,7 @@ Here are a few examples of each kind of sumti:
 
 Please support Lojban!
 
-[Example 6.2](/chapter06/#example-62 "Example 6.2.") exhibits *[ko](/glossary/?mode=exact&word=ko)*, a pro-sumti; and *la lojban.*, a name.
+[Example 6.2](/chapter06/#example-62 'Example 6.2.') exhibits _[ko](/glossary/?mode=exact&word=ko)_, a pro-sumti; and _la lojban._, a name.
 
 ##### Example 6.3.
 
@@ -58,7 +58,7 @@ Please support Lojban!
 
 I express “Please!” to the reader.
 
-[Example 6.3](/chapter06/#example-63 "Example 6.3.") exhibits *[mi](/glossary/?mode=exact&word=mi)*, a pro-sumti; *lu e'osai li'u*, a quotation; and *le tcidu*, a description.
+[Example 6.3](/chapter06/#example-63 'Example 6.3.') exhibits _[mi](/glossary/?mode=exact&word=mi)_, a pro-sumti; _lu e'osai li'u_, a quotation; and _le tcidu_, a description.
 
 ##### Example 6.4.
 
@@ -73,9 +73,9 @@ I express “Please!” to the reader.
 
 This is three meters long.
 
-[Example 6.4](/chapter06/#example-64 "Example 6.4.") exhibits *[ti](/glossary/?mode=exact&word=ti)*, a pro-sumti; and *li ci*, a number.
+[Example 6.4](/chapter06/#example-64 'Example 6.4.') exhibits _[ti](/glossary/?mode=exact&word=ti)_, a pro-sumti; and _li ci_, a number.
 
-Most of this chapter is about descriptions, as they have the most complicated syntax and usage. Some attention is also given to names, which are closely interwoven with descriptions. Pro-sumti, numbers, and quotations are described in more detail in [Chapter 7](/chapter07/ "Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi"), [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban"), and [Chapter 19](/chapter19/ "Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts") respectively, so this chapter only gives summaries of their forms and uses. See [Section 6.13](/chapter06/#613-pro-sumti-summary "6.13. Pro-sumti summary") through [Section 6.15](/chapter06/#615-number-summary "6.15. Number summary") for these summaries.
+Most of this chapter is about descriptions, as they have the most complicated syntax and usage. Some attention is also given to names, which are closely interwoven with descriptions. Pro-sumti, numbers, and quotations are described in more detail in [Chapter 7](/chapter07/ 'Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi'), [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban'), and [Chapter 19](/chapter19/ 'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts') respectively, so this chapter only gives summaries of their forms and uses. See [Section 6.13](/chapter06/#613-pro-sumti-summary '6.13. Pro-sumti summary') through [Section 6.15](/chapter06/#615-number-summary '6.15. Number summary') for these summaries.
 
 ## 6.2. The three basic description types
 
@@ -88,7 +88,7 @@ The following cmavo are discussed in this section:
 | la  | LA  | the one(s) named                     |
 | ku  | KU  | elidable terminator for LE, LA       |
 
-The syntax of descriptions is fairly complex, and not all of it can be explained within the confines of this chapter: relative clauses, in particular, are discussed in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated"). However, most descriptions have just two components: a descriptor belonging to selma'o LE or LA, and a selbri. (The difference between selma'o LE and selma'o LA is not important until [Section 6.12](/chapter06/#612-lojban-names "6.12. Lojban names").) Furthermore, the selbri is often just a single brivla. Here is an elementary example:
+The syntax of descriptions is fairly complex, and not all of it can be explained within the confines of this chapter: relative clauses, in particular, are discussed in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated'). However, most descriptions have just two components: a descriptor belonging to selma'o LE or LA, and a selbri. (The difference between selma'o LE and selma'o LA is not important until [Section 6.12](/chapter06/#612-lojban-names '6.12. Lojban names').) Furthermore, the selbri is often just a single brivla. Here is an elementary example:
 
 ##### Example 6.5.
 
@@ -103,11 +103,11 @@ The syntax of descriptions is fairly complex, and not all of it can be explained
 
 the market
 
-The long gloss for *[le](/glossary/?mode=exact&word=le)* is of course far too long to use most of the time, and in fact *[le](/glossary/?mode=exact&word=le)* is quite close in meaning to English “the”. It has particular implications, however, which “the” does not have.
+The long gloss for _[le](/glossary/?mode=exact&word=le)_ is of course far too long to use most of the time, and in fact _[le](/glossary/?mode=exact&word=le)_ is quite close in meaning to English “the”. It has particular implications, however, which “the” does not have.
 
-The general purpose of all descriptors is to create a sumti which might occur in the x1 place of the selbri belonging to the description. Thus *le zarci* conveys something which might be found in the x1 place of *[zarci](/glossary/?mode=exact&word=zarci)*, namely a market.
+The general purpose of all descriptors is to create a sumti which might occur in the x1 place of the selbri belonging to the description. Thus _le zarci_ conveys something which might be found in the x1 place of _[zarci](/glossary/?mode=exact&word=zarci)_, namely a market.
 
-The specific purpose of *[le](/glossary/?mode=exact&word=le)* is twofold. First, it indicates that the speaker has one or more specific markets in mind (whether or not the listener knows which ones they are). Second, it also indicates that the speaker is merely describing the things he or she has in mind as markets, without being committed to the truth of that description.
+The specific purpose of _[le](/glossary/?mode=exact&word=le)_ is twofold. First, it indicates that the speaker has one or more specific markets in mind (whether or not the listener knows which ones they are). Second, it also indicates that the speaker is merely describing the things he or she has in mind as markets, without being committed to the truth of that description.
 
 ##### Example 6.6.
 
@@ -123,7 +123,7 @@ The specific purpose of *[le](/glossary/?mode=exact&word=le)* is twofold. First,
 The market is big.  
 The markets are big.
 
-Note that English-speakers must state whether a reference to markets is to just one (“the market”) or to more than one (“the markets”). Lojban requires no such forced choice, so both colloquial translations of [Example 6.6](/chapter06/#example-66 "Example 6.6.") are valid. Only the context can specify which is meant. (This rule does not mean that Lojban has no way of specifying the number of markets in such a case: that mechanism is explained in [Section 6.7](/chapter06/#67-quantified-descriptions "6.7. Quantified descriptions").)
+Note that English-speakers must state whether a reference to markets is to just one (“the market”) or to more than one (“the markets”). Lojban requires no such forced choice, so both colloquial translations of [Example 6.6](/chapter06/#example-66 'Example 6.6.') are valid. Only the context can specify which is meant. (This rule does not mean that Lojban has no way of specifying the number of markets in such a case: that mechanism is explained in [Section 6.7](/chapter06/#67-quantified-descriptions '6.7. Quantified descriptions').)
 
 Now consider the following strange-looking example:
 
@@ -141,11 +141,11 @@ Now consider the following strange-looking example:
 The man is a woman.  
 The men are women.
 
-[Example 6.7](/chapter06/#example-67 "Example 6.7.") is not self-contradictory in Lojban, because *le nanmu* merely means something or other which, for my present purposes, I choose to describe as a man, whether or not it really is a man. A plausible instance would be: someone we had assumed to be a man at a distance turned out to be actually a woman on closer observation. [Example 6.7](/chapter06/#example-67 "Example 6.7.") is what I would say to point out my observation to you.
+[Example 6.7](/chapter06/#example-67 'Example 6.7.') is not self-contradictory in Lojban, because _le nanmu_ merely means something or other which, for my present purposes, I choose to describe as a man, whether or not it really is a man. A plausible instance would be: someone we had assumed to be a man at a distance turned out to be actually a woman on closer observation. [Example 6.7](/chapter06/#example-67 'Example 6.7.') is what I would say to point out my observation to you.
 
-In all descriptions with *[le](/glossary/?mode=exact&word=le)*, the listener is presumed to either know what I have in mind or else not to be concerned at present (perhaps I will give more identifying details later). In particular, I might be pointing at the supposed man or men: [Example 6.7](/chapter06/#example-67 "Example 6.7.") would then be perfectly intelligible, since *le nanmu* merely clarifies that I am pointing at the supposed man, not at a landscape, or a nose, which happens to lie in the same direction.
+In all descriptions with _[le](/glossary/?mode=exact&word=le)_, the listener is presumed to either know what I have in mind or else not to be concerned at present (perhaps I will give more identifying details later). In particular, I might be pointing at the supposed man or men: [Example 6.7](/chapter06/#example-67 'Example 6.7.') would then be perfectly intelligible, since _le nanmu_ merely clarifies that I am pointing at the supposed man, not at a landscape, or a nose, which happens to lie in the same direction.
 
-The second descriptor dealt with in this section is *[lo](/glossary/?mode=exact&word=lo)*. Unlike *[le](/glossary/?mode=exact&word=le)*, *[lo](/glossary/?mode=exact&word=lo)* is nonspecific:
+The second descriptor dealt with in this section is _[lo](/glossary/?mode=exact&word=lo)_. Unlike _[le](/glossary/?mode=exact&word=le)_, _[lo](/glossary/?mode=exact&word=lo)_ is nonspecific:
 
 ##### Example 6.8.
 
@@ -161,7 +161,7 @@ The second descriptor dealt with in this section is *[lo](/glossary/?mode=exact&
 a market  
 some markets
 
-Again, there are two colloquial English translations. The effect of using *[lo](/glossary/?mode=exact&word=lo)* in [Example 6.8](/chapter06/#example-68 "Example 6.8.") is to refer generally to one or more markets, without being specific about which. Unlike *le zarci*, *lo zarci* must refer to something which actually is a market (that is, which can appear in the x1 place of a truthful bridi whose selbri is *[zarci](/glossary/?mode=exact&word=zarci)*). Thus
+Again, there are two colloquial English translations. The effect of using _[lo](/glossary/?mode=exact&word=lo)_ in [Example 6.8](/chapter06/#example-68 'Example 6.8.') is to refer generally to one or more markets, without being specific about which. Unlike _le zarci_, _lo zarci_ must refer to something which actually is a market (that is, which can appear in the x1 place of a truthful bridi whose selbri is _[zarci](/glossary/?mode=exact&word=zarci)_). Thus
 
 ##### Example 6.9.
 
@@ -177,9 +177,9 @@ Again, there are two colloquial English translations. The effect of using *[lo](
 Some man is a woman.  
 Some men are women.
 
-must be false in Lojban, given that there are no objects in the real world which are both men and women. Pointing at some specific men or women would not make [Example 6.9](/chapter06/#example-69 "Example 6.9.") true, because those specific individuals are no more both-men-and-women than any others. In general, *[lo](/glossary/?mode=exact&word=lo)* refers to whatever individuals meet its description.
+must be false in Lojban, given that there are no objects in the real world which are both men and women. Pointing at some specific men or women would not make [Example 6.9](/chapter06/#example-69 'Example 6.9.') true, because those specific individuals are no more both-men-and-women than any others. In general, _[lo](/glossary/?mode=exact&word=lo)_ refers to whatever individuals meet its description.
 
-The last descriptor of this section is *[la](/glossary/?mode=exact&word=la)*, which indicates that the selbri which follows it has been dissociated from its normal meaning and is being used as a name. Like *[le](/glossary/?mode=exact&word=le)* descriptions, *[la](/glossary/?mode=exact&word=la)* descriptions are implicitly restricted to those I have in mind. (Do not confuse this use of *[la](/glossary/?mode=exact&word=la)* with its use before regular Lojbanized names, which is discussed in [Section 6.12](/chapter06/#612-lojban-names "6.12. Lojban names").) For example:
+The last descriptor of this section is _[la](/glossary/?mode=exact&word=la)_, which indicates that the selbri which follows it has been dissociated from its normal meaning and is being used as a name. Like _[le](/glossary/?mode=exact&word=le)_ descriptions, _[la](/glossary/?mode=exact&word=la)_ descriptions are implicitly restricted to those I have in mind. (Do not confuse this use of _[la](/glossary/?mode=exact&word=la)_ with its use before regular Lojbanized names, which is discussed in [Section 6.12](/chapter06/#612-lojban-names '6.12. Lojban names').) For example:
 
 ##### Example 6.10.
 
@@ -194,7 +194,7 @@ The last descriptor of this section is *[la](/glossary/?mode=exact&word=la)*, wh
 
 Bear wrote the story.
 
-In [Example 6.10](/chapter06/#example-610 "Example 6.10."), *la cribe* refers to someone whose naming predicate is *[cribe](/glossary/?mode=exact&word=cribe)*, i.e. “Bear”. In English, most names don't mean anything, or at least not anything obvious. The name “Frank” coincides with the English word “frank”, meaning “honest”, and so one way of translating “Frank ate some cheese” into Lojban would be:
+In [Example 6.10](/chapter06/#example-610 'Example 6.10.'), _la cribe_ refers to someone whose naming predicate is _[cribe](/glossary/?mode=exact&word=cribe)_, i.e. “Bear”. In English, most names don't mean anything, or at least not anything obvious. The name “Frank” coincides with the English word “frank”, meaning “honest”, and so one way of translating “Frank ate some cheese” into Lojban would be:
 
 ##### Example 6.11.
 
@@ -209,7 +209,7 @@ In [Example 6.10](/chapter06/#example-610 "Example 6.10."), *la cribe* refers to
 
 English-speakers typically would not do this, as we tend to be more attached to the sound of our names than their meaning, even if the meaning (etymological or current) is known. Speakers of other languages may feel differently. (In point of fact, “Frank” originally meant “the free one” rather than “the honest one”.)
 
-It is important to note the differences between [Example 6.10](/chapter06/#example-610 "Example 6.10.") and the following:
+It is important to note the differences between [Example 6.10](/chapter06/#example-610 'Example 6.10.') and the following:
 
 ##### Example 6.12.
 
@@ -236,15 +236,15 @@ The bear(s) wrote the story.
 :::
 
 A bear wrote the story.  
-Some bears wrote the story. 
+Some bears wrote the story.
 
-[Example 6.12](/chapter06/#example-612 "Example 6.12.") is about a specific bear or bearlike thing(s), or thing(s) which the speaker (perhaps whimsically or metaphorically) describes as a bear (or more than one); [Example 6.13](/chapter06/#example-613 "Example 6.13.") is about one or more of the really existing, objectively defined bears. In either case, though, each of them must have contributed to the writing of the story, if more than one bear (or “bear”) is meant.
+[Example 6.12](/chapter06/#example-612 'Example 6.12.') is about a specific bear or bearlike thing(s), or thing(s) which the speaker (perhaps whimsically or metaphorically) describes as a bear (or more than one); [Example 6.13](/chapter06/#example-613 'Example 6.13.') is about one or more of the really existing, objectively defined bears. In either case, though, each of them must have contributed to the writing of the story, if more than one bear (or “bear”) is meant.
 
-(The notion of a “really existing, objectively defined bear” raises certain difficulties. Is a panda bear a “real bear”? How about a teddy bear? In general, the answer is “yes”. Lojban gismu are defined as broadly as possible, allowing tanru and lujvo to narrow down the definition. There probably are no necessary and sufficient conditions for defining what is and what is not a bear that can be pinned down with complete precision: the real world is fuzzy. In borderline cases, *[le](/glossary/?mode=exact&word=le)* may communicate better than *[lo](/glossary/?mode=exact&word=lo)*.)
+(The notion of a “really existing, objectively defined bear” raises certain difficulties. Is a panda bear a “real bear”? How about a teddy bear? In general, the answer is “yes”. Lojban gismu are defined as broadly as possible, allowing tanru and lujvo to narrow down the definition. There probably are no necessary and sufficient conditions for defining what is and what is not a bear that can be pinned down with complete precision: the real world is fuzzy. In borderline cases, _[le](/glossary/?mode=exact&word=le)_ may communicate better than _[lo](/glossary/?mode=exact&word=lo)_.)
 
-So while [Example 6.10](/chapter06/#example-610 "Example 6.10.") could easily be true (there is a real writer named “Greg Bear”), and [Example 6.12](/chapter06/#example-612 "Example 6.12.") could be true if the speaker is sufficiently peculiar in what he or she describes as a bear, [Example 6.13](/chapter06/#example-613 "Example 6.13.") is certainly false.
+So while [Example 6.10](/chapter06/#example-610 'Example 6.10.') could easily be true (there is a real writer named “Greg Bear”), and [Example 6.12](/chapter06/#example-612 'Example 6.12.') could be true if the speaker is sufficiently peculiar in what he or she describes as a bear, [Example 6.13](/chapter06/#example-613 'Example 6.13.') is certainly false.
 
-Similarly, compare the following two examples, which are analogous to [Example 6.12](/chapter06/#example-612 "Example 6.12.") and [Example 6.13](/chapter06/#example-613 "Example 6.13.") respectively:
+Similarly, compare the following two examples, which are analogous to [Example 6.12](/chapter06/#example-612 'Example 6.12.') and [Example 6.13](/chapter06/#example-613 'Example 6.13.') respectively:
 
 ##### Example 6.14.
 
@@ -271,11 +271,11 @@ The human being(s) wrote the story.
 :::
 
 A human being wrote the story.  
-Some human beings wrote the story. 
+Some human beings wrote the story.
 
-[Example 6.14](/chapter06/#example-614 "Example 6.14.") says who the author of the story is: one or more particular human beings that the speaker has in mind. If the topic of conversation is the story, then [Example 6.14](/chapter06/#example-614 "Example 6.14.") identifies the author as someone who can be pointed out or who has been previously mentioned; whereas if the topic is a person, then *le remna* is in effect a shorthand reference to that person. [Example 6.15](/chapter06/#example-615 "Example 6.15.") merely says that the author is human.
+[Example 6.14](/chapter06/#example-614 'Example 6.14.') says who the author of the story is: one or more particular human beings that the speaker has in mind. If the topic of conversation is the story, then [Example 6.14](/chapter06/#example-614 'Example 6.14.') identifies the author as someone who can be pointed out or who has been previously mentioned; whereas if the topic is a person, then _le remna_ is in effect a shorthand reference to that person. [Example 6.15](/chapter06/#example-615 'Example 6.15.') merely says that the author is human.
 
-The elidable terminator for all descriptions is *[ku](/glossary/?mode=exact&word=ku)*. It can almost always be omitted with no danger of ambiguity. The main exceptions are in certain uses of relative clauses, which are discussed in [Section 8.6](/chapter08/#86-relative-clauses-and-descriptors "8.6. Relative clauses and descriptors"), and in the case of a description immediately preceding the selbri. In this latter case, using an explicit *[cu](/glossary/?mode=exact&word=cu)* before the selbri makes the *[ku](/glossary/?mode=exact&word=ku)* unnecessary. There are also a few other uses of *[ku](/glossary/?mode=exact&word=ku)*: in the compound negator *naku* (discussed in [Chapter 16](/chapter16/ "Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic")) and to terminate place-structure, tense, and modal tags that do not have associated sumti (discussed in [Chapter 9](/chapter09/ "Chapter 9. To Boston Via The Road Go I, With An Excursion Into The Land Of Modals") and [Chapter 10](/chapter10/ "Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System")).
+The elidable terminator for all descriptions is _[ku](/glossary/?mode=exact&word=ku)_. It can almost always be omitted with no danger of ambiguity. The main exceptions are in certain uses of relative clauses, which are discussed in [Section 8.6](/chapter08/#86-relative-clauses-and-descriptors '8.6. Relative clauses and descriptors'), and in the case of a description immediately preceding the selbri. In this latter case, using an explicit _[cu](/glossary/?mode=exact&word=cu)_ before the selbri makes the _[ku](/glossary/?mode=exact&word=ku)_ unnecessary. There are also a few other uses of _[ku](/glossary/?mode=exact&word=ku)_: in the compound negator _naku_ (discussed in [Chapter 16](/chapter16/ 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic')) and to terminate place-structure, tense, and modal tags that do not have associated sumti (discussed in [Chapter 9](/chapter09/ 'Chapter 9. To Boston Via The Road Go I, With An Excursion Into The Land Of Modals') and [Chapter 10](/chapter10/ 'Chapter 10. Imaginary Journeys: The Lojban Space/Time Tense System')).
 
 ## 6.3. Individuals and masses
 
@@ -287,7 +287,7 @@ The following cmavo are discussed in this section:
 | loi | LE  | part of the mass of those which really are |
 | lai | LA  | the mass of those named                    |
 
-All Lojban sumti are classified by whether they refer to one of three types of objects, known as “individuals”, “masses”, and “sets”. The term “individual” is misleading when used to refer to more than one object, but no less-confusing term has as yet been found. All the descriptions in [Section 6.1](/chapter06/#61-the-five-kinds-of-simple-sumti "6.1. The five kinds of simple sumti") and [Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types") refer to individuals, whether one or more than one. Consider the following example:
+All Lojban sumti are classified by whether they refer to one of three types of objects, known as “individuals”, “masses”, and “sets”. The term “individual” is misleading when used to refer to more than one object, but no less-confusing term has as yet been found. All the descriptions in [Section 6.1](/chapter06/#61-the-five-kinds-of-simple-sumti '6.1. The five kinds of simple sumti') and [Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types') refer to individuals, whether one or more than one. Consider the following example:
 
 ##### Example 6.16.
 
@@ -302,9 +302,9 @@ All Lojban sumti are classified by whether they refer to one of three types of o
 
 The person(s) carry the piano.
 
-(Of course the second *[le](/glossary/?mode=exact&word=le)* should really get the same translation as the first, but I am putting the focus of this discussion on the first *[le](/glossary/?mode=exact&word=le)*, the one preceding *[prenu](/glossary/?mode=exact&word=prenu)*. I will assume that there is only one piano under discussion.)
+(Of course the second _[le](/glossary/?mode=exact&word=le)_ should really get the same translation as the first, but I am putting the focus of this discussion on the first _[le](/glossary/?mode=exact&word=le)_, the one preceding _[prenu](/glossary/?mode=exact&word=prenu)_. I will assume that there is only one piano under discussion.)
 
-Suppose the context of [Example 6.16](/chapter06/#example-616 "Example 6.16.") is such that you can determine that I am talking about three persons. What am I claiming? I am claiming that each of the three persons carried the piano. This claim can be true if the persons carried the piano one at a time, or in turns, or in a variety of other ways. But in order for [Example 6.16](/chapter06/#example-616 "Example 6.16.") to be true, I must be willing to assert that person 1 carried the piano, and that person 2 carried the piano, and that person 3 carried the piano.
+Suppose the context of [Example 6.16](/chapter06/#example-616 'Example 6.16.') is such that you can determine that I am talking about three persons. What am I claiming? I am claiming that each of the three persons carried the piano. This claim can be true if the persons carried the piano one at a time, or in turns, or in a variety of other ways. But in order for [Example 6.16](/chapter06/#example-616 'Example 6.16.') to be true, I must be willing to assert that person 1 carried the piano, and that person 2 carried the piano, and that person 3 carried the piano.
 
 But suppose I am not willing to claim that. For in fact pianos are heavy, and very few persons can carry a piano all by themselves. The most likely factual situation is that person 1 carried one end of the piano, and person 2 the other end, while person 3 either held up the middle or else supervised the whole operation without actually lifting anything. The correct way of expressing such a situation in Lojban is:
 
@@ -321,9 +321,9 @@ But suppose I am not willing to claim that. For in fact pianos are heavy, and ve
 
 The person(s) carry the piano.
 
-Here the same three persons are treated not as individuals, but as a so-called “mass entity”, or just “mass”. A mass has the properties of each individual which composes it, and may have other properties of its own as well. This can lead to apparent contradictions. Thus suppose in the piano-moving example above that person 1 has fair skin, whereas person 2 has dark skin. Then it is correct to say that the person-mass has both fair skin and dark skin. Using the mass descriptor *[lei](/glossary/?mode=exact&word=lei)* signals that ordinary logical reasoning is not applicable: contradictions can be maintained, and all sorts of other peculiarities may exist. However, we can safely say that a mass inherits only the component properties that are relevant to it; it would be ludicrous to say that a mass of two persons is of molecular dimensions, simply because some of the parts (namely, the molecules) of the persons are that small.
+Here the same three persons are treated not as individuals, but as a so-called “mass entity”, or just “mass”. A mass has the properties of each individual which composes it, and may have other properties of its own as well. This can lead to apparent contradictions. Thus suppose in the piano-moving example above that person 1 has fair skin, whereas person 2 has dark skin. Then it is correct to say that the person-mass has both fair skin and dark skin. Using the mass descriptor _[lei](/glossary/?mode=exact&word=lei)_ signals that ordinary logical reasoning is not applicable: contradictions can be maintained, and all sorts of other peculiarities may exist. However, we can safely say that a mass inherits only the component properties that are relevant to it; it would be ludicrous to say that a mass of two persons is of molecular dimensions, simply because some of the parts (namely, the molecules) of the persons are that small.
 
-The descriptors *[loi](/glossary/?mode=exact&word=loi)* and *[lai](/glossary/?mode=exact&word=lai)* are analogous to *[lo](/glossary/?mode=exact&word=lo)* and *[lai](/glossary/?mode=exact&word=lai)*). A classic example of *[loi](/glossary/?mode=exact&word=loi)* use is:
+The descriptors _[loi](/glossary/?mode=exact&word=loi)_ and _[lai](/glossary/?mode=exact&word=lai)_ are analogous to _[lo](/glossary/?mode=exact&word=lo)_ and _[lai](/glossary/?mode=exact&word=lai)_). A classic example of _[loi](/glossary/?mode=exact&word=loi)_ use is:
 
 ##### Example 6.18.
 
@@ -339,7 +339,7 @@ The descriptors *[loi](/glossary/?mode=exact&word=loi)* and *[lai](/glossary/?mo
 The lion dwells in Africa.  
 Lions dwell in Africa.
 
-The difference between *[lei](/glossary/?mode=exact&word=lei)* and *[loi](/glossary/?mode=exact&word=loi)* is that *lei cinfo* refers to a mass of specific individuals which the speaker calls lions, whereas *loi cinfo* refers to some part of the mass of all those individuals which actually are lions. The restriction to “some part of the mass” allows statements like [Example 6.18](/chapter06/#example-618 "Example 6.18.") to be true even though some lions do not dwell in Africa – they live in various zoos around the world. On the other hand, [Example 6.18](/chapter06/#example-618 "Example 6.18.") doesn't actually say that most lions live in Africa: equally true is
+The difference between _[lei](/glossary/?mode=exact&word=lei)_ and _[loi](/glossary/?mode=exact&word=loi)_ is that _lei cinfo_ refers to a mass of specific individuals which the speaker calls lions, whereas _loi cinfo_ refers to some part of the mass of all those individuals which actually are lions. The restriction to “some part of the mass” allows statements like [Example 6.18](/chapter06/#example-618 'Example 6.18.') to be true even though some lions do not dwell in Africa – they live in various zoos around the world. On the other hand, [Example 6.18](/chapter06/#example-618 'Example 6.18.') doesn't actually say that most lions live in Africa: equally true is
 
 ##### Example 6.19.
 
@@ -354,7 +354,7 @@ The difference between *[lei](/glossary/?mode=exact&word=lei)* and *[loi](/gloss
 
 The English dwell in Africa.
 
-since there is at least one English person living there. [Section 6.4](/chapter06/#64-masses-and-sets "6.4. Masses and sets") explains another method of saying what is usually meant by “The lion lives in Africa” which does imply that living in Africa is normal, not exceptional, for lions.
+since there is at least one English person living there. [Section 6.4](/chapter06/#64-masses-and-sets '6.4. Masses and sets') explains another method of saying what is usually meant by “The lion lives in Africa” which does imply that living in Africa is normal, not exceptional, for lions.
 
 Note that the Lojban mass articles are sometimes translated by English plurals (the most usual case), sometimes by English singulars (when the singular is used to express typicalness or abstraction), and sometimes by singulars with no article:
 
@@ -371,9 +371,9 @@ Note that the Lojban mass articles are sometimes translated by English plurals (
 
 Butter is soft.
 
-Of course, some butter is hard (for example, if it is frozen butter), so the “part-of” implication of *[loi](/glossary/?mode=exact&word=loi)* becomes once again useful. The reason this mechanism works is that the English words like “butter”, which are seen as already describing masses, are translated in Lojban by non-mass forms. The place structure of *[matne](/glossary/?mode=exact&word=matne)* is “x1 is a quantity of butter from source x2”, so the single English word “butter” is translated as something like “a part of the mass formed from all the quantities of butter that exist”. (Note that the operation of forming a mass entity does not imply, in Lojban, that the components of the mass are necessarily close to one another or even related in any way other than conceptually. Masses are formed by the speaker's intention to form a mass, and can in principle contain anything.)
+Of course, some butter is hard (for example, if it is frozen butter), so the “part-of” implication of _[loi](/glossary/?mode=exact&word=loi)_ becomes once again useful. The reason this mechanism works is that the English words like “butter”, which are seen as already describing masses, are translated in Lojban by non-mass forms. The place structure of _[matne](/glossary/?mode=exact&word=matne)_ is “x1 is a quantity of butter from source x2”, so the single English word “butter” is translated as something like “a part of the mass formed from all the quantities of butter that exist”. (Note that the operation of forming a mass entity does not imply, in Lojban, that the components of the mass are necessarily close to one another or even related in any way other than conceptually. Masses are formed by the speaker's intention to form a mass, and can in principle contain anything.)
 
-The mass name descriptor *[lai](/glossary/?mode=exact&word=lai)* is used in circumstances where we wish to talk about a mass of things identified by a name which is common to all of them. It is not used to identify a mass by a single name peculiar to it. Thus the mass version of [Example 6.9](/chapter06/#example-69 "Example 6.9."),
+The mass name descriptor _[lai](/glossary/?mode=exact&word=lai)_ is used in circumstances where we wish to talk about a mass of things identified by a name which is common to all of them. It is not used to identify a mass by a single name peculiar to it. Thus the mass version of [Example 6.9](/chapter06/#example-69 'Example 6.9.'),
 
 ##### Example 6.21.
 
@@ -388,7 +388,7 @@ The mass name descriptor *[lai](/glossary/?mode=exact&word=lai)* is used in circ
 
 The Bears wrote this book.
 
-in a context where *la cribe* would be understood as plural, would mean that either Tom Bear or Fred Bear (to make up some names) might have written the book, or that Tom and Fred might have written it as collaborators. Using *[la](/glossary/?mode=exact&word=la)* instead of *[lai](/glossary/?mode=exact&word=lai)* in [Example 6.21](/chapter06/#example-621 "Example 6.21.") would give the implication that each of Tom and Fred, considered individually, had written it.
+in a context where _la cribe_ would be understood as plural, would mean that either Tom Bear or Fred Bear (to make up some names) might have written the book, or that Tom and Fred might have written it as collaborators. Using _[la](/glossary/?mode=exact&word=la)_ instead of _[lai](/glossary/?mode=exact&word=lai)_ in [Example 6.21](/chapter06/#example-621 'Example 6.21.') would give the implication that each of Tom and Fred, considered individually, had written it.
 
 ## 6.4. Masses and sets
 
@@ -402,7 +402,7 @@ The following cmavo are discussed in this section:
 
 Having said so much about masses, let us turn to sets. Sets are easier to understand than masses, but are more rarely used. Like a mass, a set is an abstract object formed from a number of individuals; however, the properties of a set are not derived from any of the properties of the individuals that compose it.
 
-Sets have properties like cardinality (how many elements in the set), membership (the relationship between a set and its elements), and set inclusion (the relationship between two sets, one of which – the superset – contains all the elements of the other – the subset). The set descriptors *[le'i](/glossary/?mode=exact&word=le%27i)*, *[lo'i](/glossary/?mode=exact&word=lo%27i)* and *[la'i](/glossary/?mode=exact&word=la%27i)* correspond exactly to the mass descriptors *[lei](/glossary/?mode=exact&word=lei)*, *[loi](/glossary/?mode=exact&word=loi)*, and *[lai](/glossary/?mode=exact&word=lai)* except that normally we talk of the whole of a set, not just part of it. Here are some examples contrasting *[lo](/glossary/?mode=exact&word=lo)*, *[loi](/glossary/?mode=exact&word=loi)*, and *[lo'i](/glossary/?mode=exact&word=lo%27i)*:
+Sets have properties like cardinality (how many elements in the set), membership (the relationship between a set and its elements), and set inclusion (the relationship between two sets, one of which – the superset – contains all the elements of the other – the subset). The set descriptors _[le'i](/glossary/?mode=exact&word=le%27i)_, _[lo'i](/glossary/?mode=exact&word=lo%27i)_ and _[la'i](/glossary/?mode=exact&word=la%27i)_ correspond exactly to the mass descriptors _[lei](/glossary/?mode=exact&word=lei)_, _[loi](/glossary/?mode=exact&word=loi)_, and _[lai](/glossary/?mode=exact&word=lai)_ except that normally we talk of the whole of a set, not just part of it. Here are some examples contrasting _[lo](/glossary/?mode=exact&word=lo)_, _[loi](/glossary/?mode=exact&word=loi)_, and _[lo'i](/glossary/?mode=exact&word=lo%27i)_:
 
 ##### Example 6.22.
 
@@ -445,11 +445,11 @@ There are a lot of rats.
 
 The mass of rats is small because at least one rat is small; the mass of rats is also large; the set of rats, though, is unquestionably large – it has billions of members. The mass of rats is also brown, since some of its components are; but it would be incorrect to call the set of rats brown – brown-ness is not the sort of property that sets possess.
 
-Lojban speakers should generally think twice before employing the set descriptors. However, certain predicates have places that require set sumti to fill them. For example, the place structure of *[fadni](/glossary/?mode=exact&word=fadni)* is:
+Lojban speakers should generally think twice before employing the set descriptors. However, certain predicates have places that require set sumti to fill them. For example, the place structure of _[fadni](/glossary/?mode=exact&word=fadni)_ is:
 
 > x1 is ordinary/common/typical/usual in property x2 among the members of set x3
 
-Why is it necessary for the x3 place of *[fadni](/glossary/?mode=exact&word=fadni)* to be a set? Because it makes no sense for an individual to be typical of another individual: an individual is typical of a group. In order to make sure that the bridi containing *[fadni](/glossary/?mode=exact&word=fadni)* is about an entire group, its x3 place must be filled with a set:
+Why is it necessary for the x3 place of _[fadni](/glossary/?mode=exact&word=fadni)_ to be a set? Because it makes no sense for an individual to be typical of another individual: an individual is typical of a group. In order to make sure that the bridi containing _[fadni](/glossary/?mode=exact&word=fadni)_ is about an entire group, its x3 place must be filled with a set:
 
 ##### Example 6.25.
 
@@ -464,7 +464,7 @@ Why is it necessary for the x3 place of *[fadni](/glossary/?mode=exact&word=fadn
 
 I am a typical Lojban user.
 
-Note that the x2 place has been omitted; I am not specifying in exactly which way I am typical – whether in language knowledge, or age, or interests, or something else. If *[lo'i](/glossary/?mode=exact&word=lo%27i)* were changed to *[lo](/glossary/?mode=exact&word=lo)* in [Example 6.25](/chapter06/#example-625 "Example 6.25."), the meaning would be something like “I am typical of some Lojban user”, which is nonsense.
+Note that the x2 place has been omitted; I am not specifying in exactly which way I am typical – whether in language knowledge, or age, or interests, or something else. If _[lo'i](/glossary/?mode=exact&word=lo%27i)_ were changed to _[lo](/glossary/?mode=exact&word=lo)_ in [Example 6.25](/chapter06/#example-625 'Example 6.25.'), the meaning would be something like “I am typical of some Lojban user”, which is nonsense.
 
 ## 6.5. Descriptors for typical objects
 
@@ -475,7 +475,7 @@ The following cmavo are discussed in this section:
 | lo'e | LE  | the typical       |
 | le'e | LE  | the stereotypical |
 
-As promised in [Section 6.3](/chapter06/#63-individuals-and-masses "6.3. Individuals and masses"), Lojban has a method for discriminating between “the lion” who lives in Africa and “the Englishman” who, generally speaking, doesn't live in Africa even though some Englishmen do. The descriptor *[lo'e](/glossary/?mode=exact&word=lo%27e)* means “the typical”, as in
+As promised in [Section 6.3](/chapter06/#63-individuals-and-masses '6.3. Individuals and masses'), Lojban has a method for discriminating between “the lion” who lives in Africa and “the Englishman” who, generally speaking, doesn't live in Africa even though some Englishmen do. The descriptor _[lo'e](/glossary/?mode=exact&word=lo%27e)_ means “the typical”, as in
 
 ##### Example 6.26.
 
@@ -505,7 +505,7 @@ What is this “typical lion”? Surely it is not any particular lion, because n
 
 The typical English person dwells not in Africa but in England.
 
-The relationship between *lo'e cinfo* and *lo'i cinfo* may be explained thus: the typical lion is an imaginary lion-abstraction which best exemplifies the set of lions. There is a similar relationship between *[le'e](/glossary/?mode=exact&word=le%27e)* and *[le'i](/glossary/?mode=exact&word=le%27i)*:
+The relationship between _lo'e cinfo_ and _lo'i cinfo_ may be explained thus: the typical lion is an imaginary lion-abstraction which best exemplifies the set of lions. There is a similar relationship between _[le'e](/glossary/?mode=exact&word=le%27e)_ and _[le'i](/glossary/?mode=exact&word=le%27i)_:
 
 ##### Example 6.28.
 
@@ -520,7 +520,7 @@ The relationship between *lo'e cinfo* and *lo'i cinfo* may be explained thus: th
 
 Lots of Greek-Americans own restaurants.
 
-Here we are concerned not with the actual set of Greek-Americans, but with the set of those the speaker has in mind, which is typified by one (real or imaginary) who owns a restaurant. The word “stereotypical” is often derogatory in English, but *[le'e](/glossary/?mode=exact&word=le%27e)* need not be derogatory in Lojban: it simply suggests that the example is typical in the speaker's imagination rather than in some objectively agreed-upon way. Of course, different speakers may disagree about what the features of “the typical lion” are (some would include having a short intestine, whereas others would know nothing of lions' intestines), so the distinction between *lo'e cinfo* and *le'e cinfo* may be very fine.
+Here we are concerned not with the actual set of Greek-Americans, but with the set of those the speaker has in mind, which is typified by one (real or imaginary) who owns a restaurant. The word “stereotypical” is often derogatory in English, but _[le'e](/glossary/?mode=exact&word=le%27e)_ need not be derogatory in Lojban: it simply suggests that the example is typical in the speaker's imagination rather than in some objectively agreed-upon way. Of course, different speakers may disagree about what the features of “the typical lion” are (some would include having a short intestine, whereas others would know nothing of lions' intestines), so the distinction between _lo'e cinfo_ and _le'e cinfo_ may be very fine.
 
 Furthermore,
 
@@ -537,7 +537,7 @@ Furthermore,
 
 is probably true to an American, but might be false (not the stereotype) to someone living in India or Russia.
 
-Note that there is no naming equivalent of *[lo'e](/glossary/?mode=exact&word=lo%27e)* and *[le'e](/glossary/?mode=exact&word=le%27e)*, because there is no need, as a rule, for a “typical George” or a “typical Smith”. People or things who share a common name do not, in general, have any other common attributes worth mentioning.
+Note that there is no naming equivalent of _[lo'e](/glossary/?mode=exact&word=lo%27e)_ and _[le'e](/glossary/?mode=exact&word=le%27e)_, because there is no need, as a rule, for a “typical George” or a “typical Smith”. People or things who share a common name do not, in general, have any other common attributes worth mentioning.
 
 ## 6.6. Quantified sumti
 
@@ -548,7 +548,7 @@ The following cmavo are discussed in this section:
 | ro   | PA  | all of/each of    |
 | su'o | PA  | at least (one of) |
 
-Quantifiers tell us how many: in the case of quantifiers with sumti, how many things we are talking about. In Lojban, quantifiers are expressed by numbers and mathematical expressions: a large topic discussed in some detail in [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban"). For the purposes of this chapter, a simplified treatment will suffice. Our examples will employ either the simple Lojban numbers *[pa](/glossary/?mode=exact&word=pa)*, *[re](/glossary/?mode=exact&word=re)*, *[ci](/glossary/?mode=exact&word=ci)*, *[vo](/glossary/?mode=exact&word=vo)*, and *[mu](/glossary/?mode=exact&word=mu)*, meaning “one”, “two”, “three”, “four”, “five” respectively, or else one of four special quantifiers, two of which are discussed in this section and listed above. These four quantifiers are important because every Lojban sumti has either one or two of them implicitly present in it – which one or two depends on the particular kind of sumti. There is more explanation of implicit quantifiers later in this section. (The other two quantifiers, *[piro](/glossary/?mode=exact&word=piro)* and *[pisu'o](/glossary/?mode=exact&word=pisu%27o)*, are explained in [Section 6.7](/chapter06/#67-quantified-descriptions "6.7. Quantified descriptions").)
+Quantifiers tell us how many: in the case of quantifiers with sumti, how many things we are talking about. In Lojban, quantifiers are expressed by numbers and mathematical expressions: a large topic discussed in some detail in [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban'). For the purposes of this chapter, a simplified treatment will suffice. Our examples will employ either the simple Lojban numbers _[pa](/glossary/?mode=exact&word=pa)_, _[re](/glossary/?mode=exact&word=re)_, _[ci](/glossary/?mode=exact&word=ci)_, _[vo](/glossary/?mode=exact&word=vo)_, and _[mu](/glossary/?mode=exact&word=mu)_, meaning “one”, “two”, “three”, “four”, “five” respectively, or else one of four special quantifiers, two of which are discussed in this section and listed above. These four quantifiers are important because every Lojban sumti has either one or two of them implicitly present in it – which one or two depends on the particular kind of sumti. There is more explanation of implicit quantifiers later in this section. (The other two quantifiers, _[piro](/glossary/?mode=exact&word=piro)_ and _[pisu'o](/glossary/?mode=exact&word=pisu%27o)_, are explained in [Section 6.7](/chapter06/#67-quantified-descriptions '6.7. Quantified descriptions').)
 
 Every Lojban sumti may optionally be preceded by an explicit quantifier. The purpose of this quantifier is to specify how many of the things referred to by the sumti are being talked about. Here are some simple examples contrasting sumti with and without explicit quantifiers:
 
@@ -574,7 +574,7 @@ Every Lojban sumti may optionally be preceded by an explicit quantifier. The pur
 
 :::
 
-The difference between [Example 6.30](/chapter06/#example-630 "Example 6.30.") and [Example 6.31](/chapter06/#example-631 "Example 6.31.") is the presence of the explicit quantifier *[re](/glossary/?mode=exact&word=re)* in the latter example. Although *[re](/glossary/?mode=exact&word=re)* by itself means “two”, when used as a quantifier it means “two-of”. Out of the group of listeners (the number of which isn't stated), two (we are not told which ones) are asserted to be “walkers on the ice”. Implicitly, the others (if any) are not walkers on the ice. In Lojban, you cannot say “I own three shoes” if in fact you own four shoes. Numbers need never be specified, but if they are specified they must be correct.
+The difference between [Example 6.30](/chapter06/#example-630 'Example 6.30.') and [Example 6.31](/chapter06/#example-631 'Example 6.31.') is the presence of the explicit quantifier _[re](/glossary/?mode=exact&word=re)_ in the latter example. Although _[re](/glossary/?mode=exact&word=re)_ by itself means “two”, when used as a quantifier it means “two-of”. Out of the group of listeners (the number of which isn't stated), two (we are not told which ones) are asserted to be “walkers on the ice”. Implicitly, the others (if any) are not walkers on the ice. In Lojban, you cannot say “I own three shoes” if in fact you own four shoes. Numbers need never be specified, but if they are specified they must be correct.
 
 (This rule does not mean that there is no way to specify a number which is vague. The sentence
 
@@ -589,9 +589,9 @@ The difference between [Example 6.30](/chapter06/#example-630 "Example 6.30.") a
 
 :::
 
-is true if you own three shoes, or four, or indeed any larger number. More details on vague numbers appear in the discussion of mathematical expressions in [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban").)
+is true if you own three shoes, or four, or indeed any larger number. More details on vague numbers appear in the discussion of mathematical expressions in [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban').)
 
-Now consider [Example 6.30](/chapter06/#example-630 "Example 6.30.") again. How many of the listeners are claimed to walk on the ice? The answer turns out to be: all of them, however many that is. So [Example 6.30](/chapter06/#example-630 "Example 6.30.") and [Example 6.33](/chapter06/#example-633 "Example 6.33."):
+Now consider [Example 6.30](/chapter06/#example-630 'Example 6.30.') again. How many of the listeners are claimed to walk on the ice? The answer turns out to be: all of them, however many that is. So [Example 6.30](/chapter06/#example-630 'Example 6.30.') and [Example 6.33](/chapter06/#example-633 'Example 6.33.'):
 
 ##### Example 6.33.
 
@@ -604,9 +604,9 @@ Now consider [Example 6.30](/chapter06/#example-630 "Example 6.30.") again. How 
 
 :::
 
-turn out to mean exactly the same thing. This is a safe strategy, because if one of my listeners doesn't turn out to be walking on the ice, I can safely claim that I didn't intend that person to be a listener! And in fact, all of the personal pro-sumti such as *[mi](/glossary/?mode=exact&word=mi)* and *[mi'o](/glossary/?mode=exact&word=mi%27o)* and *[ko](/glossary/?mode=exact&word=ko)* obey the same rule. We say that personal pro-sumti have a so-called “implicit quantifier” of *[ro](/glossary/?mode=exact&word=ro)* (all). This just means that if no quantifier is given explicitly, the meaning is the same as if the implicit quantifier had been used.
+turn out to mean exactly the same thing. This is a safe strategy, because if one of my listeners doesn't turn out to be walking on the ice, I can safely claim that I didn't intend that person to be a listener! And in fact, all of the personal pro-sumti such as _[mi](/glossary/?mode=exact&word=mi)_ and _[mi'o](/glossary/?mode=exact&word=mi%27o)_ and _[ko](/glossary/?mode=exact&word=ko)_ obey the same rule. We say that personal pro-sumti have a so-called “implicit quantifier” of _[ro](/glossary/?mode=exact&word=ro)_ (all). This just means that if no quantifier is given explicitly, the meaning is the same as if the implicit quantifier had been used.
 
-Not all sumti have *[ro](/glossary/?mode=exact&word=ro)* as the implicit quantifier, however. Consider the quotation in:
+Not all sumti have _[ro](/glossary/?mode=exact&word=ro)_ as the implicit quantifier, however. Consider the quotation in:
 
 ##### Example 6.34.
 
@@ -621,7 +621,7 @@ Not all sumti have *[ro](/glossary/?mode=exact&word=ro)* as the implicit quantif
 
 I say, “You walk on the ice.”
 
-What is the implicit quantifier of the quotation *lu do cadzu le bisli li'u*? Surely not *[ro](/glossary/?mode=exact&word=ro)*. If *[ro](/glossary/?mode=exact&word=ro)* were supplied explicitly, thus:
+What is the implicit quantifier of the quotation _lu do cadzu le bisli li'u_? Surely not _[ro](/glossary/?mode=exact&word=ro)_. If _[ro](/glossary/?mode=exact&word=ro)_ were supplied explicitly, thus:
 
 ##### Example 6.35.
 
@@ -634,9 +634,9 @@ What is the implicit quantifier of the quotation *lu do cadzu le bisli li'u*? Su
 
 :::
 
-the meaning would be something like “I say every occurrence of the sentence 'You walk on the ice'”. Of course I don't say every occurrence of it, only some occurrences. One might suppose that [Example 6.34](/chapter06/#example-634 "Example 6.34.") means that I express exactly one occurrence, but it is more Lojbanic to leave the number unspecified, as with other sumti. We can say definitely, however, that I say it at least once.
+the meaning would be something like “I say every occurrence of the sentence 'You walk on the ice'”. Of course I don't say every occurrence of it, only some occurrences. One might suppose that [Example 6.34](/chapter06/#example-634 'Example 6.34.') means that I express exactly one occurrence, but it is more Lojbanic to leave the number unspecified, as with other sumti. We can say definitely, however, that I say it at least once.
 
-The Lojban cmavo meaning “at least” is *[su'o](/glossary/?mode=exact&word=su%27o)*, and if no ordinary number follows, *[su'o](/glossary/?mode=exact&word=su%27o)* means “at least once”. (See [Example 6.32](/chapter06/#example-632 "Example 6.32.") for the use of *[su'o](/glossary/?mode=exact&word=su%27o)* with an ordinary number). Therefore, the explicitly quantified version of [Example 6.34](/chapter06/#example-634 "Example 6.34.") is
+The Lojban cmavo meaning “at least” is _[su'o](/glossary/?mode=exact&word=su%27o)_, and if no ordinary number follows, _[su'o](/glossary/?mode=exact&word=su%27o)_ means “at least once”. (See [Example 6.32](/chapter06/#example-632 'Example 6.32.') for the use of _[su'o](/glossary/?mode=exact&word=su%27o)_ with an ordinary number). Therefore, the explicitly quantified version of [Example 6.34](/chapter06/#example-634 'Example 6.34.') is
 
 ##### Example 6.36.
 
@@ -652,7 +652,7 @@ The Lojban cmavo meaning “at least” is *[su'o](/glossary/?mode=exact&word=su
 I say one or more instances of “You walk on the ice”.  
 I say “You walk on the ice”.
 
-If an explicit ordinary number such as *[re](/glossary/?mode=exact&word=re)* were to appear, it would have to convey an exact expression, so
+If an explicit ordinary number such as _[re](/glossary/?mode=exact&word=re)_ were to appear, it would have to convey an exact expression, so
 
 ##### Example 6.37.
 
@@ -676,7 +676,7 @@ The following cmavo are discussed in this section:
 | piro   | PA  | the whole of |
 | pisu'o | PA  | a part of    |
 
-Like other sumti, descriptions can be quantified. When a quantifier appears before a description, it has the same meaning as one appearing before a non-description sumti: it specifies how many things, of all those referred to by the description, are being talked about in this particular bridi. Suppose that context tells us that *le gerku* refers to three dogs. Then we can say that exactly two of them are white as follows:
+Like other sumti, descriptions can be quantified. When a quantifier appears before a description, it has the same meaning as one appearing before a non-description sumti: it specifies how many things, of all those referred to by the description, are being talked about in this particular bridi. Suppose that context tells us that _le gerku_ refers to three dogs. Then we can say that exactly two of them are white as follows:
 
 ##### Example 6.38.
 
@@ -693,7 +693,7 @@ Two of the dogs are white.
 
 When discussing descriptions, this ordinary quantifier is called an “outer quantifier”, since it appears outside the description. But there is another possible location for a quantifier: between the descriptor and the selbri. This quantifier is called an “inner quantifier”, and its meaning is quite different: it tells the listener how many objects the description selbri characterizes.
 
-For example, the context of [Example 6.38](/chapter06/#example-638 "Example 6.38.") supposedly told us that *le gerku* referred to some three specific dogs. This assumption can be made certain with the use of an explicit inner quantifier:
+For example, the context of [Example 6.38](/chapter06/#example-638 'Example 6.38.') supposedly told us that _le gerku_ referred to some three specific dogs. This assumption can be made certain with the use of an explicit inner quantifier:
 
 ##### Example 6.39.
 
@@ -708,7 +708,7 @@ For example, the context of [Example 6.38](/chapter06/#example-638 "Example 6.38
 
 Two of the three dogs are white.
 
-(As explained in the discussion of [Example 6.32](/chapter06/#example-632 "Example 6.32."), simple numbers like those in [Example 6.39](/chapter06/#example-639 "Example 6.39.") must be exact: it therefore follows that the third dog cannot be white.)
+(As explained in the discussion of [Example 6.32](/chapter06/#example-632 'Example 6.32.'), simple numbers like those in [Example 6.39](/chapter06/#example-639 'Example 6.39.') must be exact: it therefore follows that the third dog cannot be white.)
 
 You may also specify an explicit inner quantifier and leave the outer quantifier implicit:
 
@@ -727,37 +727,37 @@ The three dogs are white.
 
 There are rules for each of the 11 descriptors specifying what the implicit values for the inner and outer quantifiers are. They are meant to provide sensible default values when context is absent, not necessarily to prescribe hard and fast rules. The following table lists the implicit values:
 
-|                           |                   |                                                        |
-| ------------------------- | ----------------- | ------------------------------------------------------ |
-| *[le](/glossary/?mode=exact&word=le)*:    | *ro le su'o*      | all of the at-least-one described as                   |
-| *[lo](/glossary/?mode=exact&word=lo)*:    | *su'o lo ro*      | at least one of all of those which really are          |
-| *[la](/glossary/?mode=exact&word=la)*:    | *ro la su'o*      | all of the at least one named                          |
-| *[lei](/glossary/?mode=exact&word=lei)*:  | *pisu'o lei su'o* | some part of the mass of the at-least-one described as |
-| *[loi](/glossary/?mode=exact&word=loi)*:  | *pisu'o loi ro*   | some part of the mass of all those that really are     |
-| *[lai](/glossary/?mode=exact&word=lai)*:  | *pisu'o lai su'o* | some part of the mass of the at-least-one named        |
-| *[le'i](/glossary/?mode=exact&word=le%27i)*: | *piro le'i su'o*  | the whole of the set of the at-least-one described as  |
-| *[lo'i](/glossary/?mode=exact&word=lo%27i)*: | *piro lo'i ro*    | the whole of the set of all those that really are      |
-| *[la'i](/glossary/?mode=exact&word=la%27i)*: | *piro la'i su'o*  | the whole of the set of the at-least-one named         |
-| *[le'e](/glossary/?mode=exact&word=le%27e)*: | *ro le'e su'o*    | all the stereotypes of the at-least-one described as   |
-| *[lo'e](/glossary/?mode=exact&word=lo%27e)*: | *su'o lo'e ro*    | at least one of the types of all those that really are |
+|                                              |                   |                                                        |
+| -------------------------------------------- | ----------------- | ------------------------------------------------------ |
+| _[le](/glossary/?mode=exact&word=le)_:       | _ro le su'o_      | all of the at-least-one described as                   |
+| _[lo](/glossary/?mode=exact&word=lo)_:       | _su'o lo ro_      | at least one of all of those which really are          |
+| _[la](/glossary/?mode=exact&word=la)_:       | _ro la su'o_      | all of the at least one named                          |
+| _[lei](/glossary/?mode=exact&word=lei)_:     | _pisu'o lei su'o_ | some part of the mass of the at-least-one described as |
+| _[loi](/glossary/?mode=exact&word=loi)_:     | _pisu'o loi ro_   | some part of the mass of all those that really are     |
+| _[lai](/glossary/?mode=exact&word=lai)_:     | _pisu'o lai su'o_ | some part of the mass of the at-least-one named        |
+| _[le'i](/glossary/?mode=exact&word=le%27i)_: | _piro le'i su'o_  | the whole of the set of the at-least-one described as  |
+| _[lo'i](/glossary/?mode=exact&word=lo%27i)_: | _piro lo'i ro_    | the whole of the set of all those that really are      |
+| _[la'i](/glossary/?mode=exact&word=la%27i)_: | _piro la'i su'o_  | the whole of the set of the at-least-one named         |
+| _[le'e](/glossary/?mode=exact&word=le%27e)_: | _ro le'e su'o_    | all the stereotypes of the at-least-one described as   |
+| _[lo'e](/glossary/?mode=exact&word=lo%27e)_: | _su'o lo'e ro_    | at least one of the types of all those that really are |
 
-When examined for the first time, this table looks dreadfully arbitrary. In fact, there are quite a few regularities in it. First of all, the la-series (that is, the descriptors *[la](/glossary/?mode=exact&word=la)*, *[lai](/glossary/?mode=exact&word=lai)*, and *[la'i](/glossary/?mode=exact&word=la%27i)*) and the le-series (that is, the descriptors *[le](/glossary/?mode=exact&word=le)*, *[lei](/glossary/?mode=exact&word=lei)*, *[le'i](/glossary/?mode=exact&word=le%27i)*, and *[le'e](/glossary/?mode=exact&word=le%27e)*) always have corresponding implicit quantifiers, so we may subsume the la-series under the le-series for the rest of this discussion: “le-series cmavo” will refer to both the le-series proper and to the la-series.
+When examined for the first time, this table looks dreadfully arbitrary. In fact, there are quite a few regularities in it. First of all, the la-series (that is, the descriptors _[la](/glossary/?mode=exact&word=la)_, _[lai](/glossary/?mode=exact&word=lai)_, and _[la'i](/glossary/?mode=exact&word=la%27i)_) and the le-series (that is, the descriptors _[le](/glossary/?mode=exact&word=le)_, _[lei](/glossary/?mode=exact&word=lei)_, _[le'i](/glossary/?mode=exact&word=le%27i)_, and _[le'e](/glossary/?mode=exact&word=le%27e)_) always have corresponding implicit quantifiers, so we may subsume the la-series under the le-series for the rest of this discussion: “le-series cmavo” will refer to both the le-series proper and to the la-series.
 
-The rule for the inner quantifier is very simple: the lo-series cmavo (namely, *[lo](/glossary/?mode=exact&word=lo)*, *[loi](/glossary/?mode=exact&word=loi)*, *[lo'i](/glossary/?mode=exact&word=lo%27i)*, and *[lo'e](/glossary/?mode=exact&word=lo%27e)*) all have an implicit inner quantifier of *[ro](/glossary/?mode=exact&word=ro)*, whereas the le-series cmavo all have an implicit inner quantifier of *[su'o](/glossary/?mode=exact&word=su%27o)*.
+The rule for the inner quantifier is very simple: the lo-series cmavo (namely, _[lo](/glossary/?mode=exact&word=lo)_, _[loi](/glossary/?mode=exact&word=loi)_, _[lo'i](/glossary/?mode=exact&word=lo%27i)_, and _[lo'e](/glossary/?mode=exact&word=lo%27e)_) all have an implicit inner quantifier of _[ro](/glossary/?mode=exact&word=ro)_, whereas the le-series cmavo all have an implicit inner quantifier of _[su'o](/glossary/?mode=exact&word=su%27o)_.
 
 Why? Because lo-series descriptors always refer to all of the things which really fit into the x1 place of the selbri. They are not restricted by the speaker's intention. Descriptors of the le-series, however, are so restricted, and therefore talk about some number, definite or indefinite, of objects the speaker has in mind – but never less than one.
 
-Understanding the implicit outer quantifier requires rules of greater subtlety. In the case of mass and set descriptors, a single rule suffices for each: reference to a mass is implicitly a reference to some part of the mass; reference to a set is implicitly a reference to the whole set. Masses and sets are inherently singular objects: it makes no sense to talk about two distinct masses with the same components, or two distinct sets with the same members. Therefore, the largest possible outer quantifier for either a set description or a mass description is *[piro](/glossary/?mode=exact&word=piro)*, the whole of it.
+Understanding the implicit outer quantifier requires rules of greater subtlety. In the case of mass and set descriptors, a single rule suffices for each: reference to a mass is implicitly a reference to some part of the mass; reference to a set is implicitly a reference to the whole set. Masses and sets are inherently singular objects: it makes no sense to talk about two distinct masses with the same components, or two distinct sets with the same members. Therefore, the largest possible outer quantifier for either a set description or a mass description is _[piro](/glossary/?mode=exact&word=piro)_, the whole of it.
 
-(Pedantically, it is possible that the mass of water molecules composing an ice cube might be thought of as different from the same mass of water molecules in liquid form, in which case we might talk about *re lei djacu*, two masses of the water-bits I have in mind.)
+(Pedantically, it is possible that the mass of water molecules composing an ice cube might be thought of as different from the same mass of water molecules in liquid form, in which case we might talk about _re lei djacu_, two masses of the water-bits I have in mind.)
 
-Why “*[pi](/glossary/?mode=exact&word=pi)*\-”? It is the Lojban cmavo for the decimal point. Just as *pimu* means “.5”, and when used as a quantifier specifies a portion consisting of five tenths of a thing, *[piro](/glossary/?mode=exact&word=piro)* means a portion consisting of the all-ness – the entirety – of a thing. Similarly, *[pisu'o](/glossary/?mode=exact&word=pisu%27o)* specifies a portion consisting of at least one part of a thing, i.e. some of it.
+Why “_[pi](/glossary/?mode=exact&word=pi)_\-”? It is the Lojban cmavo for the decimal point. Just as _pimu_ means “.5”, and when used as a quantifier specifies a portion consisting of five tenths of a thing, _[piro](/glossary/?mode=exact&word=piro)_ means a portion consisting of the all-ness – the entirety – of a thing. Similarly, _[pisu'o](/glossary/?mode=exact&word=pisu%27o)_ specifies a portion consisting of at least one part of a thing, i.e. some of it.
 
-Smaller quantifiers are possible for sets, and refer to subsets. Thus *pimu le'i nanmu* is a subset of the set of men I have in mind; we don't know precisely which elements make up this subset, but it must have half the size of the full set. This is the best way to say “half of the men”; saying *pimu le nanmu* would give us a half-portion of one of them instead! Of course, the result of *pimu le'i nanmu* is still a set; if you need to refer to the individuals of the subset, you must say so (see *[lu'a](/glossary/?mode=exact&word=lu%27a)* in [Section 6.10](/chapter06/#610-sumti-qualifiers "6.10. sumti qualifiers")).
+Smaller quantifiers are possible for sets, and refer to subsets. Thus _pimu le'i nanmu_ is a subset of the set of men I have in mind; we don't know precisely which elements make up this subset, but it must have half the size of the full set. This is the best way to say “half of the men”; saying _pimu le nanmu_ would give us a half-portion of one of them instead! Of course, the result of _pimu le'i nanmu_ is still a set; if you need to refer to the individuals of the subset, you must say so (see _[lu'a](/glossary/?mode=exact&word=lu%27a)_ in [Section 6.10](/chapter06/#610-sumti-qualifiers '6.10. sumti qualifiers')).
 
-The case of outer quantifiers for individual descriptors (including *[le](/glossary/?mode=exact&word=le)*, *[lo](/glossary/?mode=exact&word=lo)*, *[la](/glossary/?mode=exact&word=la)*, and the typical descriptors *[le'e](/glossary/?mode=exact&word=le%27e)* and *[lo'e](/glossary/?mode=exact&word=lo%27e)*) is special. When we refer to specific individuals with *[le](/glossary/?mode=exact&word=le)*, we mean to refer to all of those we have in mind, so *[ro](/glossary/?mode=exact&word=ro)* is appropriate as the implicit quantifier, just as it is appropriate for *[do](/glossary/?mode=exact&word=do)*. Reference to non-specific individuals with *[lo](/glossary/?mode=exact&word=lo)*, however, is typically to only some of the objects which can be correctly described, and so *[su'o](/glossary/?mode=exact&word=su%27o)* is the appropriate implicit quantifier, just as for quotations.
+The case of outer quantifiers for individual descriptors (including _[le](/glossary/?mode=exact&word=le)_, _[lo](/glossary/?mode=exact&word=lo)_, _[la](/glossary/?mode=exact&word=la)_, and the typical descriptors _[le'e](/glossary/?mode=exact&word=le%27e)_ and _[lo'e](/glossary/?mode=exact&word=lo%27e)_) is special. When we refer to specific individuals with _[le](/glossary/?mode=exact&word=le)_, we mean to refer to all of those we have in mind, so _[ro](/glossary/?mode=exact&word=ro)_ is appropriate as the implicit quantifier, just as it is appropriate for _[do](/glossary/?mode=exact&word=do)_. Reference to non-specific individuals with _[lo](/glossary/?mode=exact&word=lo)_, however, is typically to only some of the objects which can be correctly described, and so _[su'o](/glossary/?mode=exact&word=su%27o)_ is the appropriate implicit quantifier, just as for quotations.
 
-From the English-speaking point of view, the difference in structure between the following example using *[le](/glossary/?mode=exact&word=le)*:
+From the English-speaking point of view, the difference in structure between the following example using _[le](/glossary/?mode=exact&word=le)_:
 
 ##### Example 6.41.
 
@@ -772,7 +772,7 @@ From the English-speaking point of view, the difference in structure between the
 
 The three dogs are white.
 
-and the corresponding form with *[lo](/glossary/?mode=exact&word=lo)*:
+and the corresponding form with _[lo](/glossary/?mode=exact&word=lo)_:
 
 ##### Example 6.42.
 
@@ -787,7 +787,7 @@ and the corresponding form with *[lo](/glossary/?mode=exact&word=lo)*:
 
 Three dogs are white.
 
-looks very peculiar. Why is the number *[ci](/glossary/?mode=exact&word=ci)* found as an inner quantifier in [Example 6.41](/chapter06/#example-641 "Example 6.41.") and as an outer quantifier in [Example 6.42](/chapter06/#example-642 "Example 6.42.")? The number of dogs is the same in either case. The answer is that the *[ci](/glossary/?mode=exact&word=ci)* in [Example 6.41](/chapter06/#example-641 "Example 6.41.") is part of the specification: it tells us the actual number of dogs in the group that the speaker has in mind. In [Example 6.42](/chapter06/#example-642 "Example 6.42."), however, the dogs referred to by *... lo gerku* are all the dogs that exist: the outer quantifier then restricts the number to three; which three, we cannot tell. The implicit quantifiers are chosen to avoid claiming too much or too little: in the case of *[le](/glossary/?mode=exact&word=le)*, the implicit outer quantifier *[ro](/glossary/?mode=exact&word=ro)* says that each of the dogs in the restricted group is white; in the case of *[lo](/glossary/?mode=exact&word=lo)*, the implicit inner quantifier simply says that three dogs, chosen from the group of all the dogs there are, are white.
+looks very peculiar. Why is the number _[ci](/glossary/?mode=exact&word=ci)_ found as an inner quantifier in [Example 6.41](/chapter06/#example-641 'Example 6.41.') and as an outer quantifier in [Example 6.42](/chapter06/#example-642 'Example 6.42.')? The number of dogs is the same in either case. The answer is that the _[ci](/glossary/?mode=exact&word=ci)_ in [Example 6.41](/chapter06/#example-641 'Example 6.41.') is part of the specification: it tells us the actual number of dogs in the group that the speaker has in mind. In [Example 6.42](/chapter06/#example-642 'Example 6.42.'), however, the dogs referred to by _... lo gerku_ are all the dogs that exist: the outer quantifier then restricts the number to three; which three, we cannot tell. The implicit quantifiers are chosen to avoid claiming too much or too little: in the case of _[le](/glossary/?mode=exact&word=le)_, the implicit outer quantifier _[ro](/glossary/?mode=exact&word=ro)_ says that each of the dogs in the restricted group is white; in the case of _[lo](/glossary/?mode=exact&word=lo)_, the implicit inner quantifier simply says that three dogs, chosen from the group of all the dogs there are, are white.
 
 Using exact numbers as inner quantifiers in lo-series descriptions is dangerous, because you are stating that exactly that many things exist which really fit the description. So examples like
 
@@ -802,15 +802,15 @@ Using exact numbers as inner quantifiers in lo-series descriptions is dangerous,
 
 :::
 
-are semantically anomalous; [Example 6.43](/chapter06/#example-643 "Example 6.43.") claims that some dog (or dogs) is white, but also that there are just three dogs in the universe!
+are semantically anomalous; [Example 6.43](/chapter06/#example-643 'Example 6.43.') claims that some dog (or dogs) is white, but also that there are just three dogs in the universe!
 
-Nevertheless, inner quantifiers are permitted on *[lo](/glossary/?mode=exact&word=lo)* descriptors for consistency's sake, and may occasionally be useful.
+Nevertheless, inner quantifiers are permitted on _[lo](/glossary/?mode=exact&word=lo)_ descriptors for consistency's sake, and may occasionally be useful.
 
-Note that the inner quantifier of *[le](/glossary/?mode=exact&word=le)*, even when exact, need not be truthful: *le ci nanmu* means “what I describe as three men”, not “three of what I describe as men”. This follows from the rule that what is described by a *[le](/glossary/?mode=exact&word=le)* description represents the speaker's viewpoint rather than the objective way things are.
+Note that the inner quantifier of _[le](/glossary/?mode=exact&word=le)_, even when exact, need not be truthful: _le ci nanmu_ means “what I describe as three men”, not “three of what I describe as men”. This follows from the rule that what is described by a _[le](/glossary/?mode=exact&word=le)_ description represents the speaker's viewpoint rather than the objective way things are.
 
 ## 6.8. Indefinite descriptions
 
-By a quirk of Lojban syntax, it is possible to omit the descriptor *[lo](/glossary/?mode=exact&word=lo)*, but never any other descriptor, from a description like that of [Example 6.42](/chapter06/#example-642 "Example 6.42."); namely, one which has an explicit outer quantifier but no explicit inner quantifier. The following example:
+By a quirk of Lojban syntax, it is possible to omit the descriptor _[lo](/glossary/?mode=exact&word=lo)_, but never any other descriptor, from a description like that of [Example 6.42](/chapter06/#example-642 'Example 6.42.'); namely, one which has an explicit outer quantifier but no explicit inner quantifier. The following example:
 
 ##### Example 6.44.
 
@@ -825,11 +825,11 @@ By a quirk of Lojban syntax, it is possible to omit the descriptor *[lo](/glossa
 
 Three dogs are white.
 
-is equivalent in meaning to [Example 6.42](/chapter06/#example-642 "Example 6.42."). Even though the descriptor is not present, the elidable terminator *[ku](/glossary/?mode=exact&word=ku)* may still be used. The name “indefinite description” for this syntactic form is historically based: of course, it is no more and no less indefinite than its counterpart with an explicit *[lo](/glossary/?mode=exact&word=lo)*. Indefinite descriptions were introduced into the language in order to imitate the syntax of English and other natural languages.
+is equivalent in meaning to [Example 6.42](/chapter06/#example-642 'Example 6.42.'). Even though the descriptor is not present, the elidable terminator _[ku](/glossary/?mode=exact&word=ku)_ may still be used. The name “indefinite description” for this syntactic form is historically based: of course, it is no more and no less indefinite than its counterpart with an explicit _[lo](/glossary/?mode=exact&word=lo)_. Indefinite descriptions were introduced into the language in order to imitate the syntax of English and other natural languages.
 
-Indefinite descriptions must fit this mold exactly: there is no way to make one which does not have an explicit outer quantifier (thus *\*gerku cu blabi* is ungrammatical), or which has an explicit inner quantifier (thus *\*reboi ci gerku cu blabi* is also ungrammatical – *re ci gerku cu blabi* is fine, but means “23 dogs are white”).
+Indefinite descriptions must fit this mold exactly: there is no way to make one which does not have an explicit outer quantifier (thus _\*gerku cu blabi_ is ungrammatical), or which has an explicit inner quantifier (thus _\*reboi ci gerku cu blabi_ is also ungrammatical – _re ci gerku cu blabi_ is fine, but means “23 dogs are white”).
 
-Note: [Example 6.32](/chapter06/#example-632 "Example 6.32.") also contains an indefinite description, namely *su'o ci cutci*; another version of that example using an explicit *[lo](/glossary/?mode=exact&word=lo)* would be:
+Note: [Example 6.32](/chapter06/#example-632 'Example 6.32.') also contains an indefinite description, namely _su'o ci cutci_; another version of that example using an explicit _[lo](/glossary/?mode=exact&word=lo)_ would be:
 
 ##### Example 6.45.
 
@@ -846,7 +846,7 @@ I own three (or more) shoes.
 
 ## 6.9. sumti-based descriptions
 
-As stated in [Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types"), most descriptions consist of just a descriptor and a selbri. (In this chapter, the selbri have always been single gismu, but of course any selbri, however complex, can be employed in a description. The syntax and semantics of selbri are explained in [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").) In the intervening sections, inner and outer quantifiers have been added to the syntax. Now it is time to discuss a description of a radically different kind: the sumti-based description.
+As stated in [Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types'), most descriptions consist of just a descriptor and a selbri. (In this chapter, the selbri have always been single gismu, but of course any selbri, however complex, can be employed in a description. The syntax and semantics of selbri are explained in [Chapter 5](/chapter05/ "Chapter 5. “Pretty Little Girls' School”: The Structure Of Lojban selbri").) In the intervening sections, inner and outer quantifiers have been added to the syntax. Now it is time to discuss a description of a radically different kind: the sumti-based description.
 
 A sumti-based description has a sumti where the selbri would normally be, and the inner quantifier is required – it cannot be implicit. An outer quantifier is permitted but not required.
 
@@ -874,7 +874,7 @@ A full theory of sumti-based descriptions has yet to be worked out. One common c
 
 :::
 
-[Example 6.46](/chapter06/#example-646 "Example 6.46.") simply specifies that of the group of listeners, size unknown, two are men. [Example 6.47](/chapter06/#example-647 "Example 6.47."), which has the sumti-based description *le re do*, says that of the two listeners, all (the implicit outer quantifier *[ro](/glossary/?mode=exact&word=ro)*) are men. So in effect the inner quantifier *[re](/glossary/?mode=exact&word=re)* gives the number of individuals which the inner sumti *[do](/glossary/?mode=exact&word=do)* refers to.
+[Example 6.46](/chapter06/#example-646 'Example 6.46.') simply specifies that of the group of listeners, size unknown, two are men. [Example 6.47](/chapter06/#example-647 'Example 6.47.'), which has the sumti-based description _le re do_, says that of the two listeners, all (the implicit outer quantifier _[ro](/glossary/?mode=exact&word=ro)_) are men. So in effect the inner quantifier _[re](/glossary/?mode=exact&word=re)_ gives the number of individuals which the inner sumti _[do](/glossary/?mode=exact&word=do)_ refers to.
 
 Here is another group of examples:
 
@@ -911,7 +911,7 @@ Here is another group of examples:
 
 :::
 
-In each case, *le ci cribe* restricts the bears (or alleged bears) being talked of to some group of three which the speaker has in mind. [Example 6.48](/chapter06/#example-648 "Example 6.48.") says that two of them (which two is not stated) are brown. [Example 6.49](/chapter06/#example-649 "Example 6.49.") says that a specific pair of them are brown. [Example 6.50](/chapter06/#example-650 "Example 6.50.") says that of a specific pair chosen from the original three, one or the other of that pair is brown.
+In each case, _le ci cribe_ restricts the bears (or alleged bears) being talked of to some group of three which the speaker has in mind. [Example 6.48](/chapter06/#example-648 'Example 6.48.') says that two of them (which two is not stated) are brown. [Example 6.49](/chapter06/#example-649 'Example 6.49.') says that a specific pair of them are brown. [Example 6.50](/chapter06/#example-650 'Example 6.50.') says that of a specific pair chosen from the original three, one or the other of that pair is brown.
 
 ## 6.10. sumti qualifiers
 
@@ -934,7 +934,7 @@ The following cmavo are discussed in this section:
 
 Well, that's quite a list of cmavo. What are they all about?
 
-The above cmavo and compound cmavo are called the “sumti qualifiers”. All of them are either single cmavo of selma'o LAhE, or else compound cmavo involving a scalar negation cmavo of selma'o NAhE immediately followed by *[bo](/glossary/?mode=exact&word=bo)* of selma'o BO. Syntactically, you can prefix a sumti qualifier to any sumti and produce another simple sumti. (You may need to add the elidable terminator *[lu'u](/glossary/?mode=exact&word=lu%27u)* to show where the qualified sumti ends.)
+The above cmavo and compound cmavo are called the “sumti qualifiers”. All of them are either single cmavo of selma'o LAhE, or else compound cmavo involving a scalar negation cmavo of selma'o NAhE immediately followed by _[bo](/glossary/?mode=exact&word=bo)_ of selma'o BO. Syntactically, you can prefix a sumti qualifier to any sumti and produce another simple sumti. (You may need to add the elidable terminator _[lu'u](/glossary/?mode=exact&word=lu%27u)_ to show where the qualified sumti ends.)
 
 Semantically, sumti qualifiers represent short forms of certain common special cases. Suppose you want to say “I see 'The Red Pony'”, where “The Red Pony” is the title of a book. How about:
 
@@ -949,7 +949,7 @@ Semantically, sumti qualifiers represent short forms of certain common special c
 
 :::
 
-But [Example 6.51](/chapter06/#example-651 "Example 6.51.") doesn't work: it says that you see a piece of text “The Red Pony”. That might be all right if you were looking at the cover of the book, where the words “The Red Pony” are presumably written. (More precisely, where the words *le xunre cmaxirma* are written – but we may suppose the book has been translated into Lojban.)
+But [Example 6.51](/chapter06/#example-651 'Example 6.51.') doesn't work: it says that you see a piece of text “The Red Pony”. That might be all right if you were looking at the cover of the book, where the words “The Red Pony” are presumably written. (More precisely, where the words _le xunre cmaxirma_ are written – but we may suppose the book has been translated into Lojban.)
 
 What you really want to say is:
 
@@ -964,7 +964,7 @@ What you really want to say is:
 
 :::
 
-The x2 place of *selsinxa* (the x1 place of *[sinxa](/glossary/?mode=exact&word=sinxa)*) is a sign or symbol, and the x1 place of *selsinxa* (the x2 place of *[sinxa](/glossary/?mode=exact&word=sinxa)*) is the thing represented by the sign. [Example 6.52](/chapter06/#example-652 "Example 6.52.") allows us to use a symbol (namely the title of a book) to represent the thing it is a symbol of (namely the book itself).
+The x2 place of _selsinxa_ (the x1 place of _[sinxa](/glossary/?mode=exact&word=sinxa)_) is a sign or symbol, and the x1 place of _selsinxa_ (the x2 place of _[sinxa](/glossary/?mode=exact&word=sinxa)_) is the thing represented by the sign. [Example 6.52](/chapter06/#example-652 'Example 6.52.') allows us to use a symbol (namely the title of a book) to represent the thing it is a symbol of (namely the book itself).
 
 This operation turns out to be needed often enough that it's useful to be able to say:
 
@@ -979,11 +979,11 @@ This operation turns out to be needed often enough that it's useful to be able t
 
 :::
 
-So when *[la'e](/glossary/?mode=exact&word=la%27e)* is prefixed to a sumti referring to a symbol, it produces a sumti referring to the referent of that symbol. (In computer jargon, *[la'e](/glossary/?mode=exact&word=la%27e)* dereferences a pointer.)
+So when _[la'e](/glossary/?mode=exact&word=la%27e)_ is prefixed to a sumti referring to a symbol, it produces a sumti referring to the referent of that symbol. (In computer jargon, _[la'e](/glossary/?mode=exact&word=la%27e)_ dereferences a pointer.)
 
-By introducing a sumti qualifier, we correct a false sentence ([Example 6.51](/chapter06/#example-651 "Example 6.51.")), which too closely resembles its literal English equivalent, into a true sentence ([Example 6.53](/chapter06/#example-653 "Example 6.53.")), without having to change it overmuch; in particular, the structure remains the same. Most of the uses of sumti qualifiers are of this general kind.
+By introducing a sumti qualifier, we correct a false sentence ([Example 6.51](/chapter06/#example-651 'Example 6.51.')), which too closely resembles its literal English equivalent, into a true sentence ([Example 6.53](/chapter06/#example-653 'Example 6.53.')), without having to change it overmuch; in particular, the structure remains the same. Most of the uses of sumti qualifiers are of this general kind.
 
-The sumti qualifier *[lu'e](/glossary/?mode=exact&word=lu%27e)* provides the converse operation: it can be prefixed to a sumti referring to some thing to produce a sumti referring to a sign or symbol for the thing. For example,
+The sumti qualifier _[lu'e](/glossary/?mode=exact&word=lu%27e)_ provides the converse operation: it can be prefixed to a sumti referring to some thing to produce a sumti referring to a sign or symbol for the thing. For example,
 
 ##### Example 6.54.
 
@@ -1011,7 +1011,7 @@ The equivalent form not using a sumti qualifier would be:
 
 :::
 
-which is equivalent to [Example 6.54](/chapter06/#example-654 "Example 6.54."), but longer.The other sumti qualifiers follow the same rules. The cmavo *[tu'a](/glossary/?mode=exact&word=tu%27a)* is used in forming abstractions, and is explained more fully in [Section 11.11](/chapter11/#1111-event-type-abstractors-and-event-contour-tenses "11.11. Event-type abstractors and event contour tenses"). The triplet *[lu'a](/glossary/?mode=exact&word=lu%27a)*, *[lu'i](/glossary/?mode=exact&word=lu%27i)*, and *[lu'o](/glossary/?mode=exact&word=lu%27o)* convert between individuals, sets, and masses; *[vu'i](/glossary/?mode=exact&word=vu%27i)* belongs to this group as well, but creates a sequence, which is similar to a set but has a definite order. (The set of John and Charles is the same as the set of Charles and John, but the sequences are different.) Here are some examples:
+which is equivalent to [Example 6.54](/chapter06/#example-654 'Example 6.54.'), but longer.The other sumti qualifiers follow the same rules. The cmavo _[tu'a](/glossary/?mode=exact&word=tu%27a)_ is used in forming abstractions, and is explained more fully in [Section 11.11](/chapter11/#1111-event-type-abstractors-and-event-contour-tenses '11.11. Event-type abstractors and event contour tenses'). The triplet _[lu'a](/glossary/?mode=exact&word=lu%27a)_, _[lu'i](/glossary/?mode=exact&word=lu%27i)_, and _[lu'o](/glossary/?mode=exact&word=lu%27o)_ convert between individuals, sets, and masses; _[vu'i](/glossary/?mode=exact&word=vu%27i)_ belongs to this group as well, but creates a sequence, which is similar to a set but has a definite order. (The set of John and Charles is the same as the set of Charles and John, but the sequences are different.) Here are some examples:
 
 ##### Example 6.56.
 
@@ -1026,7 +1026,7 @@ which is equivalent to [Example 6.54](/chapter06/#example-654 "Example 6.54."), 
 
 I try (to open) the door.
 
-[Example 6.56](/chapter06/#example-656 "Example 6.56.") might mean that I try to do something else involving the door; the form is deliberately vague.Most of the following examples make use of the cmavo *[ri](/glossary/?mode=exact&word=ri)*, belonging to selma'o KOhA. This cmavo means “the thing last mentioned”; it is equivalent to repeating the immediately previous sumti (but in its original context). It is explained in more detail in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").
+[Example 6.56](/chapter06/#example-656 'Example 6.56.') might mean that I try to do something else involving the door; the form is deliberately vague.Most of the following examples make use of the cmavo _[ri](/glossary/?mode=exact&word=ri)_, belonging to selma'o KOhA. This cmavo means “the thing last mentioned”; it is equivalent to repeating the immediately previous sumti (but in its original context). It is explained in more detail in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").
 
 ##### Example 6.57.
 
@@ -1077,7 +1077,7 @@ Some rats are small, but the set of rats is large.
 
 The set of you and me is a set. The mass of you and me is a mass. The sequence of you and me is a sequence.
 
-(Yes, I know these examples are a bit silly. This set was introduced for completeness, and practical examples are as yet hard to come by.)Finally, the four sumti qualifiers formed from a cmavo of NAhE and *[bo](/glossary/?mode=exact&word=bo)* are all concerned with negation, which is discussed in detail in [Chapter 15](/chapter15/ "Chapter 15. “No” Problems: On Lojban Negation"). Here are a few examples of negation sumti qualifiers:
+(Yes, I know these examples are a bit silly. This set was introduced for completeness, and practical examples are as yet hard to come by.)Finally, the four sumti qualifiers formed from a cmavo of NAhE and _[bo](/glossary/?mode=exact&word=bo)_ are all concerned with negation, which is discussed in detail in [Chapter 15](/chapter15/ 'Chapter 15. “No” Problems: On Lojban Negation'). Here are a few examples of negation sumti qualifiers:
 
 ##### Example 6.60.
 
@@ -1090,7 +1090,7 @@ The set of you and me is a set. The mass of you and me is a mass. The sequence o
 
 :::
 
-This compound, *na'ebo*, is the most common of the four negation sumti qualifiers. The others usually only make sense in the context of repeating, with modifications, something already referred to:
+This compound, _na'ebo_, is the most common of the four negation sumti qualifiers. The others usually only make sense in the context of repeating, with modifications, something already referred to:
 
 ##### Example 6.61.
 
@@ -1115,9 +1115,9 @@ This compound, *na'ebo*, is the most common of the four negation sumti qualifier
 
 I like hot food, and you like cold food, and Jane likes lukewarm food.
 
-(In [Example 6.61](/chapter06/#example-661 "Example 6.61."), the sumti *[ra](/glossary/?mode=exact&word=ra)* refers to some previously mentioned sumti other than that referred to by *[ri](/glossary/?mode=exact&word=ri)*. We cannot use *[ri](/glossary/?mode=exact&word=ri)* here, because it would signify *la djein.*, that being the most recent sumti available to *[ri](/glossary/?mode=exact&word=ri)*. See more detailed explanations in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").)*
+(In [Example 6.61](/chapter06/#example-661 'Example 6.61.'), the sumti _[ra](/glossary/?mode=exact&word=ra)_ refers to some previously mentioned sumti other than that referred to by _[ri](/glossary/?mode=exact&word=ri)_. We cannot use _[ri](/glossary/?mode=exact&word=ri)_ here, because it would signify _la djein._, that being the most recent sumti available to _[ri](/glossary/?mode=exact&word=ri)_. See more detailed explanations in [Section 7.6](/chapter07/#76-anaphoric-pro-sumti-and-pro-bridi-the-ri-series-and-the-goi-series "7.6. Anaphoric pro-sumti and pro-bridi: the ri-series and the go'i-series").)*
 
-*## The syntax of vocative phrasesVocative phrases are not sumti, but are explained in this chapter because their syntax is very similar to that of sumti. Grammatically, a vocative phrase is one of the so-called “free modifiers” of Lojban, along with subscripts, parentheses, and various other constructs explained in [Chapter 19](/chapter19/ "Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts"). They can be placed after many, but not all, constructions of the grammar: in general, after any elidable terminator (which, however, must not then be elided!), at the beginnings and ends of sentences, and in many other places.The purpose of a vocative phrase is to indicate who is being addressed, or to indicate to that person that he or she ought to be listening. A vocative phrase begins with a cmavo of selma'o COI or DOI, all of which are explained in more detail in [Section 13.14](/chapter13/#1314-vocative-scales "13.14. Vocative scales"). Sometimes that is all there is to the phrase:
+*## The syntax of vocative phrasesVocative phrases are not sumti, but are explained in this chapter because their syntax is very similar to that of sumti. Grammatically, a vocative phrase is one of the so-called “free modifiers” of Lojban, along with subscripts, parentheses, and various other constructs explained in [Chapter 19](/chapter19/ 'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts'). They can be placed after many, but not all, constructions of the grammar: in general, after any elidable terminator (which, however, must not then be elided!), at the beginnings and ends of sentences, and in many other places.The purpose of a vocative phrase is to indicate who is being addressed, or to indicate to that person that he or she ought to be listening. A vocative phrase begins with a cmavo of selma'o COI or DOI, all of which are explained in more detail in [Section 13.14](/chapter13/#1314-vocative-scales '13.14. Vocative scales'). Sometimes that is all there is to the phrase:
 
 ##### Example 6.62.
 
@@ -1144,9 +1144,9 @@ Hello.
 :::
 
 Uh-huh.  
-Roger!  
+Roger!
 
-In these cases, the person being addressed is obvious from the context. However, a vocative word (more precisely, one or more cmavo of COI, possibly followed by *[doi](/glossary/?mode=exact&word=doi)*, or else just *[doi](/glossary/?mode=exact&word=doi)* by itself) can be followed by one of several kinds of phrases, all of which are intended to indicate the addressee. The most common case is a name:
+In these cases, the person being addressed is obvious from the context. However, a vocative word (more precisely, one or more cmavo of COI, possibly followed by _[doi](/glossary/?mode=exact&word=doi)_, or else just _[doi](/glossary/?mode=exact&word=doi)_ by itself) can be followed by one of several kinds of phrases, all of which are intended to indicate the addressee. The most common case is a name:
 
 ##### Example 6.64.
 
@@ -1161,7 +1161,7 @@ In these cases, the person being addressed is obvious from the context. However,
 
 Hello, John.
 
-A pause is required (for morphological reasons) between a member of COI and a name. You can use *[doi](/glossary/?mode=exact&word=doi)* instead of a pause:
+A pause is required (for morphological reasons) between a member of COI and a name. You can use _[doi](/glossary/?mode=exact&word=doi)_ instead of a pause:
 
 ##### Example 6.65.
 
@@ -1176,7 +1176,7 @@ A pause is required (for morphological reasons) between a member of COI and a na
 
 Hello, John.
 
-means exactly the same thing and does not require a pause. Using *[doi](/glossary/?mode=exact&word=doi)* by itself is like just saying someone's name to attract his or her attention:
+means exactly the same thing and does not require a pause. Using _[doi](/glossary/?mode=exact&word=doi)_ by itself is like just saying someone's name to attract his or her attention:
 
 ##### Example 6.66.
 
@@ -1191,7 +1191,7 @@ means exactly the same thing and does not require a pause. Using *[doi](/glossar
 
 John!
 
-In place of a name, a description may appear, lacking its descriptor, which is understood to be *[le](/glossary/?mode=exact&word=le)*:
+In place of a name, a description may appear, lacking its descriptor, which is understood to be _[le](/glossary/?mode=exact&word=le)_:
 
 ##### Example 6.67.
 
@@ -1206,7 +1206,7 @@ In place of a name, a description may appear, lacking its descriptor, which is u
 
 Hello, girl with the red dress!
 
-The listener need not really be a *xunre pastu nixli*, as long as she understands herself correctly from the description. (Actually, only a bare selbri can appear; explicit quantifiers are forbidden in this form of vocative, so the implicit quantifiers *su'o le ro* are in effect.)Finally, a complete sumti may be used, the most general case.
+The listener need not really be a _xunre pastu nixli_, as long as she understands herself correctly from the description. (Actually, only a bare selbri can appear; explicit quantifiers are forbidden in this form of vocative, so the implicit quantifiers _su'o le ro_ are in effect.)Finally, a complete sumti may be used, the most general case.
 
 ##### Example 6.68.
 
@@ -1221,7 +1221,7 @@ The listener need not really be a *xunre pastu nixli*, as long as she understand
 
 Goodbye, Bob and Nora.
 
-[Example 6.67](/chapter06/#example-667 "Example 6.67.") is thus the same as:
+[Example 6.67](/chapter06/#example-667 'Example 6.67.') is thus the same as:
 
 ##### Example 6.69.
 
@@ -1234,7 +1234,7 @@ Goodbye, Bob and Nora.
 
 :::
 
-and [Example 6.66](/chapter06/#example-666 "Example 6.66.") is the same as:
+and [Example 6.66](/chapter06/#example-666 'Example 6.66.') is the same as:
 
 ##### Example 6.70.
 
@@ -1247,7 +1247,7 @@ and [Example 6.66](/chapter06/#example-666 "Example 6.66.") is the same as:
 
 :::
 
-Finally, the elidable terminator for vocative phrases is *[do'u](/glossary/?mode=exact&word=do%27u)* (of selma'o DOhU), which is rarely needed except when a simple vocative word is being placed somewhere within a bridi. It may also be required when a vocative is placed between a sumti and its relative clause, or when there are a sequence of so-called “free modifiers” (vocatives, subscripts, utterance ordinals – see [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban") – metalinguistic comments – see [Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei "19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI") – or reciprocals – see [Chapter 19](/chapter19/ "Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts")) which must be properly separated.The meaning of a vocative phrase that is within a sentence is not affected by its position in the sentence: thus [Example 6.70](/chapter06/#example-670 "Example 6.70.") and [Example 6.71](/chapter06/#example-671 "Example 6.71.") mean the same thing:
+Finally, the elidable terminator for vocative phrases is _[do'u](/glossary/?mode=exact&word=do%27u)_ (of selma'o DOhU), which is rarely needed except when a simple vocative word is being placed somewhere within a bridi. It may also be required when a vocative is placed between a sumti and its relative clause, or when there are a sequence of so-called “free modifiers” (vocatives, subscripts, utterance ordinals – see [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban') – metalinguistic comments – see [Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei '19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI') – or reciprocals – see [Chapter 19](/chapter19/ 'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts')) which must be properly separated.The meaning of a vocative phrase that is within a sentence is not affected by its position in the sentence: thus [Example 6.70](/chapter06/#example-670 'Example 6.70.') and [Example 6.71](/chapter06/#example-671 'Example 6.71.') mean the same thing:
 
 ##### Example 6.71.
 
@@ -1275,7 +1275,7 @@ John, come to me!
 
 Come to me, John!
 
-As usual for this chapter, the full syntax of vocative phrases has not been explained: relative clauses, discussed in [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated"), make for more possibilities.## Lojban namesNames have been used freely as sumti throughout this chapter without too much explanation. The time for the explanation has now come.First of all, there are two different kinds of things usually called “names” when talking about Lojban. The naming predicates of [Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types") are just ordinary predicates which are being used in a special sense. In addition, though, there is a class of Lojban words which are used only to name things: these can be recognized by the fact that they end in a consonant followed by a pause. Some examples:
+As usual for this chapter, the full syntax of vocative phrases has not been explained: relative clauses, discussed in [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated'), make for more possibilities.## Lojban namesNames have been used freely as sumti throughout this chapter without too much explanation. The time for the explanation has now come.First of all, there are two different kinds of things usually called “names” when talking about Lojban. The naming predicates of [Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types') are just ordinary predicates which are being used in a special sense. In addition, though, there is a class of Lojban words which are used only to name things: these can be recognized by the fact that they end in a consonant followed by a pause. Some examples:
 
 ##### Example 6.73.
 
@@ -1288,7 +1288,7 @@ As usual for this chapter, the full syntax of vocative phrases has not been expl
 
 :::
 
-(Note that *.alis.* begins as well as ends with a pause, because all Lojban words beginning with a vowel must be preceded by a pause. See [Chapter 4](/chapter04/ "Chapter 4. The Shape Of Words To Come: Lojban Morphology") for more information.)Names of this kind have two basic uses in Lojban: when used in a vocative phrase (see [Section 6.11](/chapter06/#611-the-syntax-of-vocative-phrases "6.11. The syntax of vocative phrases")) they indicate who the listener is or should be. When used with a descriptor of selma'o LA, namely *[la](/glossary/?mode=exact&word=la)*, *[lai](/glossary/?mode=exact&word=lai)*, or *[la'i](/glossary/?mode=exact&word=la%27i)*, they form sumti which refer to the persons or things known by the name.
+(Note that _.alis._ begins as well as ends with a pause, because all Lojban words beginning with a vowel must be preceded by a pause. See [Chapter 4](/chapter04/ 'Chapter 4. The Shape Of Words To Come: Lojban Morphology') for more information.)Names of this kind have two basic uses in Lojban: when used in a vocative phrase (see [Section 6.11](/chapter06/#611-the-syntax-of-vocative-phrases '6.11. The syntax of vocative phrases')) they indicate who the listener is or should be. When used with a descriptor of selma'o LA, namely _[la](/glossary/?mode=exact&word=la)_, _[lai](/glossary/?mode=exact&word=lai)_, or _[la'i](/glossary/?mode=exact&word=la%27i)_, they form sumti which refer to the persons or things known by the name.
 
 ##### Example 6.74.
 
@@ -1316,7 +1316,7 @@ The Joneses go to-the store.
 
 The Joneses go to the store.
 
-In [Example 6.74](/chapter06/#example-674 "Example 6.74."), the significance is that all the persons (perhaps only one) I mean to refer to by the name *djonz.* are going to the store. In [Example 6.75](/chapter06/#example-675 "Example 6.75."), the Joneses are massified, and only some part of them needs to be going. Of course, by *djonz.* I can mean whomever I want: that person need not use the name *djonz.* at all.The sumti in [Example 6.74](/chapter06/#example-674 "Example 6.74.") and [Example 6.75](/chapter06/#example-675 "Example 6.75.") operate exactly like the similar uses of *[la](/glossary/?mode=exact&word=la)* and *[lai](/glossary/?mode=exact&word=lai)* in [Example 6.10](/chapter06/#example-610 "Example 6.10.") and [Example 6.21](/chapter06/#example-621 "Example 6.21.") respectively. The only difference is that these descriptors are followed by Lojban name-words. And in fact, the only difference between descriptors of selma'o LA (these three) and of selma'o LE (all the other descriptors) is that the former can be followed by name-words, whereas the latter cannot.There are certain limitations on the form of name-words in Lojban. In particular, they cannot contain the letter-sequences (or sound-sequences) *[la](/glossary/?mode=exact&word=la)*, *[lai](/glossary/?mode=exact&word=lai)*, or *[doi](/glossary/?mode=exact&word=doi)* unless a consonant immediately precedes within the name. Reciprocally, every name not preceded by *[la](/glossary/?mode=exact&word=la)*, *[lai](/glossary/?mode=exact&word=lai)*, *[la'i](/glossary/?mode=exact&word=la%27i)*, or *[doi](/glossary/?mode=exact&word=doi)* must be preceded by a pause instead:
+In [Example 6.74](/chapter06/#example-674 'Example 6.74.'), the significance is that all the persons (perhaps only one) I mean to refer to by the name _djonz._ are going to the store. In [Example 6.75](/chapter06/#example-675 'Example 6.75.'), the Joneses are massified, and only some part of them needs to be going. Of course, by _djonz._ I can mean whomever I want: that person need not use the name _djonz._ at all.The sumti in [Example 6.74](/chapter06/#example-674 'Example 6.74.') and [Example 6.75](/chapter06/#example-675 'Example 6.75.') operate exactly like the similar uses of _[la](/glossary/?mode=exact&word=la)_ and _[lai](/glossary/?mode=exact&word=lai)_ in [Example 6.10](/chapter06/#example-610 'Example 6.10.') and [Example 6.21](/chapter06/#example-621 'Example 6.21.') respectively. The only difference is that these descriptors are followed by Lojban name-words. And in fact, the only difference between descriptors of selma'o LA (these three) and of selma'o LE (all the other descriptors) is that the former can be followed by name-words, whereas the latter cannot.There are certain limitations on the form of name-words in Lojban. In particular, they cannot contain the letter-sequences (or sound-sequences) _[la](/glossary/?mode=exact&word=la)_, _[lai](/glossary/?mode=exact&word=lai)_, or _[doi](/glossary/?mode=exact&word=doi)_ unless a consonant immediately precedes within the name. Reciprocally, every name not preceded by _[la](/glossary/?mode=exact&word=la)_, _[lai](/glossary/?mode=exact&word=lai)_, _[la'i](/glossary/?mode=exact&word=la%27i)_, or _[doi](/glossary/?mode=exact&word=doi)_ must be preceded by a pause instead:
 
 ##### Example 6.76.
 
@@ -1344,7 +1344,7 @@ Hello, John.
 
 My name is John.
 
-In [Example 6.76](/chapter06/#example-676 "Example 6.76.") and [Example 6.77](/chapter06/#example-677 "Example 6.77."), *.djan.* appears with a pause before it as well as after it, because the preceding word is not one of the four special cases. These rules force names to always be separable from the general word-stream.Unless some other rule prevents it (such as the rule that *[zo](/glossary/?mode=exact&word=zo)* is always followed by a single word, which is quoted), multiple names may appear wherever one name is permitted, each with its terminating pause:
+In [Example 6.76](/chapter06/#example-676 'Example 6.76.') and [Example 6.77](/chapter06/#example-677 'Example 6.77.'), _.djan._ appears with a pause before it as well as after it, because the preceding word is not one of the four special cases. These rules force names to always be separable from the general word-stream.Unless some other rule prevents it (such as the rule that _[zo](/glossary/?mode=exact&word=zo)_ is always followed by a single word, which is quoted), multiple names may appear wherever one name is permitted, each with its terminating pause:
 
 ##### Example 6.78.
 
@@ -1359,7 +1359,7 @@ In [Example 6.76](/chapter06/#example-676 "Example 6.76.") and [Example 6.77](/c
 
 John Paul Jones, the boat comes (to somewhere) from Newport News.
 
-A name may not contain any consonant combination that is illegal in Lojban words generally: the “impermissible consonant clusters” of Lojban morphology (explained in [Section 3.6](/chapter03/#36-consonant-clusters "3.6. Consonant Clusters")). Thus *djeimz.* is not a valid version of “James” (because *mz* is invalid): *djeimyz* will suffice. Similarly, *[la](/glossary/?mode=exact&word=la)* may be replaced by *[ly](/glossary/?mode=exact&word=ly)*, *[lai](/glossary/?mode=exact&word=lai)* by *ly'i*, *[doi](/glossary/?mode=exact&word=doi)* by *[do'i](/glossary/?mode=exact&word=do%27i)* or *[dai](/glossary/?mode=exact&word=dai)*. Here are a few examples:
+A name may not contain any consonant combination that is illegal in Lojban words generally: the “impermissible consonant clusters” of Lojban morphology (explained in [Section 3.6](/chapter03/#36-consonant-clusters '3.6. Consonant Clusters')). Thus _djeimz._ is not a valid version of “James” (because _mz_ is invalid): _djeimyz_ will suffice. Similarly, _[la](/glossary/?mode=exact&word=la)_ may be replaced by _[ly](/glossary/?mode=exact&word=ly)_, _[lai](/glossary/?mode=exact&word=lai)_ by _ly'i_, _[doi](/glossary/?mode=exact&word=doi)_ by _[do'i](/glossary/?mode=exact&word=do%27i)_ or _[dai](/glossary/?mode=exact&word=dai)_. Here are a few examples:
 
 ##### Example 6.79.
 
@@ -1367,14 +1367,14 @@ A name may not contain any consonant combination that is illegal in Lojban words
 
 |                          |            |                      |
 | ------------------------ | ---------- | -------------------- |
-| Doyle                    | *\*doi,l*  | *do'il* or *dai,l*   |
-| Lyra                     | *\*lairas* | *ly'iras*            |
-| Lottie                   | *\*latis*  | *LYtis.* or *lotis.* |
+| Doyle                    | _\*doi,l_  | _do'il_ or _dai,l_   |
+| Lyra                     | _\*lairas_ | _ly'iras_            |
+| Lottie                   | _\*latis_  | _LYtis._ or _lotis._ |
 | (American pronunciation) |            |                      |
 
 :::
 
-Names may be borrowed from other languages or created arbitrarily. Another common practice is to use one or more rafsi, arranged to end with a consonant, to form a name: thus the rafsi *loj-* for *[logji](/glossary/?mode=exact&word=logji)* (logical) and *ban-* for *[bangu](/glossary/?mode=exact&word=bangu)* (language) unite to form the name of this language:
+Names may be borrowed from other languages or created arbitrarily. Another common practice is to use one or more rafsi, arranged to end with a consonant, to form a name: thus the rafsi _loj-_ for _[logji](/glossary/?mode=exact&word=logji)_ (logical) and _ban-_ for _[bangu](/glossary/?mode=exact&word=bangu)_ (language) unite to form the name of this language:
 
 ##### Example 6.80.
 
@@ -1382,11 +1382,11 @@ lojban.
 
 Lojban
 
-When borrowing names from another language which end in a vowel, or when turning a Lojban brivla (all of which end in vowels) into a name, the vowel may be removed or an arbitrary consonant added. It is common (but not required) to use the consonants *s* or *n* when borrowing vowel-final names from English; speakers of other languages may wish to use other consonant endings.The implicit quantifier for name sumti of the form *[la](/glossary/?mode=exact&word=la)* followed by a name is *[su'o](/glossary/?mode=exact&word=su%27o)*, just as for *[la](/glossary/?mode=exact&word=la)* followed by a selbri.*
+When borrowing names from another language which end in a vowel, or when turning a Lojban brivla (all of which end in vowels) into a name, the vowel may be removed or an arbitrary consonant added. It is common (but not required) to use the consonants _s_ or _n_ when borrowing vowel-final names from English; speakers of other languages may wish to use other consonant endings.The implicit quantifier for name sumti of the form _[la](/glossary/?mode=exact&word=la)_ followed by a name is _[su'o](/glossary/?mode=exact&word=su%27o)_, just as for _[la](/glossary/?mode=exact&word=la)_ followed by a selbri.*
 
-*## Pro-sumti summaryThe Lojban pro-sumti are the cmavo of selma'o KOhA. They fall into several classes: personal, definable, quantificational, reflexive, back-counting, indefinite, demonstrative, metalinguistic, relative, question. More details are given in [Chapter 7](/chapter07/ "Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi"); this section mostly duplicates information found there, but adds material on the implicit quantifier of each pro-sumti.The following examples illustrate each of the classes. Unless otherwise noted below, the implicit quantification for pro-sumti is *[ro](/glossary/?mode=exact&word=ro)* (all). In the case of pro-sumti which refer to other sumti, the *[ro](/glossary/?mode=exact&word=ro)* signifies “all of those referred to by the other sumti”: thus it is possible to restrict, but not to extend, the quantification of the other sumti.*
+_## Pro-sumti summaryThe Lojban pro-sumti are the cmavo of selma'o KOhA. They fall into several classes: personal, definable, quantificational, reflexive, back-counting, indefinite, demonstrative, metalinguistic, relative, question. More details are given in [Chapter 7](/chapter07/ 'Chapter 7. Brevity Is The Soul Of Language: Pro-sumti And Pro-bridi'); this section mostly duplicates information found there, but adds material on the implicit quantifier of each pro-sumti.The following examples illustrate each of the classes. Unless otherwise noted below, the implicit quantification for pro-sumti is *[ro](/glossary/?mode=exact&word=ro)* (all). In the case of pro-sumti which refer to other sumti, the *[ro](/glossary/?mode=exact&word=ro)* signifies “all of those referred to by the other sumti”: thus it is possible to restrict, but not to extend, the quantification of the other sumti._
 
-*[mi](/glossary/?mode=exact&word=mi)*, *[do](/glossary/?mode=exact&word=do)*, *[mi'o](/glossary/?mode=exact&word=mi%27o)*, *[mi'a](/glossary/?mode=exact&word=mi%27a)*, *[ma'a](/glossary/?mode=exact&word=ma%27a)*, *[do'o](/glossary/?mode=exact&word=do%27o)*, *[ko](/glossary/?mode=exact&word=ko)*) refer to the speaker or the listener or both, with or without third parties:
+_[mi](/glossary/?mode=exact&word=mi)_, _[do](/glossary/?mode=exact&word=do)_, _[mi'o](/glossary/?mode=exact&word=mi%27o)_, _[mi'a](/glossary/?mode=exact&word=mi%27a)_, _[ma'a](/glossary/?mode=exact&word=ma%27a)_, _[do'o](/glossary/?mode=exact&word=do%27o)_, _[ko](/glossary/?mode=exact&word=ko)_) refer to the speaker or the listener or both, with or without third parties:
 
 ##### Example 6.81.
 
@@ -1399,9 +1399,9 @@ When borrowing names from another language which end in a vowel, or when turning
 
 :::
 
-The personal pro-sumti may be interpreted in context as either representing individuals or masses, so the implicit quantifier may be *[pisu'o](/glossary/?mode=exact&word=pisu%27o)* rather than *[ro](/glossary/?mode=exact&word=ro)*: in particular, *[mi'o](/glossary/?mode=exact&word=mi%27o)*, *[mi'a](/glossary/?mode=exact&word=mi%27a)*, *[ma'a](/glossary/?mode=exact&word=ma%27a)*, and *[do'o](/glossary/?mode=exact&word=do%27o)* specifically represent mass combinations of the individuals (you and I, I and others, you and I and others, you and others) that make them up.
+The personal pro-sumti may be interpreted in context as either representing individuals or masses, so the implicit quantifier may be _[pisu'o](/glossary/?mode=exact&word=pisu%27o)_ rather than _[ro](/glossary/?mode=exact&word=ro)_: in particular, _[mi'o](/glossary/?mode=exact&word=mi%27o)_, _[mi'a](/glossary/?mode=exact&word=mi%27a)_, _[ma'a](/glossary/?mode=exact&word=ma%27a)_, and _[do'o](/glossary/?mode=exact&word=do%27o)_ specifically represent mass combinations of the individuals (you and I, I and others, you and I and others, you and others) that make them up.
 
-[*ko'a*](/glossary/?mode=exact&word=%2Ako%27a%2A), *[ko'e](/glossary/?mode=exact&word=ko%27e)*, *[ko'i](/glossary/?mode=exact&word=ko%27i)*, *[ko'o](/glossary/?mode=exact&word=ko%27o)*, *[ko'u](/glossary/?mode=exact&word=ko%27u)*, *[fo'a](/glossary/?mode=exact&word=fo%27a)*, *[fo'e](/glossary/?mode=exact&word=fo%27e)*, *[fo'i](/glossary/?mode=exact&word=fo%27i)*, *[fo'o](/glossary/?mode=exact&word=fo%27o)*, *[fo'u](/glossary/?mode=exact&word=fo%27u)*) refer to whatever the speaker has explicitly made them refer to. This reference is accomplished with *[goi](/glossary/?mode=exact&word=goi)* (of selma'o GOI), which means “defined-as”.
+[_ko'a_](/glossary/?mode=exact&word=%2Ako%27a%2A), _[ko'e](/glossary/?mode=exact&word=ko%27e)_, _[ko'i](/glossary/?mode=exact&word=ko%27i)_, _[ko'o](/glossary/?mode=exact&word=ko%27o)_, _[ko'u](/glossary/?mode=exact&word=ko%27u)_, _[fo'a](/glossary/?mode=exact&word=fo%27a)_, _[fo'e](/glossary/?mode=exact&word=fo%27e)_, _[fo'i](/glossary/?mode=exact&word=fo%27i)_, _[fo'o](/glossary/?mode=exact&word=fo%27o)_, _[fo'u](/glossary/?mode=exact&word=fo%27u)_) refer to whatever the speaker has explicitly made them refer to. This reference is accomplished with _[goi](/glossary/?mode=exact&word=goi)_ (of selma'o GOI), which means “defined-as”.
 
 ##### Example 6.82.
 
@@ -1414,7 +1414,7 @@ The personal pro-sumti may be interpreted in context as either representing indi
 
 :::
 
-[*da*](/glossary/?mode=exact&word=%2Ada%2A), *[de](/glossary/?mode=exact&word=de)*, *[di](/glossary/?mode=exact&word=di)* are used as variables in bridi involving predicate logic:
+[_da_](/glossary/?mode=exact&word=%2Ada%2A), _[de](/glossary/?mode=exact&word=de)_, _[di](/glossary/?mode=exact&word=di)_ are used as variables in bridi involving predicate logic:
 
 ##### Example 6.83.
 
@@ -1429,9 +1429,9 @@ The personal pro-sumti may be interpreted in context as either representing indi
 
 All persons love a fish (each his/her own).
 
-(This is not the same as “All persons love a certain fish”; the difference between the two is one of quantifier order.) The implicit quantification rules for quantificational pro-sumti are particular to them, and are discussed in detail in [Chapter 16](/chapter16/ "Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic"). Roughly speaking, the quantifier is *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one) when the pro-sumti is first used, and *[ro](/glossary/?mode=exact&word=ro)* (all) thereafter.
+(This is not the same as “All persons love a certain fish”; the difference between the two is one of quantifier order.) The implicit quantification rules for quantificational pro-sumti are particular to them, and are discussed in detail in [Chapter 16](/chapter16/ 'Chapter 16. “Who Did You Pass On The Road? Nobody”: Lojban And Logic'). Roughly speaking, the quantifier is _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one) when the pro-sumti is first used, and _[ro](/glossary/?mode=exact&word=ro)_ (all) thereafter.
 
-[*vo'a*](/glossary/?mode=exact&word=%2Avo%27a%2A), *[vo'e](/glossary/?mode=exact&word=vo%27e)*, *[vo'i](/glossary/?mode=exact&word=vo%27i)*, *[vo'o](/glossary/?mode=exact&word=vo%27o)*, *[vo'u](/glossary/?mode=exact&word=vo%27u)*) refer to the same referents as sumti filling other places in the same bridi, with the effect that the same thing is referred to twice:
+[_vo'a_](/glossary/?mode=exact&word=%2Avo%27a%2A), _[vo'e](/glossary/?mode=exact&word=vo%27e)_, _[vo'i](/glossary/?mode=exact&word=vo%27i)_, _[vo'o](/glossary/?mode=exact&word=vo%27o)_, _[vo'u](/glossary/?mode=exact&word=vo%27u)_) refer to the same referents as sumti filling other places in the same bridi, with the effect that the same thing is referred to twice:
 
 ##### Example 6.84.
 
@@ -1446,7 +1446,7 @@ All persons love a fish (each his/her own).
 
 The bear bites itself.
 
-[*ri*](/glossary/?mode=exact&word=%2Ari%2A), *[ra](/glossary/?mode=exact&word=ra)*, *[ru](/glossary/?mode=exact&word=ru)*) refer to the referents of previous sumti counted backwards from the pro-sumti:
+[_ri_](/glossary/?mode=exact&word=%2Ari%2A), _[ra](/glossary/?mode=exact&word=ra)_, _[ru](/glossary/?mode=exact&word=ru)_) refer to the referents of previous sumti counted backwards from the pro-sumti:
 
 ##### Example 6.85.
 
@@ -1461,7 +1461,7 @@ The bear bites itself.
 
 I go from Frankfurt to Frankfurt (by some unstated route).
 
-[*zo'e*](/glossary/?mode=exact&word=%2Azo%27e%2A), *[zu'i](/glossary/?mode=exact&word=zu%27i)*, *[zi'o](/glossary/?mode=exact&word=zi%27o)*) refer to something which is unspecified:
+[_zo'e_](/glossary/?mode=exact&word=%2Azo%27e%2A), _[zu'i](/glossary/?mode=exact&word=zu%27i)_, _[zi'o](/glossary/?mode=exact&word=zi%27o)_) refer to something which is unspecified:
 
 ##### Example 6.86.
 
@@ -1474,9 +1474,9 @@ I go from Frankfurt to Frankfurt (by some unstated route).
 
 :::
 
-The implicit quantifier for indefinite pro-sumti is, well, indefinite. It might be *[ro](/glossary/?mode=exact&word=ro)* (all) or *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one) or conceivably even *[no](/glossary/?mode=exact&word=no)* (none), though *[no](/glossary/?mode=exact&word=no)* would require a very odd context indeed.
+The implicit quantifier for indefinite pro-sumti is, well, indefinite. It might be _[ro](/glossary/?mode=exact&word=ro)_ (all) or _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one) or conceivably even _[no](/glossary/?mode=exact&word=no)_ (none), though _[no](/glossary/?mode=exact&word=no)_ would require a very odd context indeed.
 
-Demonstrative pro-sumti (*[ti](/glossary/?mode=exact&word=ti), [ta](/glossary/?mode=exact&word=ta), [tu](/glossary/?mode=exact&word=tu)*) refer to things pointed at by the speaker, or when pointing is not possible, to things near or far from the speaker:
+Demonstrative pro-sumti (_[ti](/glossary/?mode=exact&word=ti), [ta](/glossary/?mode=exact&word=ta), [tu](/glossary/?mode=exact&word=tu)_) refer to things pointed at by the speaker, or when pointing is not possible, to things near or far from the speaker:
 
 ##### Example 6.87.
 
@@ -1491,7 +1491,7 @@ Demonstrative pro-sumti (*[ti](/glossary/?mode=exact&word=ti), [ta](/glossary/?m
 
 Move this from there to over there!
 
-Metalinguistic pro-sumti (*[di'u](/glossary/?mode=exact&word=di%27u), [de'u](/glossary/?mode=exact&word=de%27u), [da'u](/glossary/?mode=exact&word=da%27u), [di'e](/glossary/?mode=exact&word=di%27e), [de'e](/glossary/?mode=exact&word=de%27e), [da'e](/glossary/?mode=exact&word=da%27e), [dei](/glossary/?mode=exact&word=dei), [do'i](/glossary/?mode=exact&word=do%27i)*) refer to spoken or written utterances, either preceding, following, or the same as the current utterance.
+Metalinguistic pro-sumti (_[di'u](/glossary/?mode=exact&word=di%27u), [de'u](/glossary/?mode=exact&word=de%27u), [da'u](/glossary/?mode=exact&word=da%27u), [di'e](/glossary/?mode=exact&word=di%27e), [de'e](/glossary/?mode=exact&word=de%27e), [da'e](/glossary/?mode=exact&word=da%27e), [dei](/glossary/?mode=exact&word=dei), [do'i](/glossary/?mode=exact&word=do%27i)_) refer to spoken or written utterances, either preceding, following, or the same as the current utterance.
 
 ##### Example 6.88.
 
@@ -1509,9 +1509,9 @@ Metalinguistic pro-sumti (*[di'u](/glossary/?mode=exact&word=di%27u), [de'u](/gl
 
 :::
 
-The implicit quantifier for metalinguistic pro-sumti is *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one), because they are considered analogous to *[lo](/glossary/?mode=exact&word=lo)* descriptions: they refer to things which really are previous, current, or following utterances.
+The implicit quantifier for metalinguistic pro-sumti is _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one), because they are considered analogous to _[lo](/glossary/?mode=exact&word=lo)_ descriptions: they refer to things which really are previous, current, or following utterances.
 
-[*ke'a*](/glossary/?mode=exact&word=%2Ake%27a%2A)) is used within relative clauses (see [Chapter 8](/chapter08/ "Chapter 8. Relative Clauses, Which Make sumti Even More Complicated") for a discussion of relative clauses) to refer to whatever sumti the relative clause is attached to.
+[_ke'a_](/glossary/?mode=exact&word=%2Ake%27a%2A)) is used within relative clauses (see [Chapter 8](/chapter08/ 'Chapter 8. Relative Clauses, Which Make sumti Even More Complicated') for a discussion of relative clauses) to refer to whatever sumti the relative clause is attached to.
 
 ##### Example 6.89.
 
@@ -1526,7 +1526,7 @@ The implicit quantifier for metalinguistic pro-sumti is *[su'o](/glossary/?mode=
 
 I see the cat(s) made of plastic.
 
-*[ma](/glossary/?mode=exact&word=ma)* is used to ask questions which request the listener to supply a sumti which will make the question into a truth:
+_[ma](/glossary/?mode=exact&word=ma)_ is used to ask questions which request the listener to supply a sumti which will make the question into a truth:
 
 ##### Example 6.90.
 
@@ -1541,15 +1541,15 @@ I see the cat(s) made of plastic.
 
 Where are you going?
 
-The implicit quantifier for the question pro-sumti is *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one), because the listener is only being asked to supply a single answer, not all correct answers.
+The implicit quantifier for the question pro-sumti is _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one), because the listener is only being asked to supply a single answer, not all correct answers.
 
 In addition, sequences of lerfu words (of selma'o BY and related selma'o) can also be used as definable pro-sumti.
 
 ## 6.11. Quotation summary
 
-There are four kinds of quotation in Lojban: text quotation, words quotation, single-word quotation, non-Lojban quotation. More information is provided in [Chapter 19](/chapter19/ "Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts").
+There are four kinds of quotation in Lojban: text quotation, words quotation, single-word quotation, non-Lojban quotation. More information is provided in [Chapter 19](/chapter19/ 'Chapter 19. Putting It All Together: Notes on the Structure of Lojban Texts').
 
-Text quotations are preceded by *[lu](/glossary/?mode=exact&word=lu)* and followed by *[li'u](/glossary/?mode=exact&word=li%27u)*, and are an essential part of the surrounding text: they must be grammatical Lojban texts.
+Text quotations are preceded by _[lu](/glossary/?mode=exact&word=lu)_ and followed by _[li'u](/glossary/?mode=exact&word=li%27u)_, and are an essential part of the surrounding text: they must be grammatical Lojban texts.
 
 ##### Example 6.91.
 
@@ -1573,13 +1573,13 @@ Words quotations are quotations of one or more Lojban words. The words need not 
 |     |       |                     |         |              |
 | --- | ----- | ------------------- | ------- | ------------ |
 | mi  | cusku | lo'u                | li mi   | le'u         |
-| I   | say   | the-words \[quote\] | *li mi* | \[unquote\]. |
+| I   | say   | the-words \[quote\] | _li mi_ | \[unquote\]. |
 
 :::
 
-I say “*li mi*”.
+I say “_li mi_”.
 
-Note that the translation of [Example 6.92](/chapter06/#example-692 "Example 6.92.") does not translate the Lojban words, because they are not presumed to have any meaning (in fact, they are ungrammatical).
+Note that the translation of [Example 6.92](/chapter06/#example-692 'Example 6.92.') does not translate the Lojban words, because they are not presumed to have any meaning (in fact, they are ungrammatical).
 
 Single-word quotation quotes a single Lojban word. Compound cmavo are not allowed.
 
@@ -1587,10 +1587,10 @@ Single-word quotation quotes a single Lojban word. Compound cmavo are not allowe
 
 :::jbomupli
 
-|     |       |          |                        |
-| --- | ----- | -------- | ---------------------- |
-| mi  | cusku | zo       | .ai                    |
-| I   | say   | the-word | *[ai.](/glossary/?mode=exact&word=ai)* |
+|     |       |          |                                        |
+| --- | ----- | -------- | -------------------------------------- |
+| mi  | cusku | zo       | .ai                                    |
+| I   | say   | the-word | _[ai.](/glossary/?mode=exact&word=ai)_ |
 
 :::
 
@@ -1609,11 +1609,11 @@ Non-Lojban quotation can quote anything, Lojban or not, even non-speech such as 
 
 I say “I'm John”.
 
-The implicit quantifier for all types of quotation is *[su'o](/glossary/?mode=exact&word=su%27o)* (at least one), because quotations are analogous to *[lo](/glossary/?mode=exact&word=lo)* descriptions: they refer to things which actually are words or sequences of words.
+The implicit quantifier for all types of quotation is _[su'o](/glossary/?mode=exact&word=su%27o)_ (at least one), because quotations are analogous to _[lo](/glossary/?mode=exact&word=lo)_ descriptions: they refer to things which actually are words or sequences of words.
 
 ## 6.12. Number summary
 
-The sumti which refer to numbers consist of the cmavo *[li](/glossary/?mode=exact&word=li)* (of selma'o LI) followed by an arbitrary Lojban mekso, or mathematical expression. This can be anything from a simple number up to the most complicated combination of numbers, variables, operators, and so on. Much more information on numbers is given in [Chapter 18](/chapter18/ "Chapter 18. lojbau mekso: Mathematical Expressions in Lojban"). Here are a few examples of increasing complexity:
+The sumti which refer to numbers consist of the cmavo _[li](/glossary/?mode=exact&word=li)_ (of selma'o LI) followed by an arbitrary Lojban mekso, or mathematical expression. This can be anything from a simple number up to the most complicated combination of numbers, variables, operators, and so on. Much more information on numbers is given in [Chapter 18](/chapter18/ 'Chapter 18. lojbau mekso: Mathematical Expressions in Lojban'). Here are a few examples of increasing complexity:
 
 ##### Example 6.95.
 
@@ -1645,16 +1645,16 @@ The sumti which refer to numbers consist of the cmavo *[li](/glossary/?mode=exac
 
 :::jbomupli
 
-|              |      |          |     |          |     |      |     |          |     |      |     |
-| ------------ | ---- | -------- | --- | -------- | --- | ---- | --- | -------- | --- | ---- | --- |
-| li           | .abu | bi'epi'i | xy. | bi'ete'a | re  | su'i | by. | bi'epi'i | xy. | su'i | cy. |
-| the-number   | a    | times    | x   | to-power | 2   | plus | b   | times    | x   | plus | c   |
+|            |      |          |     |          |     |      |     |          |     |      |     |
+| ---------- | ---- | -------- | --- | -------- | --- | ---- | --- | -------- | --- | ---- | --- |
+| li         | .abu | bi'epi'i | xy. | bi'ete'a | re  | su'i | by. | bi'epi'i | xy. | su'i | cy. |
+| the-number | a    | times    | x   | to-power | 2   | plus | b   | times    | x   | plus | c   |
 
 :::
 
 $ax^{2} + bx + c$
 
-An alternative to *[li](/glossary/?mode=exact&word=li)* is *[me'o](/glossary/?mode=exact&word=me%27o)*, also of selma'o LI. Number expressions beginning with *[me'o](/glossary/?mode=exact&word=me%27o)* refer to the actual expression, rather than its value. Thus [Example 6.95](/chapter06/#example-695 "Example 6.95.") and [Example 6.96](/chapter06/#example-696 "Example 6.96.") above have the same meaning, the number four, whereas
+An alternative to _[li](/glossary/?mode=exact&word=li)_ is _[me'o](/glossary/?mode=exact&word=me%27o)_, also of selma'o LI. Number expressions beginning with _[me'o](/glossary/?mode=exact&word=me%27o)_ refer to the actual expression, rather than its value. Thus [Example 6.95](/chapter06/#example-695 'Example 6.95.') and [Example 6.96](/chapter06/#example-696 'Example 6.96.') above have the same meaning, the number four, whereas
 
 ##### Example 6.98.
 
@@ -1686,5 +1686,4 @@ and
 
 refer to different pieces of text.
 
-The implicit quantifier for numbers and mathematical expressions is *[su'o](/glossary/?mode=exact&word=su%27o)*, because these sumti are analogous to *[lo](/glossary/?mode=exact&word=lo)* descriptions: they refer to things which actually are numbers or pieces of text. In the case of numbers (with *[li](/glossary/?mode=exact&word=li)*), this is a distinction without a difference, as there is only one number which is 4; but there are many texts “4”, as many as there are documents in which that numeral appears.
-
+The implicit quantifier for numbers and mathematical expressions is _[su'o](/glossary/?mode=exact&word=su%27o)_, because these sumti are analogous to _[lo](/glossary/?mode=exact&word=lo)_ descriptions: they refer to things which actually are numbers or pieces of text. In the case of numbers (with _[li](/glossary/?mode=exact&word=li)_), this is a distinction without a difference, as there is only one number which is 4; but there are many texts “4”, as many as there are documents in which that numeral appears.

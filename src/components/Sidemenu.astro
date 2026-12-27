@@ -1,5 +1,5 @@
 ---
-import pageData from '../assets/page_data';
+import pageData from '$/modules/page_data';
 
 interface Props {
   readonly currentUrl: string;
@@ -20,22 +20,16 @@ const { currentUrl, class: className } = Astro.props;
 ---
 
 <ul class={className}>
-  {
-    lis.map((p) => {
-      const isCurrent = p.url === currentUrl;
-      return (
-        <li>
-          <a
-            href={p.url}
-            aria-current={isCurrent ? 'page' : null}
-            title={p.long}
-          >
-            {p.title}
-          </a>
-        </li>
-      );
-    })
-  }
+  {lis.map((p) => {
+    const isCurrent = p.url === currentUrl;
+    return (
+      <li>
+        <a href={p.url} aria-current={isCurrent ? 'page' : null} title={p.long}>
+          {p.title}
+        </a>
+      </li>
+    );
+  })}
 </ul>
 
 <style lang="postcss">
@@ -44,12 +38,12 @@ const { currentUrl, class: className } = Astro.props;
     ul {
       @apply list-none ps-0 flex flex-col mbs-0;
     }
-    
+
     a {
       @apply block no-underline text-text
       hover-focus:bg-accent hover-focus:text-text-inv px-3 py-1.5 transition-colors rounded;
 
-      &[aria-current="page"] {
+      &[aria-current='page'] {
         @apply bg-accent text-text-inv;
       }
     }

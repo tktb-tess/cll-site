@@ -1,5 +1,5 @@
 ---
-import type { H2Content } from '../modules/decl';
+import type { H2Content } from '$/modules/decl';
 
 interface Props {
   readonly contents: H2Content[];
@@ -10,43 +10,41 @@ interface Props {
 const { contents, class: className, isAside = false } = Astro.props;
 ---
 
-<nav aria-label='Table of contents'>
+<nav aria-label="Table of contents">
   <ul class=`__toc ${className}` data-is-aside={isAside || null}>
-    {
-      contents.map((content) => (
-        <li>
-          <p>
-            <a href={content.url} title={content.text}>
-              {content.text}
-            </a>
-          </p>
-          {content.h3.length > 0 && (
-            <ul>
-              {content.h3.map((h3) => (
-                <li>
-                  <p>
-                    <a href={h3.url} title={h3.text}>
-                      {h3.text}
-                    </a>
-                  </p>
-                  {h3.h4.length > 0 && (
-                    <ul>
-                      {h3.h4.map((h4) => (
-                        <li>
-                          <a href={h4.url} title={h4.text}>
-                            {h4.text}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </li>
-              ))}
-            </ul>
-          )}
-        </li>
-      ))
-    }
+    {contents.map((content) => (
+      <li>
+        <p>
+          <a href={content.url} title={content.text}>
+            {content.text}
+          </a>
+        </p>
+        {content.h3.length > 0 && (
+          <ul>
+            {content.h3.map((h3) => (
+              <li>
+                <p>
+                  <a href={h3.url} title={h3.text}>
+                    {h3.text}
+                  </a>
+                </p>
+                {h3.h4.length > 0 && (
+                  <ul>
+                    {h3.h4.map((h4) => (
+                      <li>
+                        <a href={h4.url} title={h4.text}>
+                          {h4.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
   </ul>
 </nav>
 

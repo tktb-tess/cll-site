@@ -1,12 +1,12 @@
 ---
-import '../styles/globals.css';
-import Head from '../layouts/Head.astro';
-import Toc from '../components/Toc.astro';
-import JboLogo from '../assets/JboLogo.svg';
-import ToTopBtn from '../components/ToTopBtn.astro';
-import pageData from '../assets/page_data';
-import MyFooter from '../layouts/MyFooter.astro';
-import type { H2Content } from '../modules/decl';
+import '$/styles/globals.css';
+import Head from '$/layouts/Head.astro';
+import Toc from '$/components/Toc.astro';
+import JboLogo from '$/assets/JboLogo.svg';
+import ToTopBtn from '$/components/ToTopBtn.astro';
+import pageData from '$/modules/page_data';
+import MyFooter from '$/layouts/MyFooter.astro';
+import type { H2Content } from '$/modules/decl';
 
 const contents = [...pageData].slice(1).map(([url, d]): H2Content => {
   return {
@@ -21,18 +21,16 @@ const title = pageData.get(url)?.title ?? '[NO DATA]';
 ---
 
 <!doctype html>
-<html lang='en'>
+<html lang="en">
   <Head {title} {url} />
   <body>
     <main>
-      <h1 id='title'>
-        The <span class='text-red-600'>C</span>omplete
-        <span class='text-blue-600'>L</span>ojban
-        <span class='text-red-600'>L</span>anguage Viewer
+      <h1 id="title">
+        The <span class="text-red-600">C</span>omplete
+        <span class="text-blue-600">L</span>ojban
+        <span class="text-red-600">L</span>anguage Viewer
       </h1>
-      <JboLogo
-        class='max-inline-95 inline-full mx-auto my-figure [&_#path-1]:fill-[#00f] [&_#path-2]:fill-[#f00]'
-      />
+      <JboLogo class="max-inline-95 inline-full mx-auto my-figure [&_#path-1]:fill-[#00f] [&_#path-2]:fill-[#f00]" />
       <Toc {contents} />
     </main>
     <footer>
@@ -43,9 +41,10 @@ const title = pageData.get(url)?.title ?? '[NO DATA]';
 </html>
 
 <style lang="postcss">
-  @reference '../styles/globals.css';
+  @reference '$/styles/globals.css';
+
   @layer properties, theme, base, components, utilities;
-  
+
   @layer components {
     main {
       @apply flow-root bg-main inline-full max-inline-7xl mx-auto px-4 lg:px-6 pbe-36;

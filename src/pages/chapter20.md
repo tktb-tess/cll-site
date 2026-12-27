@@ -1,13 +1,13 @@
 ---
 layout: ../layouts/MdLayout.astro
-title: 'Chapter 20. A Catalogue of selma''o'
+title: "Chapter 20. A Catalogue of selma'o"
 ---
 
 ## 20.1. A Catalogue Of selma'o
 
 The following paragraphs list all the selma'o of Lojban, with a brief explanation of what each one is about, and reference to the chapter number where each is explained more fully. As usual, all selma'o names are given in capital letters (with “h” serving as the capital of “'”) and are the names of a representative cmavo, often the most important or the first in alphabetical order. One example is given of each selma'o: for selma'o which have several uses, the most common use is shown.
 
-### selma'o A ([Section 14.6](/chapter14/#146-sumti-connection "14.6. sumti connection"))
+### selma'o A ([Section 14.6](/chapter14/#146-sumti-connection '14.6. sumti connection'))
 
 Specifies a logical connection (e.g. “and”, “or”, “if”), usually between sumti.
 
@@ -22,7 +22,7 @@ Specifies a logical connection (e.g. “and”, “or”, “if”), usually bet
 
 Also used to create vowel lerfu words when followed with “bu”.
 
-### selma'o BAI ([Section 9.6](/chapter09/#96-modal-tags-bai "9.6. Modal tags: BAI"))
+### selma'o BAI ([Section 9.6](/chapter09/#96-modal-tags-bai '9.6. Modal tags: BAI'))
 
 May be prefixed to a sumti to specify an additional place, not otherwise present in the place structure of the selbri, and derived from a single place of some other selbri.
 
@@ -35,7 +35,7 @@ May be prefixed to a sumti to specify an additional place, not otherwise present
 
 :::
 
-### selma'o BAhE ([Section 19.11](/chapter19/#1911-contrastive-emphasis-bahe "19.11. Contrastive emphasis: BAhE"))
+### selma'o BAhE ([Section 19.11](/chapter19/#1911-contrastive-emphasis-bahe '19.11. Contrastive emphasis: BAhE'))
 
 Emphasizes the next single word, or marks it as a nonce word (one invented for the occasion).
 
@@ -44,11 +44,11 @@ Emphasizes the next single word, or marks it as a nonce word (one invented for t
 |                  |         |     |        |
 | ---------------- | ------- | --- | ------ |
 | la ba'e .djordj. | klama   | le  | zarci  |
-| *George*         | goes-to | the | store. |
+| _George_         | goes-to | the | store. |
 
 :::
 
-- *It is George who goes to the store.*
+- _It is George who goes to the store._
 
 ### selma'o BE ([Section 5.7](/chapter05/#57-linked-sumti-be-bei-beo "5.7. Linked sumti: be-bei-be'o"))
 
@@ -95,7 +95,7 @@ Elidable terminator for [BE](/chapter20/#selmao-be-section-57). Terminates sumti
 
 I try to go to the market.
 
-### selma'o BIhE ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations "18.5. Simple infix expressions and equations"))
+### selma'o BIhE ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations '18.5. Simple infix expressions and equations'))
 
 Prefixed to a mathematical operator to mark it as higher priority than other mathematical operators, binding its operands more closely.
 
@@ -110,7 +110,7 @@ Prefixed to a mathematical operator to mark it as higher priority than other mat
 
 3 × 4 + 5 = 17
 
-### selma'o BIhI ([Section 14.16](/chapter14/#1416-interval-connectives-and-forethought-non-logical-connection "14.16. Interval connectives and forethought non-logical connection"))
+### selma'o BIhI ([Section 14.16](/chapter14/#1416-interval-connectives-and-forethought-non-logical-connection '14.16. Interval connectives and forethought non-logical connection'))
 
 Joins sumti or tanru units (as well as some other things) to form intervals. See [GAhO](/chapter20/#selmao-gaho-section-1416).
 
@@ -125,7 +125,7 @@ Joins sumti or tanru units (as well as some other things) to form intervals. See
 
 I am standing between Dresden and Frankfurt.
 
-### selma'o BO ([Section 5.3](/chapter05/#53-three-part-tanru-grouping-with-bo "5.3. Three-part tanru grouping with bo"), [Section 15.6](/chapter15/#156-sumti-negation "15.6. sumti negation"), [Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso "18.17. Logical and non-logical connectives within mekso"))
+### selma'o BO ([Section 5.3](/chapter05/#53-three-part-tanru-grouping-with-bo '5.3. Three-part tanru grouping with bo'), [Section 15.6](/chapter15/#156-sumti-negation '15.6. sumti negation'), [Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso '18.17. Logical and non-logical connectives within mekso'))
 
 Joins tanru units, binding them together closely. Also used to bind logically or non-logically connected phrases, sentences, etc. [BO](/chapter20/#selmao-bo-section-53) is always high precedence and right-grouping.
 
@@ -138,9 +138,9 @@ Joins tanru units, binding them together closely. Also used to bind logically or
 
 :::
 
-- *That is a small school for girls.*
+- _That is a small school for girls._
 
-### selma'o BOI ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions "18.6. Forethought operators (Polish notation, functions)"))
+### selma'o BOI ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions '18.6. Forethought operators (Polish notation, functions)'))
 
 Elidable terminator for [PA](/chapter20/#selmao-pa-section-182) or [BY](/chapter20/#selmao-by-section-172). Used to terminate a number (string of numeric cmavo) or lerfu string (string of letter words) when another string immediately follows.
 
@@ -153,7 +153,7 @@ Elidable terminator for [PA](/chapter20/#selmao-pa-section-182) or [BY](/chapter
 
 :::
 
-### selma'o BU ([Section 17.4](/chapter17/#174-the-universal-bu "17.4. The universal bu"))
+### selma'o BU ([Section 17.4](/chapter17/#174-the-universal-bu '17.4. The universal bu'))
 
 A suffix which can be attached to any word, typically a word representing a letter of the alphabet or else a name, to make a word for a symbol or a different letter of the alphabet. In particular, attached to single-vowel cmavo to make words for vowel letters.
 
@@ -166,7 +166,7 @@ A suffix which can be attached to any word, typically a word representing a lett
 
 :::
 
-### selma'o BY ([Section 17.2](/chapter17/#172-a-to-z-in-lojban-plus-one "17.2. A to Z in Lojban, plus one"))
+### selma'o BY ([Section 17.2](/chapter17/#172-a-to-z-in-lojban-plus-one '17.2. A to Z in Lojban, plus one'))
 
 Words representing the letters of the Lojban alphabet, plus various shift words which alter the interpretation of other letter words. Terminated by BOI.
 
@@ -181,7 +181,7 @@ Words representing the letters of the Lojban alphabet, plus various shift words 
 
 A talks to B about IBM computers.
 
-### selma'o CAI ([Section 13.4](/chapter13/#134-attitudes-as-scales "13.4. Attitudes as scales"))
+### selma'o CAI ([Section 13.4](/chapter13/#134-attitudes-as-scales '13.4. Attitudes as scales'))
 
 Indicates the intensity of an emotion: maximum, strong, weak, or not at all. Typically follows another particle which specifies the emotion.
 
@@ -196,7 +196,7 @@ Indicates the intensity of an emotion: maximum, strong, weak, or not at all. Typ
 
 I must go to the market.
 
-### selma'o CAhA ([Section 10.19](/chapter10/#1019-actuality-potentiality-capability-caha "10.19. Actuality, potentiality, capability: CAhA"))
+### selma'o CAhA ([Section 10.19](/chapter10/#1019-actuality-potentiality-capability-caha '10.19. Actuality, potentiality, capability: CAhA'))
 
 Specifies whether a bridi refers to an actual fact, a potential (achieved or not), or merely an innate capability.
 
@@ -223,7 +223,7 @@ This is a plastic cat-food can cover, or thingy.
 
 The green thingy is large. The red thingy is small.
 
-### selma'o CEhE ([Section 14.11](/chapter14/#1411-termset-logical-connection "14.11. Termset logical connection"), [Section 16.7](/chapter16/#167-grouping-of-quantifiers "16.7. Grouping of quantifiers"))
+### selma'o CEhE ([Section 14.11](/chapter14/#1411-termset-logical-connection '14.11. Termset logical connection'), [Section 16.7](/chapter16/#167-grouping-of-quantifiers '16.7. Grouping of quantifiers'))
 
 Joins multiple terms into a termset. Termsets are used to associate several terms for logical connectives, for equal quantifier scope, or for special constructs in tenses.
 
@@ -238,7 +238,7 @@ Joins multiple terms into a termset. Termsets are used to associate several term
 
 I am a friend of you, and John is a friend of James.
 
-### selma'o CO ([Section 5.8](/chapter05/#58-inversion-of-tanru-co "5.8. Inversion of tanru: co"))
+### selma'o CO ([Section 5.8](/chapter05/#58-inversion-of-tanru-co '5.8. Inversion of tanru: co'))
 
 When inserted between the components of a tanru, inverts it, so that the following tanru unit modifies the previous one.
 
@@ -253,7 +253,7 @@ When inserted between the components of a tanru, inverts it, so that the followi
 
 I try to go to the market from the house.
 
-### selma'o COI ([Section 6.11](/chapter06/#611-the-syntax-of-vocative-phrases "6.11. The syntax of vocative phrases"), [Section 13.14](/chapter13/#1314-vocative-scales "13.14. Vocative scales"))
+### selma'o COI ([Section 6.11](/chapter06/#611-the-syntax-of-vocative-phrases '6.11. The syntax of vocative phrases'), [Section 13.14](/chapter13/#1314-vocative-scales '13.14. Vocative scales'))
 
 When prefixed to a name, description, or sumti, produces a vocative: a phrase which indicates who is being spoken to (or who is speaking). Vocatives are used in conversational protocols, including greeting, farewell, and radio communication. Terminated by [DOhU](/chapter20/#selmao-dohu-section-1314). See [DOI](/chapter20/#selmao-doi-section-1314).
 
@@ -266,7 +266,7 @@ When prefixed to a name, description, or sumti, produces a vocative: a phrase wh
 
 :::
 
-### selma'o CU ([Section 9.2](/chapter09/#92-standard-bridi-form-cu "9.2. Standard bridi form: cu"))
+### selma'o CU ([Section 9.2](/chapter09/#92-standard-bridi-form-cu '9.2. Standard bridi form: cu'))
 
 Separates the selbri of a bridi from any sumti which precede it. Never strictly necessary, but often useful to eliminate various elidable terminators.
 
@@ -294,11 +294,11 @@ Forms a question which asks when, where, or in what mode the rest of the bridi i
 
 When are you going to the store?
 
-### selma'o DAhO ([Section 7.13](/chapter07/#713-pro-sumti-and-pro-bridi-cancelling "7.13. Pro-sumti and pro-bridi cancelling"))
+### selma'o DAhO ([Section 7.13](/chapter07/#713-pro-sumti-and-pro-bridi-cancelling '7.13. Pro-sumti and pro-bridi cancelling'))
 
 Cancels the assigned significance of all sumti cmavo (of selma'o [KOhA](/chapter20/#selmao-koha-section-71)) and bridi cmavo (of selma'o [GOhA](/chapter20/#selmao-goha-section-76)).
 
-### selma'o DOI ([Section 13.14](/chapter13/#1314-vocative-scales "13.14. Vocative scales"))
+### selma'o DOI ([Section 13.14](/chapter13/#1314-vocative-scales '13.14. Vocative scales'))
 
 The non-specific vocative indicator. May be used with or without [COI](/chapter20/#selmao-coi-section-611). No pause is required between “doi” and a following name. See [DOhU](/chapter20/#selmao-dohu-section-1314).
 
@@ -313,7 +313,7 @@ The non-specific vocative indicator. May be used with or without [COI](/chapter2
 
 Frank, I'm talking to you.
 
-### selma'o DOhU ([Section 13.14](/chapter13/#1314-vocative-scales "13.14. Vocative scales"))
+### selma'o DOhU ([Section 13.14](/chapter13/#1314-vocative-scales '13.14. Vocative scales'))
 
 Elidable terminator for [COI](/chapter20/#selmao-coi-section-611) or [DOI](/chapter20/#selmao-doi-section-1314). Signals the end of a vocative.
 
@@ -328,7 +328,7 @@ Elidable terminator for [COI](/chapter20/#selmao-coi-section-611) or [DOI](/chap
 
 Greetings, O unspecified one!
 
-### selma'o FA ([Section 9.3](/chapter09/#93-tagging-places-fa "9.3. Tagging places: FA"))
+### selma'o FA ([Section 9.3](/chapter09/#93-tagging-places-fa '9.3. Tagging places: FA'))
 
 Prefix for a sumti, indicating which numbered place in the place structure the sumti belongs in; overrides word order.
 
@@ -343,7 +343,7 @@ Prefix for a sumti, indicating which numbered place in the place structure the s
 
 I go from Atlanta to Boston via the road using the car.
 
-### selma'o FAhA ([Section 10.2](/chapter10/#102-spatial-tenses-faha-and-va "10.2. Spatial tenses: FAhA and VA"))
+### selma'o FAhA ([Section 10.2](/chapter10/#102-spatial-tenses-faha-and-va '10.2. Spatial tenses: FAhA and VA'))
 
 Specifies the direction in which, or toward which (when marked with [MOhI](/chapter20/#selmao-mohi-section-108)) or along which (when prefixed by [VEhA](/chapter20/#selmao-veha-section-105) or [VIhA](/chapter20/#selmao-viha-section-107)) the action of the bridi takes place.
 
@@ -358,11 +358,11 @@ Specifies the direction in which, or toward which (when marked with [MOhI](/chap
 
 To my left, the man bites the dog.
 
-### selma'o FAhO ([Section 19.15](/chapter19/#1915-no-more-to-say-faho "19.15. No more to say: FAhO"))
+### selma'o FAhO ([Section 19.15](/chapter19/#1915-no-more-to-say-faho '19.15. No more to say: FAhO'))
 
 A mechanical signal, outside the grammar, indicating that there is no more text. Useful in talking to computers.
 
-### selma'o FEhE ([Section 10.11](/chapter10/#1011-space-interval-modifiers-fehe "10.11. Space interval modifiers: FEhE"))
+### selma'o FEhE ([Section 10.11](/chapter10/#1011-space-interval-modifiers-fehe '10.11. Space interval modifiers: FEhE'))
 
 Indicates that the following interval modifier (using [TAhE](/chapter20/#selmao-tahe-section-109), [ROI](/chapter20/#selmao-roi-section-109), or [ZAhO](/chapter20/#selmao-zaho-section-1010)) refers to space rather than time.
 
@@ -377,7 +377,7 @@ Indicates that the following interval modifier (using [TAhE](/chapter20/#selmao-
 
 Sow the grain in a line and evenly!
 
-### selma'o FEhU ([Section 9.5](/chapter09/#95-modal-places-fiho-fehu "9.5. Modal places: FIhO, FEhU"))
+### selma'o FEhU ([Section 9.5](/chapter09/#95-modal-places-fiho-fehu '9.5. Modal places: FIhO, FEhU'))
 
 Elidable terminator for [FIhO](/chapter20/#selmao-fiho-section-95). Indicates the end of an ad hoc modal tag: the tagged sumti immediately follows.
 
@@ -392,7 +392,7 @@ Elidable terminator for [FIhO](/chapter20/#selmao-fiho-section-95). Indicates th
 
 I see you with the left eye.
 
-### selma'o FIhO ([Section 9.5](/chapter09/#95-modal-places-fiho-fehu "9.5. Modal places: FIhO, FEhU"))
+### selma'o FIhO ([Section 9.5](/chapter09/#95-modal-places-fiho-fehu '9.5. Modal places: FIhO, FEhU'))
 
 When placed before a selbri, transforms the selbri into a modal tag, grammatically and semantically equivalent to a member of selma'o [BAI](/chapter20/#selmao-bai-section-96). Terminated by [FEhU](/chapter20/#selmao-fehu-section-95).
 
@@ -407,7 +407,7 @@ When placed before a selbri, transforms the selbri into a modal tag, grammatical
 
 I see you with my left eye.
 
-### selma'o FOI ([Section 17.6](/chapter17/#176-accent-marks-and-compound-lerfu-words "17.6. Accent marks and compound lerfu words"))
+### selma'o FOI ([Section 17.6](/chapter17/#176-accent-marks-and-compound-lerfu-words '17.6. Accent marks and compound lerfu words'))
 
 Signals the end of a compound alphabet letter word that begins with [TEI](/chapter20/#selmao-tei-section-176). Not an elidable terminator.
 
@@ -422,7 +422,7 @@ Signals the end of a compound alphabet letter word that begins with [TEI](/chapt
 
 the letter “e” with an acute accent
 
-### selma'o FUhA ([Section 18.16](/chapter18/#1816-reverse-polish-notation "18.16. Reverse Polish notation"))
+### selma'o FUhA ([Section 18.16](/chapter18/#1816-reverse-polish-notation '18.16. Reverse Polish notation'))
 
 Indicates that the following mathematical expression is to be interpreted as reverse Polish (RP), a mode in which mathematical operators follow their operands.
 
@@ -437,7 +437,7 @@ Indicates that the following mathematical expression is to be interpreted as rev
 
 2 + 2 = 4
 
-### selma'o FUhE ([Section 19.8](/chapter19/#198-attitude-scope-markers-fuhefuho "19.8. Attitude scope markers: FUhE/FUhO"))
+### selma'o FUhE ([Section 19.8](/chapter19/#198-attitude-scope-markers-fuhefuho '19.8. Attitude scope markers: FUhE/FUhO'))
 
 Indicates that the following indicator(s) of selma'o [UI](/chapter20/#selmao-ui-section-131) affect not the preceding word, as usual, but rather all following words until a [FUhO](/chapter20/#selmao-fuho-section-198).
 
@@ -452,7 +452,7 @@ Indicates that the following indicator(s) of selma'o [UI](/chapter20/#selmao-ui-
 
 I see the owner of a blue house, or what I believe to be one.
 
-### selma'o FUhO ([Section 19.8](/chapter19/#198-attitude-scope-markers-fuhefuho "19.8. Attitude scope markers: FUhE/FUhO"))
+### selma'o FUhO ([Section 19.8](/chapter19/#198-attitude-scope-markers-fuhefuho '19.8. Attitude scope markers: FUhE/FUhO'))
 
 Cancels all indicators of selma'o [UI](/chapter20/#selmao-ui-section-131) which are in effect.
 
@@ -467,7 +467,7 @@ Cancels all indicators of selma'o [UI](/chapter20/#selmao-ui-section-131) which 
 
 I see the owner of what I believe to be a blue house.
 
-### selma'o GA ([Section 14.5](/chapter14/#145-forethought-bridi-connection "14.5. Forethought bridi connection"))
+### selma'o GA ([Section 14.5](/chapter14/#145-forethought-bridi-connection '14.5. Forethought bridi connection'))
 
 Indicates the beginning of two logically connected sumti, bridi-tails, or various other things. Logical connections include “both ... and”, “either ... or”, “if ... then”, and so on. See [GI](/chapter20/#selmao-gi-section-145).
 
@@ -475,7 +475,7 @@ ga la djan. nanmu gi la djeimyz. ninmu
 
 Either John is a man or James is a woman (or both).
 
-### selma'o GAhO ([Section 14.16](/chapter14/#1416-interval-connectives-and-forethought-non-logical-connection "14.16. Interval connectives and forethought non-logical connection"))
+### selma'o GAhO ([Section 14.16](/chapter14/#1416-interval-connectives-and-forethought-non-logical-connection '14.16. Interval connectives and forethought non-logical connection'))
 
 Specifies whether an interval specified by [BIhI](/chapter20/#selmao-bihi-section-1416) includes or excludes its endpoints. Used in pairs before and after the [BIhI](/chapter20/#selmao-bihi-section-1416) cmavo, to specify the nature of both the left- and the right-hand endpoints.
 
@@ -490,7 +490,7 @@ Specifies whether an interval specified by [BIhI](/chapter20/#selmao-bihi-sectio
 
 I am standing between Dresden and Frankfurt, inclusive of both.
 
-### selma'o GEhU ([Section 8.3](/chapter08/#83-relative-phrases "8.3. Relative phrases"))
+### selma'o GEhU ([Section 8.3](/chapter08/#83-relative-phrases '8.3. Relative phrases'))
 
 Elidable terminator for [GOI](/chapter20/#selmao-goi-section-83). Marks the end of a relative phrase. See [KUhO](/chapter20/#selmao-kuho-section-81).
 
@@ -503,7 +503,7 @@ Elidable terminator for [GOI](/chapter20/#selmao-goi-section-83). Marks the end 
 
 :::
 
-### selma'o GI ([Section 14.5](/chapter14/#145-forethought-bridi-connection "14.5. Forethought bridi connection"))
+### selma'o GI ([Section 14.5](/chapter14/#145-forethought-bridi-connection '14.5. Forethought bridi connection'))
 
 Separates two logically or non-logically connected sumti, tanru units, bridi-tails, or other things, when the prefix is a forethought connective involving [GA](/chapter20/#selmao-ga-section-145), [GUhA](/chapter20/#selmao-guha-section-143), or [JOI](/chapter20/#selmao-joi-section-1414).
 
@@ -511,7 +511,7 @@ ge la djan. nanmu gi la djeimyz. ninmu
 
 (It is true that) both John is a man and James is a woman.
 
-### selma'o GIhA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives "14.3. The six types of logical connectives"))
+### selma'o GIhA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives '14.3. The six types of logical connectives'))
 
 Specifies a logical connective (e.g. “and”, “or”, “if”) between two bridi-tails: a bridi-tail is a selbri with any associated following sumti, but not including any preceding sumti.
 
@@ -524,7 +524,7 @@ Specifies a logical connective (e.g. “and”, “or”, “if”) between two 
 
 :::
 
-### selma'o GOI ([Section 8.3](/chapter08/#83-relative-phrases "8.3. Relative phrases"))
+### selma'o GOI ([Section 8.3](/chapter08/#83-relative-phrases '8.3. Relative phrases'))
 
 Specifies the beginning of a relative phrase, which associates a subordinate sumti (following) to another sumti (preceding). Terminated by [GEhU](/chapter20/#selmao-gehu-section-83) See [NOI](/chapter20/#selmao-noi-section-81).
 
@@ -547,7 +547,7 @@ B: mi go'i
 A: I'm going to the market.  
 B: Me, too.
 
-### selma'o GUhA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives "14.3. The six types of logical connectives"))
+### selma'o GUhA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives '14.3. The six types of logical connectives'))
 
 Indicates the beginning of two logically connected tanru units. Takes the place of [GA](/chapter20/#selmao-ga-section-145) when forming logically-connected tanru. See [GI](/chapter20/#selmao-gi-section-145).
 
@@ -560,7 +560,7 @@ Indicates the beginning of two logically connected tanru units. Takes the place 
 
 :::
 
-### selma'o I ([Section 19.2](/chapter19/#192-sentences-i "19.2. Sentences: I"))
+### selma'o I ([Section 19.2](/chapter19/#192-sentences-i '19.2. Sentences: I'))
 
 Separates two sentences from each other.
 
@@ -573,7 +573,7 @@ Separates two sentences from each other.
 
 :::
 
-### selma'o JA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives "14.3. The six types of logical connectives"))
+### selma'o JA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives '14.3. The six types of logical connectives'))
 
 Specifies a logical connection (e.g. “and”, “or”, “if”) between two tanru units, mathematical operands, tenses, or abstractions.
 
@@ -586,7 +586,7 @@ Specifies a logical connection (e.g. “and”, “or”, “if”) between two 
 
 :::
 
-### selma'o JAI ([Section 9.12](/chapter09/#912-modal-conversion-jai "9.12. Modal conversion: JAI"))
+### selma'o JAI ([Section 9.12](/chapter09/#912-modal-conversion-jai '9.12. Modal conversion: JAI'))
 
 When followed by a tense or modal, creates a conversion operator attachable to a selbri which exchanges the modal place with the x1 place of the selbri. When alone, is a conversion operator exchanging the x1 place of the selbri (which should be an abstract sumti) with one of the places of the abstracted-over bridi.
 
@@ -602,7 +602,7 @@ When followed by a tense or modal, creates a conversion operator attachable to a
 I act so as to modify the wall color.  
 I change the color of the wall.
 
-### selma'o JOI ([Section 14.14](/chapter14/#1414-non-logical-connectives "14.14. Non-logical connectives"))
+### selma'o JOI ([Section 14.14](/chapter14/#1414-non-logical-connectives '14.14. Non-logical connectives'))
 
 Specifies a non-logical connection (e.g. together-with-as-mass, -set, or -sequence) between two sumti, tanru units, or various other things. When immediately followed by [GI](/chapter20/#selmao-gi-section-145), provides forethought non-logical connection analogous to [GA](/chapter20/#selmao-ga-section-145).
 
@@ -615,7 +615,7 @@ Specifies a non-logical connection (e.g. together-with-as-mass, -set, or -sequen
 
 :::
 
-### selma'o JOhI ([Section 18.15](/chapter18/#1815-vectors-and-matrices "18.15. Vectors and matrices"))
+### selma'o JOhI ([Section 18.15](/chapter18/#1815-vectors-and-matrices '18.15. Vectors and matrices'))
 
 Indicates that the following mathematical operands (a list terminated by [TEhU](/chapter20/#selmao-tehu-section-1815)) form a mathematical vector (one-dimensional array).
 
@@ -645,7 +645,7 @@ Groups everything between itself and a following [KEhE](/chapter20/#selmao-kehe-
 
 That is a school for girls who are pretty in their littleness.
 
-### selma'o KEI ([Section 11.1](/chapter11/#111-the-syntax-of-abstraction "11.1. The syntax of abstraction"))
+### selma'o KEI ([Section 11.1](/chapter11/#111-the-syntax-of-abstraction '11.1. The syntax of abstraction'))
 
 Elidable terminator for [NU](/chapter20/#selmao-nu-section-111). Marks the end of an abstraction bridi.
 
@@ -675,11 +675,11 @@ Elidable terminator for [KE](/chapter20/#selmao-ke-section-55). Marks the end of
 
 That is a school for girls who are pretty in their littleness.
 
-### selma'o KI ([Section 10.13](/chapter10/#1013-sticky-and-multiple-tenses-ki "10.13. Sticky and multiple tenses: KI"))
+### selma'o KI ([Section 10.13](/chapter10/#1013-sticky-and-multiple-tenses-ki '10.13. Sticky and multiple tenses: KI'))
 
 When preceded by a tense or modal, makes it “sticky”, so that it applies to all further bridi until reset by another appearance of [KI](/chapter20/#selmao-ki-section-1013). When alone, eliminates all sticky tenses.
 
-### selma'o KOhA ([Section 7.1](/chapter07/#71-what-are-pro-sumti-and-pro-bridi-what-are-they-for "7.1. What are pro-sumti and pro-bridi? What are they for?"))
+### selma'o KOhA ([Section 7.1](/chapter07/#71-what-are-pro-sumti-and-pro-bridi-what-are-they-for '7.1. What are pro-sumti and pro-bridi? What are they for?'))
 
 A general selma'o which contains all cmavo which can substitute for sumti. These cmavo are divided into several groups.
 
@@ -692,7 +692,7 @@ A general selma'o which contains all cmavo which can substitute for sumti. These
 
 :::
 
-### selma'o KU ([Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types"), [Section 10.1](/chapter10/#101-introductory "10.1. Introductory"))
+### selma'o KU ([Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types'), [Section 10.1](/chapter10/#101-introductory '10.1. Introductory'))
 
 Elidable terminator for [LE](/chapter20/#selmao-le-section-62) and some uses of [LA](/chapter20/#selmao-la-section-62). Indicates the end of a description sumti. Also used after a tense or modal to indicate that no sumti follows, and in the compound [NA](/chapter20/#selmao-na-section-143)+ [KU](/chapter20/#selmao-ku-section-62) to indicate natural language-style negation.
 
@@ -707,7 +707,7 @@ Elidable terminator for [LE](/chapter20/#selmao-le-section-62) and some uses of 
 
 The person goes to the house.
 
-### selma'o KUhE ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions "18.6. Forethought operators (Polish notation, functions)"))
+### selma'o KUhE ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions '18.6. Forethought operators (Polish notation, functions)'))
 
 Elidable terminator for [PEhO](/chapter20/#selmao-peho-section-186): indicates the end of a forethought mathematical expression (one in which the operator precedes the operands).
 
@@ -720,7 +720,7 @@ Elidable terminator for [PEhO](/chapter20/#selmao-peho-section-186): indicates t
 
 :::
 
-### selma'o KUhO ([Section 8.1](/chapter08/#81-what-are-you-pointing-at "8.1. What are you pointing at?"))
+### selma'o KUhO ([Section 8.1](/chapter08/#81-what-are-you-pointing-at '8.1. What are you pointing at?'))
 
 Elidable terminator for [NOI](/chapter20/#selmao-noi-section-81). Indicates the end of a relative clause.
 
@@ -733,7 +733,7 @@ Elidable terminator for [NOI](/chapter20/#selmao-noi-section-81). Indicates the 
 
 :::
 
-### selma'o LA ([Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types"))
+### selma'o LA ([Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types'))
 
 Descriptors which change name words (or selbri) into sumti which identify people or things by name. Similar to [LE](/chapter20/#selmao-le-section-62). May be terminated with [KU](/chapter20/#selmao-ku-section-62) if followed by a description selbri.
 
@@ -746,7 +746,7 @@ Descriptors which change name words (or selbri) into sumti which identify people
 
 :::
 
-### selma'o LAU ([Section 17.14](/chapter17/#1714-list-of-all-auxiliary-lerfu-word-cmavo "17.14. List of all auxiliary lerfu-word cmavo"))
+### selma'o LAU ([Section 17.14](/chapter17/#1714-list-of-all-auxiliary-lerfu-word-cmavo '17.14. List of all auxiliary lerfu-word cmavo'))
 
 Combines with the following alphabetic letter to represent a single marker: change from lower to upper case, change of font, punctuation, etc.)
 
@@ -761,7 +761,7 @@ Combines with the following alphabetic letter to represent a single marker: chan
 
 Si (chemical symbol for silicon)
 
-### selma'o LAhE ([Section 6.10](/chapter06/#610-sumti-qualifiers "6.10. sumti qualifiers"))
+### selma'o LAhE ([Section 6.10](/chapter06/#610-sumti-qualifiers '6.10. sumti qualifiers'))
 
 Qualifiers which, when prefixed to a sumti, change it into another sumti with related meaning. Qualifiers can also consist of a cmavo from selma'o [NAhE](/chapter20/#selmao-nahe-section-154) plus [BO](/chapter20/#selmao-bo-section-53). Terminated by [LUhU](/chapter20/#selmao-luhu-section-610).
 
@@ -776,7 +776,7 @@ Qualifiers which, when prefixed to a sumti, change it into another sumti with re
 
 I see the book “A Tale of Two Cities”.
 
-### selma'o LE ([Section 6.2](/chapter06/#62-the-three-basic-description-types "6.2. The three basic description types"))
+### selma'o LE ([Section 6.2](/chapter06/#62-the-three-basic-description-types '6.2. The three basic description types'))
 
 Descriptors which make selbri into sumti which describe or specify things that fit into the x1 place of the selbri. Terminated by [KU](/chapter20/#selmao-ku-section-62). See [LA](/chapter20/#selmao-la-section-62).
 
@@ -789,7 +789,7 @@ Descriptors which make selbri into sumti which describe or specify things that f
 
 :::
 
-### selma'o LEhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu "19.9. Quotations: LU, LIhU, LOhU, LEhU"))
+### selma'o LEhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu '19.9. Quotations: LU, LIhU, LOhU, LEhU'))
 
 Indicates the end of a quotation begun with [LOhU](/chapter20/#selmao-lohu-section-199). Not an elidable terminator.
 
@@ -804,7 +804,7 @@ Indicates the end of a quotation begun with [LOhU](/chapter20/#selmao-lohu-secti
 
 “mi du do du mi” is not correct Lojban.
 
-### selma'o LI ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations "18.5. Simple infix expressions and equations"))
+### selma'o LI ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations '18.5. Simple infix expressions and equations'))
 
 Descriptors which change numbers or other mathematical expressions into sumti which specify numbers or numerical expressions. Terminated by [LOhO](/chapter20/#selmao-loho-section-1817).
 
@@ -819,7 +819,7 @@ Descriptors which change numbers or other mathematical expressions into sumti wh
 
 2 - 2 ≠ 4 + 4
 
-### selma'o LIhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu "19.9. Quotations: LU, LIhU, LOhU, LEhU"))
+### selma'o LIhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu '19.9. Quotations: LU, LIhU, LOhU, LEhU'))
 
 Elidable terminator for [LU](/chapter20/#selmao-lu-section-199). Indicates the end of a text quotation.
 
@@ -832,7 +832,7 @@ Elidable terminator for [LU](/chapter20/#selmao-lu-section-199). Indicates the e
 
 :::
 
-### selma'o LOhO ([Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso "18.17. Logical and non-logical connectives within mekso"))
+### selma'o LOhO ([Section 18.17](/chapter18/#1817-logical-and-non-logical-connectives-within-mekso '18.17. Logical and non-logical connectives within mekso'))
 
 Elidable terminator for [LI](/chapter20/#selmao-li-section-185). Indicates the end of a mathematical expression used in a [LI](/chapter20/#selmao-li-section-185) description.
 
@@ -847,7 +847,7 @@ Elidable terminator for [LI](/chapter20/#selmao-li-section-185). Indicates the e
 
 4 > 3
 
-### selma'o LOhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu "19.9. Quotations: LU, LIhU, LOhU, LEhU"))
+### selma'o LOhU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu '19.9. Quotations: LU, LIhU, LOhU, LEhU'))
 
 Indicates the beginning of a quotation (a sumti) which is grammatical as long as the quoted material consists of Lojban words, whether they form a text or not. Terminated by [LEhU](/chapter20/#selmao-lehu-section-199).
 
@@ -862,7 +862,7 @@ Indicates the beginning of a quotation (a sumti) which is grammatical as long as
 
 You said, “mi du do du ko'a”.
 
-### selma'o LU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu "19.9. Quotations: LU, LIhU, LOhU, LEhU"))
+### selma'o LU ([Section 19.9](/chapter19/#199-quotations-lu-lihu-lohu-lehu '19.9. Quotations: LU, LIhU, LOhU, LEhU'))
 
 Indicates the beginning of a quotation (a sumti) which is grammatical only if the quoted material also forms a grammatical Lojban text. Terminated by [LIhU](/chapter20/#selmao-lihu-section-199).
 
@@ -875,7 +875,7 @@ Indicates the beginning of a quotation (a sumti) which is grammatical only if th
 
 :::
 
-### selma'o LUhU ([Section 6.10](/chapter06/#610-sumti-qualifiers "6.10. sumti qualifiers"))
+### selma'o LUhU ([Section 6.10](/chapter06/#610-sumti-qualifiers '6.10. sumti qualifiers'))
 
 Elidable terminator for [LAhE](/chapter20/#selmao-lahe-section-610) and [NAhE](/chapter20/#selmao-nahe-section-154)+ [BO](/chapter20/#selmao-bo-section-53). Indicates the end of a qualified sumti.
 
@@ -890,7 +890,7 @@ Elidable terminator for [LAhE](/chapter20/#selmao-lahe-section-610) and [NAhE](/
 
 I saw “Big Dog” \[not the words, but a book or movie\].
 
-### selma'o MAI ([Section 18.19](/chapter18/#1819-other-uses-of-mekso "18.19. Other uses of mekso"), [Section 19.1](/chapter19/#191-introductory "19.1. Introductory"))
+### selma'o MAI ([Section 18.19](/chapter18/#1819-other-uses-of-mekso '18.19. Other uses of mekso'), [Section 19.1](/chapter19/#191-introductory '19.1. Introductory'))
 
 When suffixed to a number or string of letter words, produces a free modifier which serves as an index number within a text.
 
@@ -905,7 +905,7 @@ When suffixed to a number or string of letter words, produces a free modifier wh
 
 First, I went to the market.
 
-### selma'o MAhO ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions "18.6. Forethought operators (Polish notation, functions)"))
+### selma'o MAhO ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions '18.6. Forethought operators (Polish notation, functions)'))
 
 Produces a mathematical operator from a letter or other operand. Terminated by [TEhU](/chapter20/#selmao-tehu-section-1815). See [VUhU](/chapter20/#selmao-vuhu-section-185).
 
@@ -918,9 +918,9 @@ Produces a mathematical operator from a letter or other operand. Terminated by [
 
 :::
 
-*f(x)*
+_f(x)_
 
-### selma'o ME ([Section 5.10](/chapter05/#510-selbri-based-on-sumti-me "5.10. selbri based on sumti: me"), [Section 18.1](/chapter18/#181-introductory "18.1. Introductory"))
+### selma'o ME ([Section 5.10](/chapter05/#510-selbri-based-on-sumti-me '5.10. selbri based on sumti: me'), [Section 18.1](/chapter18/#181-introductory '18.1. Introductory'))
 
 Produces a tanru unit from a sumti, which is applicable to the things referenced by the sumti. Terminated by [MEhU](/chapter20/#selmao-mehu-section-511).
 
@@ -935,7 +935,7 @@ Produces a tanru unit from a sumti, which is applicable to the things referenced
 
 That's a Ford car.
 
-### selma'o MEhU ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri "5.11. Conversion of simple selbri"))
+### selma'o MEhU ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri '5.11. Conversion of simple selbri'))
 
 The elidable terminator for [ME](/chapter20/#selmao-me-section-510). Indicates the end of a sumti converted to a tanru unit.
 
@@ -943,7 +943,7 @@ ta me mi me'u zdani
 
 That's a me type of house.
 
-### selma'o MOI ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri "5.11. Conversion of simple selbri"), [Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso "18.18. Using Lojban resources within mekso"))
+### selma'o MOI ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri '5.11. Conversion of simple selbri'), [Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso '18.18. Using Lojban resources within mekso'))
 
 Suffixes added to numbers or other quantifiers to make various numerically-based selbri.
 
@@ -958,7 +958,7 @@ Suffixes added to numbers or other quantifiers to make various numerically-based
 
 John and Frank are two brothers.
 
-### selma'o MOhE ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso "18.18. Using Lojban resources within mekso"))
+### selma'o MOhE ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso '18.18. Using Lojban resources within mekso'))
 
 Produces a mathematical operand from a sumti; used to make dimensioned units. Terminated by [TEhU](/chapter20/#selmao-tehu-section-1815).
 
@@ -973,7 +973,7 @@ Produces a mathematical operand from a sumti; used to make dimensioned units. Te
 
 2 rats + 2 rabbits = 4 animals.
 
-### selma'o MOhI ([Section 10.8](/chapter10/#108-movement-in-space-mohi "10.8. Movement in space: MOhI"))
+### selma'o MOhI ([Section 10.8](/chapter10/#108-movement-in-space-mohi '10.8. Movement in space: MOhI'))
 
 A tense flag indicating movement in space, in a direction specified by a following [FAhA](/chapter20/#selmao-faha-section-102) cmavo.
 
@@ -988,7 +988,7 @@ A tense flag indicating movement in space, in a direction specified by a followi
 
 The child walks toward my right on the ice.
 
-### selma'o NA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives "14.3. The six types of logical connectives"), [Section 15.7](/chapter15/#157-negation-of-minor-grammatical-constructs "15.7. Negation of minor grammatical constructs"))
+### selma'o NA ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives '14.3. The six types of logical connectives'), [Section 15.7](/chapter15/#157-negation-of-minor-grammatical-constructs '15.7. Negation of minor grammatical constructs'))
 
 Contradictory negators, asserting that a whole bridi is false (or true).
 
@@ -998,11 +998,11 @@ It is not true that I go to the market.
 
 Also used to construct logical connective compound cmavo.
 
-### selma'o NAI ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives "14.3. The six types of logical connectives"), [Section 15.7](/chapter15/#157-negation-of-minor-grammatical-constructs "15.7. Negation of minor grammatical constructs"))
+### selma'o NAI ([Section 14.3](/chapter14/#143-the-six-types-of-logical-connectives '14.3. The six types of logical connectives'), [Section 15.7](/chapter15/#157-negation-of-minor-grammatical-constructs '15.7. Negation of minor grammatical constructs'))
 
 Negates the previous word, but can only be used with certain selma'o as specified by the grammar.
 
-### selma'o NAhE ([Section 15.4](/chapter15/#154-selbri-and-tanru-negation "15.4. selbri and tanru negation"))
+### selma'o NAhE ([Section 15.4](/chapter15/#154-selbri-and-tanru-negation '15.4. selbri and tanru negation'))
 
 Scalar negators, modifying a selbri or a sumti to a value other than the one stated, the opposite of the one stated, etc. Also used with following [BO](/chapter20/#selmao-bo-section-53) to construct a sumti qualifier; see [LAhE](/chapter20/#selmao-lahe-section-610).
 
@@ -1017,7 +1017,7 @@ Scalar negators, modifying a selbri or a sumti to a value other than the one sta
 
 That is a house which is other than blue.
 
-### selma'o NAhU ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso "18.18. Using Lojban resources within mekso"))
+### selma'o NAhU ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso '18.18. Using Lojban resources within mekso'))
 
 Creates a mathematical operator from a selbri. Terminated by [TEhU](/chapter20/#selmao-tehu-section-1815). See [VUhU](/chapter20/#selmao-vuhu-section-185).
 
@@ -1032,7 +1032,7 @@ Creates a mathematical operator from a selbri. Terminated by [TEhU](/chapter20/#
 
 $\tan{\frac{\pi}{2}} = \infty$
 
-### selma'o NIhE ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso "18.18. Using Lojban resources within mekso"))
+### selma'o NIhE ([Section 18.18](/chapter18/#1818-using-lojban-resources-within-mekso '18.18. Using Lojban resources within mekso'))
 
 Creates a mathematical operand from a selbri, usually a “ni” abstraction. Terminated by [TEhU](/chapter20/#selmao-tehu-section-1815).
 
@@ -1047,11 +1047,11 @@ Creates a mathematical operand from a selbri, usually a “ni” abstraction. Te
 
 Length × Width × Depth = Volume
 
-### selma'o NIhO ([Section 19.3](/chapter19/#193-paragraphs-niho "19.3. Paragraphs: NIhO"))
+### selma'o NIhO ([Section 19.3](/chapter19/#193-paragraphs-niho '19.3. Paragraphs: NIhO'))
 
 Marks the beginning of a new paragraph, and indicates whether it contains old or new subject matter.
 
-### selma'o NOI ([Section 8.1](/chapter08/#81-what-are-you-pointing-at "8.1. What are you pointing at?"))
+### selma'o NOI ([Section 8.1](/chapter08/#81-what-are-you-pointing-at '8.1. What are you pointing at?'))
 
 Introduces relative clauses. The following bridi modifies the preceding sumti. Terminated by [KUhO](/chapter20/#selmao-kuho-section-81). See [GOI](/chapter20/#selmao-goi-section-83).
 
@@ -1064,7 +1064,7 @@ Introduces relative clauses. The following bridi modifies the preceding sumti. T
 
 :::
 
-### selma'o NU ([Section 11.1](/chapter11/#111-the-syntax-of-abstraction "11.1. The syntax of abstraction"))
+### selma'o NU ([Section 11.1](/chapter11/#111-the-syntax-of-abstraction '11.1. The syntax of abstraction'))
 
 Abstractors which, when prefixed to a bridi, create abstraction selbri. Terminated by [KEI](/chapter20/#selmao-kei-section-111).
 
@@ -1077,7 +1077,7 @@ Abstractors which, when prefixed to a bridi, create abstraction selbri. Terminat
 
 :::
 
-### selma'o NUhA ([Section 18.19](/chapter18/#1819-other-uses-of-mekso "18.19. Other uses of mekso"))
+### selma'o NUhA ([Section 18.19](/chapter18/#1819-other-uses-of-mekso '18.19. Other uses of mekso'))
 
 Creates a selbri from a mathematical operator. See [VUhU](/chapter20/#selmao-vuhu-section-185).
 
@@ -1090,7 +1090,7 @@ Creates a selbri from a mathematical operator. See [VUhU](/chapter20/#selmao-vuh
 
 :::
 
-### selma'o NUhI ([Section 14.11](/chapter14/#1411-termset-logical-connection "14.11. Termset logical connection"), [Section 16.7](/chapter16/#167-grouping-of-quantifiers "16.7. Grouping of quantifiers"))
+### selma'o NUhI ([Section 14.11](/chapter14/#1411-termset-logical-connection '14.11. Termset logical connection'), [Section 16.7](/chapter16/#167-grouping-of-quantifiers '16.7. Grouping of quantifiers'))
 
 Marks the beginning of a termset, which is used to make simultaneous claims involving two or more different places of a selbri. Terminated by [NUhU](/chapter20/#selmao-nuhu-section-1411).
 
@@ -1103,7 +1103,7 @@ Marks the beginning of a termset, which is used to make simultaneous claims invo
 
 :::
 
-### selma'o NUhU ([Section 14.11](/chapter14/#1411-termset-logical-connection "14.11. Termset logical connection"))
+### selma'o NUhU ([Section 14.11](/chapter14/#1411-termset-logical-connection '14.11. Termset logical connection'))
 
 Elidable terminator for [NUhI](/chapter20/#selmao-nuhi-section-1411). Marks the end of a termset.
 
@@ -1116,7 +1116,7 @@ Elidable terminator for [NUhI](/chapter20/#selmao-nuhi-section-1411). Marks the 
 
 :::
 
-### selma'o PA ([Section 18.2](/chapter18/#182-lojban-numbers "18.2. Lojban numbers"))
+### selma'o PA ([Section 18.2](/chapter18/#182-lojban-numbers '18.2. Lojban numbers'))
 
 Digits and related quantifiers (some, all, many, etc.). Terminated by [BOI](/chapter20/#selmao-boi-section-186).
 
@@ -1129,7 +1129,7 @@ Digits and related quantifiers (some, all, many, etc.). Terminated by [BOI](/cha
 
 :::
 
-### selma'o PEhE ([Section 14.11](/chapter14/#1411-termset-logical-connection "14.11. Termset logical connection"))
+### selma'o PEhE ([Section 14.11](/chapter14/#1411-termset-logical-connection '14.11. Termset logical connection'))
 
 Precedes a logical or non-logical connective that joins two termsets. Termsets (see [CEhE](/chapter20/#selmao-cehe-section-1411)) are used to associate several terms for logical connectives, for equal quantifier scope, or for special constructs in tenses.
 
@@ -1144,7 +1144,7 @@ Precedes a logical or non-logical connective that joins two termsets. Termsets (
 
 I am a friend of you, and John is a friend of James.
 
-### selma'o PEhO ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions "18.6. Forethought operators (Polish notation, functions)"))
+### selma'o PEhO ([Section 18.6](/chapter18/#186-forethought-operators-polish-notation-functions '18.6. Forethought operators (Polish notation, functions)'))
 
 An optional signal of forethought mathematical operators, which precede their operands. Terminated by [KUhE](/chapter20/#selmao-kuhe-section-186).
 
@@ -1157,7 +1157,7 @@ An optional signal of forethought mathematical operators, which precede their op
 
 :::
 
-### selma'o PU ([Section 10.4](/chapter10/#104-temporal-tenses-pu-and-zi "10.4. Temporal tenses: PU and ZI"))
+### selma'o PU ([Section 10.4](/chapter10/#104-temporal-tenses-pu-and-zi '10.4. Temporal tenses: PU and ZI'))
 
 Specifies simple time directions (future, past, or neither).
 
@@ -1186,7 +1186,7 @@ B: I do-the-same-thing (i.e. wash A's car).
 A: I \[future\] wash my car.  
 B: I do-the-corresponding-thing (i.e. wash B's car).
 
-### selma'o ROI ([Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi "10.9. Interval properties: TAhE and roi"))
+### selma'o ROI ([Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi '10.9. Interval properties: TAhE and roi'))
 
 When suffixed to a number, makes an extensional tense (e.g. once, twice, many times).
 
@@ -1199,7 +1199,7 @@ When suffixed to a number, makes an extensional tense (e.g. once, twice, many ti
 
 :::
 
-### selma'o SA ([Section 19.13](/chapter19/#1913-erasure-si-sa-su "19.13. Erasure: SI, SA, SU"))
+### selma'o SA ([Section 19.13](/chapter19/#1913-erasure-si-sa-su '19.13. Erasure: SI, SA, SU'))
 
 Erases the previous phrase or sentence.
 
@@ -1212,7 +1212,7 @@ Erases the previous phrase or sentence.
 
 :::
 
-### selma'o SE ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri "5.11. Conversion of simple selbri"), [Section 9.4](/chapter09/#94-conversion-se "9.4. Conversion: SE"))
+### selma'o SE ([Section 5.11](/chapter05/#511-conversion-of-simple-selbri '5.11. Conversion of simple selbri'), [Section 9.4](/chapter09/#94-conversion-se '9.4. Conversion: SE'))
 
 Converts a selbri, rearranging the order of places by exchanging the x1 place with a specified numbered place.
 
@@ -1227,7 +1227,7 @@ Converts a selbri, rearranging the order of places by exchanging the x1 place wi
 
 Also used in constructing connective and modal compound cmavo.
 
-### selma'o SEI ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei "19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI"))
+### selma'o SEI ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei '19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI'))
 
 Marks the beginning of metalinguistic insertions which comment on the main bridi. Terminated by [SEhU](/chapter20/#selmao-sehu-section-1912).
 
@@ -1240,7 +1240,7 @@ Marks the beginning of metalinguistic insertions which comment on the main bridi
 
 :::
 
-### selma'o SEhU ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei "19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI"))
+### selma'o SEhU ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei '19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI'))
 
 Elidable terminator for [SEI](/chapter20/#selmao-sei-section-1912) and [SOI](/chapter20/#selmao-soi-section-78). Ends metalinguistic insertions.
 
@@ -1253,7 +1253,7 @@ Elidable terminator for [SEI](/chapter20/#selmao-sei-section-1912) and [SOI](/ch
 
 :::
 
-### selma'o SI ([Section 19.13](/chapter19/#1913-erasure-si-sa-su "19.13. Erasure: SI, SA, SU"))
+### selma'o SI ([Section 19.13](/chapter19/#1913-erasure-si-sa-su '19.13. Erasure: SI, SA, SU'))
 
 Erases the previous single word.
 
@@ -1281,11 +1281,11 @@ Marks reciprocity between two sumti (like “vice versa” in English).
 
 I love you and vice versa.
 
-### selma'o SU ([Section 19.13](/chapter19/#1913-erasure-si-sa-su "19.13. Erasure: SI, SA, SU"))
+### selma'o SU ([Section 19.13](/chapter19/#1913-erasure-si-sa-su '19.13. Erasure: SI, SA, SU'))
 
 Closes and erases the entire previous discourse.
 
-### selma'o TAhE ([Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi "10.9. Interval properties: TAhE and roi"))
+### selma'o TAhE ([Section 10.9](/chapter10/#109-interval-properties-tahe-and-roi '10.9. Interval properties: TAhE and roi'))
 
 A tense modifier specifying frequencies within an interval of time or space (regularly, habitually, etc.).
 
@@ -1298,7 +1298,7 @@ A tense modifier specifying frequencies within an interval of time or space (reg
 
 :::
 
-### selma'o TEI ([Section 17.6](/chapter17/#176-accent-marks-and-compound-lerfu-words "17.6. Accent marks and compound lerfu words"))
+### selma'o TEI ([Section 17.6](/chapter17/#176-accent-marks-and-compound-lerfu-words '17.6. Accent marks and compound lerfu words'))
 
 Signals the beginning of a compound letter word, which acts grammatically like a single letter. Compound letter words end with the non-elidable selma'o [FOI](/chapter20/#selmao-foi-section-176).
 
@@ -1313,7 +1313,7 @@ Signals the beginning of a compound letter word, which acts grammatically like a
 
 the letter “e” with an acute accent
 
-### selma'o TEhU ([Section 18.15](/chapter18/#1815-vectors-and-matrices "18.15. Vectors and matrices"))
+### selma'o TEhU ([Section 18.15](/chapter18/#1815-vectors-and-matrices '18.15. Vectors and matrices'))
 
 Elidable terminator for [JOhI](/chapter20/#selmao-johi-section-1815), [MAhO](/chapter20/#selmao-maho-section-186), [MOhE](/chapter20/#selmao-mohe-section-1818), [NAhU](/chapter20/#selmao-nahu-section-1818), or [NIhE](/chapter20/#selmao-nihe-section-1818). Marks the end of a mathematical conversion construct.
 
@@ -1328,7 +1328,7 @@ Elidable terminator for [JOhI](/chapter20/#selmao-johi-section-1815), [MAhO](/ch
 
 $(1,2) + (3,4) = (4,6)$
 
-### selma'o TO ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei "19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI"))
+### selma'o TO ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei '19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI'))
 
 Left discursive parenthesis: allows inserting a digression. Terminated by [TOI](/chapter20/#selmao-toi-section-1912).
 
@@ -1343,7 +1343,7 @@ Left discursive parenthesis: allows inserting a digression. Terminated by [TOI](
 
 Lisa, I want you to (Frank! Stop!) see the cat.
 
-### selma'o TOI ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei "19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI"))
+### selma'o TOI ([Section 19.12](/chapter19/#1912-parenthesis-and-metalinguistic-commentary-to-toi-sei '19.12. Parenthesis and metalinguistic commentary: TO, TOI, SEI'))
 
 Elidable terminator for [TO](/chapter20/#selmao-to-section-1912). The right discursive parenthesis.
 
@@ -1358,7 +1358,7 @@ Elidable terminator for [TO](/chapter20/#selmao-to-section-1912). The right disc
 
 Lisa, I want you to (Frank! Stop!) see the cat.
 
-### selma'o TUhE ([Section 19.2](/chapter19/#192-sentences-i "19.2. Sentences: I"))
+### selma'o TUhE ([Section 19.2](/chapter19/#192-sentences-i '19.2. Sentences: I'))
 
 Groups multiple sentences or paragraphs into a logical unit. Terminated by [TUhU](/chapter20/#selmao-tuhu-section-192).
 
@@ -1373,11 +1373,11 @@ Groups multiple sentences or paragraphs into a logical unit. Terminated by [TUhU
 
 As for what is best: if food, then new \[is best\]; if wine, then old \[is best\].
 
-### selma'o TUhU ([Section 19.2](/chapter19/#192-sentences-i "19.2. Sentences: I"))
+### selma'o TUhU ([Section 19.2](/chapter19/#192-sentences-i '19.2. Sentences: I'))
 
 Elidable terminator for [TUhE](/chapter20/#selmao-tuhe-section-192). Marks the end of a multiple sentence group.
 
-### selma'o UI ([Section 13.1](/chapter13/#131-what-are-attitudinal-indicators "13.1. What are attitudinal indicators?"))
+### selma'o UI ([Section 13.1](/chapter13/#131-what-are-attitudinal-indicators '13.1. What are attitudinal indicators?'))
 
 Particles which indicate the speaker's emotional state or source of knowledge, or the present stage of discourse.
 
@@ -1392,7 +1392,7 @@ Particles which indicate the speaker's emotional state or source of knowledge, o
 
 Hurrah! John is coming!
 
-### selma'o VA ([Section 10.2](/chapter10/#102-spatial-tenses-faha-and-va "10.2. Spatial tenses: FAhA and VA"))
+### selma'o VA ([Section 10.2](/chapter10/#102-spatial-tenses-faha-and-va '10.2. Spatial tenses: FAhA and VA'))
 
 A tense indicating distance in space (near, far, or neither).
 
@@ -1407,7 +1407,7 @@ A tense indicating distance in space (near, far, or neither).
 
 Over there the man is biting the dog.
 
-### selma'o VAU ([Section 14.9](/chapter14/#149-compound-bridi "14.9. Compound bridi"))
+### selma'o VAU ([Section 14.9](/chapter14/#149-compound-bridi '14.9. Compound bridi'))
 
 Elidable terminator for a simple bridi, or for each bridi-tail of a [GIhA](/chapter20/#selmao-giha-section-143) logical connection.
 
@@ -1420,7 +1420,7 @@ Elidable terminator for a simple bridi, or for each bridi-tail of a [GIhA](/chap
 
 :::
 
-### selma'o VEI ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations "18.5. Simple infix expressions and equations"))
+### selma'o VEI ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations '18.5. Simple infix expressions and equations'))
 
 Left mathematical parenthesis: groups mathematical operations. Terminated by [VEhO](/chapter20/#selmao-veho-section-195).
 
@@ -1435,11 +1435,11 @@ Left mathematical parenthesis: groups mathematical operations. Terminated by [VE
 
 $(n + 1)(n + 1) = n^{2} + 2n + 1$
 
-### selma'o VEhA ([Section 10.5](/chapter10/#105-interval-sizes-veha-and-zeha "10.5. Interval sizes: VEhA and ZEhA"))
+### selma'o VEhA ([Section 10.5](/chapter10/#105-interval-sizes-veha-and-zeha '10.5. Interval sizes: VEhA and ZEhA'))
 
 A tense indicating the size of an interval in space (long, medium, or short).
 
-### selma'o VEhO ([Section 19.5](/chapter19/#195-questions-and-answers "19.5. Questions and answers"))
+### selma'o VEhO ([Section 19.5](/chapter19/#195-questions-and-answers '19.5. Questions and answers'))
 
 Elidable terminator for [VEI](/chapter20/#selmao-vei-section-185): right mathematical parenthesis.
 
@@ -1454,7 +1454,7 @@ Elidable terminator for [VEI](/chapter20/#selmao-vei-section-185): right mathema
 
 $(n + 1)(n + 1) = n^{2} + 2n + 1$
 
-### selma'o VIhA ([Section 10.7](/chapter10/#107-dimensionality-viha "10.7. Dimensionality: VIhA"))
+### selma'o VIhA ([Section 10.7](/chapter10/#107-dimensionality-viha '10.7. Dimensionality: VIhA'))
 
 A tense indicating dimensionality in space (line, plane, volume, or space-time interval).
 
@@ -1484,7 +1484,7 @@ Attaches relative clauses or phrases to a whole (possibly connected) sumti, rath
 
 Frank and George, who are guides, are in the room.
 
-### selma'o VUhU ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations "18.5. Simple infix expressions and equations"))
+### selma'o VUhU ([Section 18.5](/chapter18/#185-simple-infix-expressions-and-equations '18.5. Simple infix expressions and equations'))
 
 Mathematical operators (e.g. +, −). See [MAhO](/chapter20/#selmao-maho-section-186).
 
@@ -1499,7 +1499,7 @@ Mathematical operators (e.g. +, −). See [MAhO](/chapter20/#selmao-maho-section
 
 - 5 − 2 = 3
 
-### selma'o XI ([Section 18.13](/chapter18/#1813-subscripts "18.13. Subscripts"))
+### selma'o XI ([Section 18.13](/chapter18/#1813-subscripts '18.13. Subscripts'))
 
 The subscript marker: the following number or lerfu string is a subscript for whatever precedes it.
 
@@ -1514,7 +1514,7 @@ The subscript marker: the following number or lerfu string is a subscript for wh
 
 - $x\times 2$
 
-### selma'o Y ([Section 19.14](/chapter19/#1914-hesitation-y "19.14. Hesitation: Y"))
+### selma'o Y ([Section 19.14](/chapter19/#1914-hesitation-y '19.14. Hesitation: Y'))
 
 Hesitation noise: content-free, but holds the floor or continues the conversation. It is different from silence in that silence may be interpreted as having nothing more to say.
 
@@ -1542,7 +1542,7 @@ A tense modifier specifying the contour of an event (e.g. beginning, ending, con
 
 I'm on the verge of fighting.
 
-### selma'o ZEI ([Section 4.6](/chapter04/#46-rafsi "4.6. rafsi"))
+### selma'o ZEI ([Section 4.6](/chapter04/#46-rafsi '4.6. rafsi'))
 
 A morphological glue word, which joins the two words it stands between into the equivalent of a lujvo.
 
@@ -1557,7 +1557,7 @@ A morphological glue word, which joins the two words it stands between into the 
 
 That is an X-ray camera.
 
-### selma'o ZEhA ([Section 10.5](/chapter10/#105-interval-sizes-veha-and-zeha "10.5. Interval sizes: VEhA and ZEhA"))
+### selma'o ZEhA ([Section 10.5](/chapter10/#105-interval-sizes-veha-and-zeha '10.5. Interval sizes: VEhA and ZEhA'))
 
 A tense indicating the size of an interval in time (long, medium, or short).
 
@@ -1572,7 +1572,7 @@ A tense indicating the size of an interval in time (long, medium, or short).
 
 I ate for a little while.
 
-### selma'o ZI ([Section 10.4](/chapter10/#104-temporal-tenses-pu-and-zi "10.4. Temporal tenses: PU and ZI"))
+### selma'o ZI ([Section 10.4](/chapter10/#104-temporal-tenses-pu-and-zi '10.4. Temporal tenses: PU and ZI'))
 
 A tense indicating distance in time (a long, medium or short time ago or in the future).
 
@@ -1603,7 +1603,7 @@ Joins multiple relative phrases or clauses which apply to the same sumti. Althou
 I own a dog that is white and which, incidentally, I love.  
 I own a white dog, which I love.
 
-### selma'o ZO ([Section 19.10](/chapter19/#1910-more-on-quotations-zo-zoi "19.10. More on quotations: ZO, ZOI"))
+### selma'o ZO ([Section 19.10](/chapter19/#1910-more-on-quotations-zo-zoi '19.10. More on quotations: ZO, ZOI'))
 
 Single-word quotation: quotes the following single Lojban word.
 
@@ -1616,7 +1616,7 @@ Single-word quotation: quotes the following single Lojban word.
 
 :::
 
-### selma'o ZOI ([Section 19.10](/chapter19/#1910-more-on-quotations-zo-zoi "19.10. More on quotations: ZO, ZOI"))
+### selma'o ZOI ([Section 19.10](/chapter19/#1910-more-on-quotations-zo-zoi '19.10. More on quotations: ZO, ZOI'))
 
 Non-Lojban quotation: quotes any text using a delimiting word (which can be any single Lojban word) placed before and after the text. The delimiting word must not appear in the text, and must be separated from the text by pauses.
 
@@ -1629,7 +1629,7 @@ Non-Lojban quotation: quotes any text using a delimiting word (which can be any 
 
 :::
 
-### selma'o ZOhU ([Section 16.2](/chapter16/#162-existential-claims-prenexes-and-variables "16.2. Existential claims, prenexes, and variables"), [Section 19.4](/chapter19/#194-topic-comment-sentences-zohu "19.4. Topic-comment sentences: ZOhU"))
+### selma'o ZOhU ([Section 16.2](/chapter16/#162-existential-claims-prenexes-and-variables '16.2. Existential claims, prenexes, and variables'), [Section 19.4](/chapter19/#194-topic-comment-sentences-zohu '19.4. Topic-comment sentences: ZOhU'))
 
 Separates a logical prenex from a bridi or group of sentences to which it applies. Also separates a topic from a comment in topic/comment sentences.
 
@@ -1643,4 +1643,3 @@ Separates a logical prenex from a bridi or group of sentences to which it applie
 :::
 
 There is someone who loves all fish.
-

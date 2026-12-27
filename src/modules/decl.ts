@@ -22,10 +22,11 @@ export interface H2Content {
 
 export const searchModes = ['forward', 'backward', 'exact', 'partial'] as const;
 
-export type SearchMode = (typeof searchModes)[number];
+type SearchMode = 'forward' | 'backward' | 'exact' | 'partial';
 
-export const isMode = (str: unknown) =>
-  str === 'forward' ||
-  str === 'backward' ||
-  str === 'exact' ||
-  str === 'partial';
+const SearchMode = {
+  test: (str: unknown) =>
+    str === 'forward' || str === 'backward' || str === 'exact' || str === 'partial',
+};
+
+export { SearchMode };

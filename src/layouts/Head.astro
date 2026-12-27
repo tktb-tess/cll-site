@@ -1,12 +1,12 @@
 ---
-import Loads from '../components/Loads.astro';
-import OGP from '../components/OGP.astro';
-import pageData from '../assets/page_data';
+import Loads from '$/components/Loads.astro';
+import OGP from '$/components/OGP.astro';
+import pageData from '$/modules/page_data';
 
 interface Props {
   readonly title: string;
   readonly url: string;
-  readonly description?: string;
+  readonly description?: string | undefined;
 }
 
 const { title, url, description } = Astro.props;
@@ -15,11 +15,11 @@ const miniTitle = siteName === title ? title : `${title} | CLL`;
 ---
 
 <head>
-  <meta charset='utf-8' />
-  <meta name='viewport' content='width=device-width,initial-scale=1' />
-  <meta name='generator' content={Astro.generator} />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="generator" content={Astro.generator} />
   <Loads />
-  <link rel='icon' href='/icon.svg' type='image/svg+xml' />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <OGP title={miniTitle} {url} {description} />
   <title>{miniTitle}</title>
 </head>

@@ -4,61 +4,34 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-sans:
-    'inter-variable', 'Arial', 'Helvetica Neue', sans-serif;
+  --font-sans: 'inter-variable', 'Arial', 'Helvetica Neue', sans-serif;
   --font-serif: 'charis-web', 'Times New Roman', serif;
   --font-ipa: var(--font-serif);
 
-  --default-font-feature-settings:
-    'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
+  --default-font-feature-settings: 'calt', 'cv01', 'cv05', 'cv08', 'cv10', 'cv07', 'ss03';
 
   --features-tnum: var(--default-font-feature-settings), 'tnum';
 
-  --color-violet-950-grayish: oklch(
-    from var(--color-violet-950) l calc(c * 0.6) h
-  );
+  --color-violet-950-grayish: oklch(from var(--color-violet-950) l calc(c * 0.6) h);
   --color-violet-950-darker: oklch(from var(--color-violet-950) 10% 0.05 h);
-  --color-violet-900-grayish: oklch(
-    from var(--color-violet-900) l calc(c * 0.6) h
-  );
-  --color-violet-800-grayish: oklch(
-    from var(--color-violet-800) l calc(c * 0.6) h
-  );
+  --color-violet-900-grayish: oklch(from var(--color-violet-900) l calc(c * 0.6) h);
+  --color-violet-800-grayish: oklch(from var(--color-violet-800) l calc(c * 0.6) h);
 
   --color-main: Canvas;
   --color-text: CanvasText;
   --color-text-inv: Canvas;
-  --color-side: light-dark(
-    var(--color-violet-50),
-    var(--color-violet-950-grayish)
-  );
-  --color-accent: light-dark(
-    var(--color-violet-950-grayish),
-    var(--color-violet-50)
-  );
-  --color-l-accent-hover: color-mix(
-    in oklch,
-    var(--color-violet-950-grayish) 60%,
-    #fff
-  );
+  --color-side: light-dark(var(--color-violet-50), var(--color-violet-950-grayish));
+  --color-accent: light-dark(var(--color-violet-950-grayish), var(--color-violet-50));
+  --color-l-accent-hover: color-mix(in oklch, var(--color-violet-950-grayish) 60%, #fff);
   --color-d-accent-hover: color-mix(in oklch, var(--color-violet-50) 60%, #000);
-  --color-accent-hover: light-dark(
-    var(--color-l-accent-hover),
-    var(--color-d-accent-hover)
-  );
+  --color-accent-hover: light-dark(var(--color-l-accent-hover), var(--color-d-accent-hover));
   --color-border: light-dark(hsl(0 0 0 / 25%), hsl(0 0 100 / 25%));
   --color-border-darker: light-dark(hsl(0 0 0 / 40%), hsl(0 0 100 / 40%));
   --color-link: light-dark(var(--color-blue-700), #10ff10);
   --color-link-disabled: light-dark(hsl(0 0 0 / 60%), hsl(0 0 100 / 60%));
   --color-caution: light-dark(var(--color-red-600), var(--color-yellow-400));
-  --color-header-s: light-dark(
-    transparent,
-    oklch(from var(--color-violet-400) l c h / 40%)
-  );
-  --color-header-e: light-dark(
-    oklch(from var(--color-violet-700) l c h / 10%),
-    transparent
-  );
+  --color-header-s: light-dark(transparent, oklch(from var(--color-violet-400) l c h / 40%));
+  --color-header-e: light-dark(oklch(from var(--color-violet-700) l c h / 10%), transparent);
 
   --default-transition-duration: 90ms;
 
@@ -113,20 +86,12 @@
 }
 
 @utility cols-auto-fill-* {
-  grid-template-columns: repeat(
-    auto-fill,
-    min(calc(var(--spacing) * --value(integer)), 100%),
-    1fr
-  );
+  grid-template-columns: repeat(auto-fill, min(calc(var(--spacing) * --value(integer)), 100%), 1fr);
   grid-template-columns: repeat(auto-fill, min(--value([*]), 100%), 1fr);
 }
 
 @utility cols-auto-fit-* {
-  grid-template-columns: repeat(
-    auto-fit,
-    min(calc(var(--spacing) * --value(integer)), 100%),
-    1fr
-  );
+  grid-template-columns: repeat(auto-fit, min(calc(var(--spacing) * --value(integer)), 100%), 1fr);
   grid-template-columns: repeat(auto-fit, min(--value([*]), 100%), 1fr);
 }
 
@@ -144,8 +109,7 @@
 
 @utility btn-theme-1 {
   @apply px-2 border-2 rounded border-accent text-accent
-  hover-focus:bg-black/15 hover-focus:dark:bg-white/15
-    transition-colors;
+    hover-focus:bg-text/15 transition-colors;
 }
 
 @layer base {

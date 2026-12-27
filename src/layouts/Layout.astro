@@ -1,23 +1,23 @@
 ---
-import '../styles/globals.css';
+import '$/styles/globals.css';
 import Head from './Head.astro';
-import Sidemenu from '../components/Sidemenu.astro';
-import ToTopBtn from '../components/ToTopBtn.astro';
-import Toc from '../components/Toc.astro';
+import Sidemenu from '$/components/Sidemenu.astro';
+import ToTopBtn from '$/components/ToTopBtn.astro';
+import Toc from '$/components/Toc.astro';
 import MyFooter from './MyFooter.astro';
 import MyHeader from './MyHeader.astro';
-import Drawer from '../components/Drawer.astro';
-import type { H2Content } from '../modules/decl';
+import Drawer from '$/components/Drawer.astro';
+import type { H2Content } from '$/modules/decl';
 import { Image } from 'astro:assets';
-import fromMap, { type PageData } from '../assets/page_data';
-import { getImgData } from '../modules/funcs';
+import fromMap, { type PageData } from '$/modules/page_data';
+import { getImgData } from '$/modules/funcs';
 
 interface Props {
-  readonly pageData?: PageData;
-  readonly contents?: H2Content[];
+  readonly pageData?: PageData | undefined;
+  readonly contents?: H2Content[] | undefined;
 }
 
-const { pageData: pageData, contents } = Astro.props;
+const { pageData, contents } = Astro.props;
 const path = Astro.originPathname;
 const fallBack = fromMap.get(path) ?? { title: '[NO DATA]' };
 const title = pageData?.title ?? fallBack.title;
@@ -28,33 +28,27 @@ const imgData = await getImgData(path);
 ---
 
 <!doctype html>
-<html lang='en'>
+<html lang="en">
   <Head title={title} url={path} description={description ?? longTitle} />
   <body>
-    <header class='header'>
+    <header class="header">
       <MyHeader />
     </header>
-    <aside class='lside'>
-      <div class='sidebar-root'>
+    <aside class="lside">
+      <div class="sidebar-root">
         <Sidemenu currentUrl={path} />
       </div>
     </aside>
     <Drawer url={path} />
-    <main class='main' aria-labelledby='title'>
-      <h1 id='title'>{longTitle ?? title}</h1>
-      {
-        imgData && (
-          <Image id='top-picture' src={imgData.src} alt={imgData.alt} />
-        )
-      }
+    <main class="main" aria-labelledby="title">
+      <h1 id="title">{longTitle ?? title}</h1>
+      {imgData && <Image id="top-picture" src={imgData.src} alt={imgData.alt} />}
       <slot />
     </main>
-    <aside class='rside'>
-      <div class='sidebar-root px-3'>
-        {contents && <Toc {contents} isAside />}
-      </div>
+    <aside class="rside">
+      <div class="sidebar-root px-3">{contents && <Toc {contents} isAside />}</div>
     </aside>
-    <footer class='footer'>
+    <footer class="footer">
       <MyFooter />
     </footer>
     <ToTopBtn />
@@ -62,13 +56,13 @@ const imgData = await getImgData(path);
 </html>
 
 <style lang="postcss">
-  @reference '../styles/globals.css';
+  @reference '$/styles/globals.css';
 
   @layer components {
     body {
       @apply flow-root lg:grid min-block-lvh;
 
-      grid-template-areas: 
+      grid-template-areas:
         'h h h'
         'l m r'
         'f f f';
@@ -93,7 +87,8 @@ const imgData = await getImgData(path);
       grid-area: r;
     }
 
-    .lside, .rside {
+    .lside,
+    .rside {
       @apply max-lg:hidden lg:flow-root;
     }
 

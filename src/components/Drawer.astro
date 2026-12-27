@@ -8,18 +8,12 @@ interface Props {
 const { url } = Astro.props;
 ---
 
-<dialog id='drawer' aria-labelledby='drawer-title' closedby='any'>
-  <div class='btn-wrapper'>
-    <button
-      id='drawer-close-btn'
-      type='button'
-      title='Close sidemenu'
-      autofocus
-    >
-    </button>
+<dialog id="drawer" aria-labelledby="drawer-title" closedby="any">
+  <div class="btn-wrapper">
+    <button id="drawer-close-btn" type="button" title="Close sidemenu" autofocus></button>
   </div>
 
-  <h2 id='drawer-title'>Menu</h2>
+  <h2 id="drawer-title">Menu</h2>
   <Sidemenu currentUrl={url} />
 </dialog>
 
@@ -31,7 +25,8 @@ const { url } = Astro.props;
       scrollbar-width: thin;
       scrollbar-gutter: stable;
 
-      &, &::backdrop {
+      &,
+      &::backdrop {
         @apply inset-0 transition-[background-color,translate,display,overlay] allow-discrete duration-300;
       }
 

@@ -1,100 +1,81 @@
 ---
-
 ---
 
-<section aria-labelledby='search' class='search-input'>
-  <h3 id='search'>Search</h3>
-  <form action='/glossary/' method='get' class='search-form'>
-    <label for='search-text'>Input</label>
-    <input type='text' id='search-text' name='word' value='' />
+<section aria-labelledby="search" class="search-input">
+  <h3 id="search">Search</h3>
+  <form action="/glossary/" method="get" class="search-form">
+    <label for="search-text">Input</label>
+    <input type="text" id="search-text" name="word" value="" />
     <span>Match</span>
-    <div class='match-btns'>
+    <div class="match-btns">
       <label>
-        <input type='radio' name='mode' value='forward' id='match-forward' />
+        <input type="radio" name="mode" value="forward" id="match-forward" />
         <span>forward</span>
       </label>
       <label>
-        <input type='radio' name='mode' value='backward' id='match-backward' />
+        <input type="radio" name="mode" value="backward" id="match-backward" />
         <span>backward</span>
       </label>
       <label>
-        <input type='radio' name='mode' value='exact' id='match-exact' />
+        <input type="radio" name="mode" value="exact" id="match-exact" />
         <span>exact</span>
       </label>
       <label>
-        <input type='radio' name='mode' value='partial' id='match-partial' />
+        <input type="radio" name="mode" value="partial" id="match-partial" />
         <span>partial</span>
       </label>
     </div>
-    <div class='search-btn'>
-      <button type='submit'>Search</button>
+    <div class="search-btn">
+      <button>Search</button>
     </div>
   </form>
 </section>
 
-<section id='results-root' class='results' aria-labelledby='results-title'>
-  <h2 class='results-title' id='results-title'>Search Results</h2>
-  <p class='match-num' id='match-num'></p>
-  <div id='result-words' class='result-words'></div>
+<section id="results-root" class="results" aria-labelledby="results-title">
+  <h2 class="results-title" id="results-title">
+    Search Results
+  </h2>
+  <p class="match-num" id="match-num"></p>
+  <div id="result-words" class="result-words"></div>
 </section>
 
 <script>
-  import { type SearchMode, isMode, searchModes } from '../modules/decl';
-  import { searchWords, formatNumber } from '../modules/funcs';
+  import { SearchMode } from '$/modules/decl';
+  import { searchWords, formatNumber, getElementById } from '$/modules/funcs';
 
   document.addEventListener('DOMContentLoaded', async () => {
     const params = new URL(document.URL).searchParams;
-    const w = params.get('word');
-    const m = params.get('mode');
-    const searchText = document.getElementById('search-text');
-    const matchNum = document.getElementById('match-num');
-    const resultsRoot = document.getElementById('results-root');
-
-    const cond =
-      searchText instanceof HTMLInputElement &&
-      matchNum instanceof HTMLParagraphElement &&
-      resultsRoot instanceof HTMLElement;
-
-    if (!cond) {
-      throw TypeError('cannot get dom', {
-        cause: {
-          searchText,
-          matchNum,
-          resultsRoot,
-        },
-      });
-    }
+    const word = params.get('word')?.trim();
+    const mode = params.get('mode')?.trim();
+    const searchText = getElementById('search-text', HTMLInputElement);
+    const matchNum = getElementById('match-num', HTMLParagraphElement);
+    const resultsRoot = getElementById('results-root', HTMLElement);
 
     const getMatch = (mode: SearchMode) => {
-      const match = document.getElementById(`match-${mode}`);
-      if (!(match instanceof HTMLInputElement)) {
-        throw TypeError(`cannot get match-${mode}`, { cause: match });
-      }
-
-      return match;
+      return getElementById(`match-${mode}`, HTMLInputElement);
     };
 
     const matches = {
-      forward: getMatch(searchModes[0]),
-      backward: getMatch(searchModes[1]),
-      exact: getMatch(searchModes[2]),
-      partial: getMatch(searchModes[3]),
+      forward: getMatch('forward'),
+      backward: getMatch('backward'),
+      exact: getMatch('exact'),
+      partial: getMatch('partial'),
     } as const satisfies Record<SearchMode, HTMLInputElement>;
 
-    if (w) {
-      searchText.value = w;
+    if (word) {
+      searchText.value = word;
     }
 
-    if (isMode(m)) {
-      matches[m].checked = true;
+    if (SearchMode.test(mode)) {
+      matches[mode].checked = true;
     } else {
       matches.forward.checked = true;
     }
 
-    if (!w || !isMode(m)) return;
+    if (!word || !SearchMode.test(mode)) return;
 
-    resultsRoot.dataset.visible = '';
-    const results = await searchWords(w, m);
+    resultsRoot.setAttribute('data-visible', '');
+    const results = await searchWords(word, mode);
 
     if (!results) return;
 
@@ -125,7 +106,8 @@
 </script>
 
 <style lang="postcss">
-  @reference '../styles/globals.css';
+  @reference '$/styles/globals.css';
+
   @layer components {
     .search-input {
       @apply flex flex-col gap-3 inline-full max-inline-120 mx-auto;
@@ -159,19 +141,19 @@
       @apply flex justify-center-safe gap-3 flex-wrap;
 
       > label {
-        @apply cursor-pointer min-inline-0;
+        @apply cursor-pointer min-inline-0 relative block btn-theme-1 outline-black;
 
         > input {
-          @apply block appearance-none sr-only outline-none;
-        }
-
-        > span {
-          @apply block btn-theme-1 focus-visible:outline outline-black;
+          @apply block appearance-none sr-only! outline-none;
         }
       }
 
-      label:has(input:checked) > span {
+      > label:has(> input:checked) {
         @apply bg-accent text-text-inv;
+      }
+
+      > label:has(> input:focus-visible) {
+        @apply outline-2;
       }
     }
 
