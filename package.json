@@ -12,7 +12,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "build-preview": "astro build && astro preview",
-    "astro": "astro",
+    "check": "oxfmt && oxlint",
     "pack-doc": "astro build && pnpm pack --out pkg/%s.tgz"
   },
   "devDependencies": {
