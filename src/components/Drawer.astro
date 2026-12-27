@@ -18,7 +18,8 @@ const { url } = Astro.props;
 </dialog>
 
 <style lang="postcss">
-  @reference '../styles/globals.css';
+  @reference '$/styles/globals.css';
+
   @layer components {
     #drawer {
       @apply inline-min-side me-auto bg-side p-2 gap-2 flex-col *:my-0;
@@ -77,24 +78,11 @@ const { url } = Astro.props;
 </style>
 
 <script>
-  const drawerOpenBtn = document.getElementById('drawer-open-btn');
-  const drawerCloseBtn = document.getElementById('drawer-close-btn');
-  const drawer = document.getElementById('drawer');
+  import { getElementById } from '$/modules/funcs';
 
-  const cond =
-    drawerOpenBtn instanceof HTMLButtonElement &&
-    drawerCloseBtn instanceof HTMLButtonElement &&
-    drawer instanceof HTMLDialogElement;
-
-  if (!cond) {
-    throw Error('Failed to get element', {
-      cause: {
-        drawerOpenBtn,
-        drawerCloseBtn,
-        drawer,
-      },
-    });
-  }
+  const drawerOpenBtn = getElementById('drawer-open-btn', HTMLButtonElement);
+  const drawerCloseBtn = getElementById('drawer-close-btn', HTMLButtonElement);
+  const drawer = getElementById('drawer', HTMLDialogElement);
 
   drawerOpenBtn.addEventListener(
     'click',

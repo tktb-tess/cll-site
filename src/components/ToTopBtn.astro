@@ -7,11 +7,10 @@ interface Props {}
 </button>
 
 <script>
-  const toTopBtn = document.getElementById('to-top-btn');
+  import { getElementById } from '$/modules/funcs';
 
-  if (!(toTopBtn instanceof HTMLButtonElement)) {
-    throw Error('Fail to get element', { cause: { toTopBtn } });
-  }
+  const toTopBtn = getElementById('to-top-btn', HTMLButtonElement);
+  let id: ReturnType<typeof setTimeout> | undefined;
 
   toTopBtn.addEventListener('click', (ev) => {
     ev.preventDefault();
@@ -19,16 +18,23 @@ interface Props {}
   });
 
   window.addEventListener('scroll', () => {
-    if (window.scrollY > 600) {
-      toTopBtn.setAttribute('data-visible', '');
-    } else {
-      toTopBtn.removeAttribute('data-visible');
-    }
+    clearTimeout(id);
+
+    id = setTimeout(() => {
+      if (window.scrollY > 600) {
+        toTopBtn.setAttribute('data-visible', '');
+      } else {
+        toTopBtn.removeAttribute('data-visible');
+      }
+
+      id = undefined;
+    }, 100);
   });
 </script>
 
 <style lang="postcss">
-  @reference '../styles/globals.css';
+  @reference '$/styles/globals.css';
+
   @layer components {
     #to-top-btn {
       @apply hidden fixed inset-e-5 inset-be-5
